@@ -4,7 +4,7 @@
  "id": "awm-527",
  "title": "AWM Chapter 527, Normal Category Rotorcraft",
  "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft-canadian-aviation-regulations-cars",
- "built": "2026-10-21",
+ "built": "2026-12-01",
  "confidence": "current-only",
  "note": "TC publishes the current text only. Text at an earlier Change is not shown unless an archived copy is loaded; check the change markers.",
  "amendments": [
@@ -108,6 +108,51 @@
   }
  ],
  "sections": {
+  "527.1": {
+   "section": "527.1",
+   "subpart": null,
+   "heading": "Applicability",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Applicability",
+     "status": "in_force",
+     "text": "(a) This Chapter sets out airworthiness standards for the issue of type certificates and changes to those type certificates, for normal category rotorcraft with maximum mass (weights) of 3,175 kg (7,000 lbs.) or less and nine or less passenger seats.\n(amended 2009/12/01)\n(b) Reserved.\n(amended 2009/12/01)\n(c) Multi-engine rotorcraft may be type certificated as Category A provided the requirements referenced in Appendix C of this chapter are met.\n(Change 527-2 (92-02-01))\n(Change 527-4)",
+     "sha256": "36e99a22a1c018ca860186568589330e22da8666b566295db78918c1d72b7d87",
+     "source": "https://tc.canada.ca/en/transport-canada/corporate/acts-regulations/regulations/sor-96-433/chapter-527/subchapter-a.html#527_1",
+     "guid": null,
+     "change_markers": [
+      "amended 2009/12/01",
+      "Change 527-2",
+      "Change 527-4"
+     ]
+    }
+   ]
+  },
+  "527.2": {
+   "section": "527.2",
+   "subpart": null,
+   "heading": "Special Retroactive Requirements",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Special Retroactive Requirements",
+     "status": "in_force",
+     "text": "(a) For each rotorcraft manufactured after September 16, 1992, each applicant must show that each occupant's seat is equipped with a safety belt and shoulder harness that meets the requirements of paragraphs (a), (b), and (c) of this section.\n(1) Each occupant's seat must have a combined safety belt and shoulder harness with a single-point release. Each pilot's combined safety belt and shoulder harness must allow each pilot, when seated with safety belt and shoulder harness fastened, to perform all functions necessary for flight operations. There must be a means to secure belts and harnesses, when not in use, to prevent interference with the operation of the rotorcraft and with rapid egress in an emergency.\n(2) Each occupant must be protected from serious head injury by a safety belt plus a shoulder harness that will prevent the head from contacting any injurious object.\n(3) The safety belt and shoulder harness must meet the static and dynamic strength requirements, if applicable, specified by the rotorcraft type certification basis.\n(4) For purposes of this section, the date of manufacture is either:\n(i) The date the statement of conformity or equivalent inspection acceptance records, reflects that the rotorcraft is complete and meets the type design data approved by the Minister; or\n(ii) The date the foreign civil airworthiness authority certifies that the rotorcraft is complete and issues an original standard airworthiness certificate, or equivalent, in that country.\n(b) For rotorcraft with a certification basis established prior to November 23, 1999:\n(1) The maximum passenger seat capacity may be increased to eight or nine provided the applicant shows compliance with all the airworthiness requirements of this chapter in effect on November 23, 1999.\n(2) The maximum weight may be increased to greater than 2,720 kg (6,000 lbs.) provided:\n(i) The number of passenger seats is not increased above the maximum number certificated on November 23, 1999, or\n(ii) The applicant shows compliance with all of the airworthiness requirements of this chapter in effect on November 23, 1999.\nInformation note:\nThe underlined effective dates above are different from the effective dates stated in the same requirements of FAR section 27.2(b). The change in the requirement of section 527.2(b) above is FAR amendment 27-37. Consequently, the difference in dates exists because FAR amendment 27-37 is not effective in Canada until November 23, 1999 as per NPA 1999-168.\n(Change 527-2 (92-02-01))\n(Change 527-4)\nDate modified:\n2024-02-02",
+     "sha256": "c93647bab896744e64a052ee604715db1f60290cb81c4d1e28740c330f44345a",
+     "source": "https://tc.canada.ca/en/transport-canada/corporate/acts-regulations/regulations/sor-96-433/chapter-527/subchapter-a.html#527_2",
+     "guid": null,
+     "change_markers": [
+      "Change 527-2",
+      "Change 527-4"
+     ]
+    }
+   ]
+  },
   "527.21": {
    "section": "527.21",
    "subpart": null,
@@ -143,8 +188,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_25",
      "guid": null,
      "change_markers": [
-      "Change 527-4",
-      "amended 2009/05/11"
+      "amended 2009/05/11",
+      "Change 527-4"
      ]
     }
    ]
@@ -236,9 +281,28 @@
      "effective": null,
      "heading": "General",
      "status": "in_force",
-     "text": "(a) Unless otherwise prescribed, the performance requirements of this subchapter must be met for still air and a standard atmosphere.\n(b) The performance must correspond to the engine power available under the particular ambient atmospheric conditions, the particular flight condition, and the relative humidity specified in paragraphs (d) or (e) of this section, as appropriate.\n(c) The available power must correspond to engine power, not exceeding the approved power, less:\n(1) Installation losses; and\n(2) The power absorbed by the accessories and services appropriate to the particular ambient atmospheric conditions and the particular flight condition.\n(d) For reciprocating engine-powered rotorcraft, the performance, as affected by engine power, must be based on a relative humidity of 80 percent in a standard atmosphere.\n(e) For turbine engine-powered rotorcraft, the performance, as affected by engine power, must be based on a relative humidity of:\n(1) 80 percent, at and below standard temperature; and\n(2) 34 percent, at and above standard temperature plus 50° F. Between these two temperatures, the relative humidity must vary linearly.\n(f) For turbine-engine-powered rotorcraft, a means must be provided to permit the pilot to determine prior to take-off that each engine is capable of developing the power necessary to achieve the applicable rotorcraft performance prescribed in this subchapter.\n527.49 Performance at Minimum Operating Speed\n(amended 2009/05/11; no previous version)\n(a) For helicopters:\n(amended 2009/05/11; no previous version)\n(1) The hovering ceiling must be determined over the ranges of weight, altitude, and temperature for which certification is requested, with:\n(amended 2009/05/11; no previous version)\n(i) Take-off power;\n(amended 2009/05/11; no previous version)\n(ii) The landing gear extended; and\n(amended 2009/05/11; no previous version)\n(iii) The helicopter in-ground effect at a height consistent with normal take-off procedures; and\n(amended 2009/05/11; no previous version)\n(2) The hovering ceiling determined under paragraph (a)(1) of this section must be at least:\n(amended 2009/05/11; no previous version)\n(i) For reciprocating engine powered helicopters, 4,000 feet at maximum weight with a standard atmosphere;\n(amended 2009/05/11; no previous version)\n(ii) For turbine engine powered helicopters, 2,500 feet pressure altitude at maximum weight at a temperature of standard plus 22°C (standard plus 40°F).\n(amended 2009/05/11; no previous version)\n(3) The out-of-ground effect hovering performance must be determined over the ranges of weight, altitude, and temperature for which certification is requested, using take-off power.\n(amended 2009/05/11; no previous version)\n(b) For rotorcraft other than helicopters, the steady rate of climb at the minimum operating speed must be determined over the ranges of weight, altitude, and temperature for which certification is requested, with:\n(amended 2009/05/11; no previous version)\n(1) Take-off power; and\n(amended 2009/05/11; no previous version)\n(2) The landing gear extended.\n(amended 2009/05/11; no previous version)",
-     "sha256": "b0ccdd2e5a2b6c5a2dfed9337ab56cf13e24d83ca187cd46a225d92048df2085",
+     "text": "(a) Unless otherwise prescribed, the performance requirements of this subchapter must be met for still air and a standard atmosphere.\n(b) The performance must correspond to the engine power available under the particular ambient atmospheric conditions, the particular flight condition, and the relative humidity specified in paragraphs (d) or (e) of this section, as appropriate.\n(c) The available power must correspond to engine power, not exceeding the approved power, less:\n(1) Installation losses; and\n(2) The power absorbed by the accessories and services appropriate to the particular ambient atmospheric conditions and the particular flight condition.\n(d) For reciprocating engine-powered rotorcraft, the performance, as affected by engine power, must be based on a relative humidity of 80 percent in a standard atmosphere.\n(e) For turbine engine-powered rotorcraft, the performance, as affected by engine power, must be based on a relative humidity of:\n(1) 80 percent, at and below standard temperature; and\n(2) 34 percent, at and above standard temperature plus 50° F. Between these two temperatures, the relative humidity must vary linearly.\n(f) For turbine-engine-powered rotorcraft, a means must be provided to permit the pilot to determine prior to take-off that each engine is capable of developing the power necessary to achieve the applicable rotorcraft performance prescribed in this subchapter.",
+     "sha256": "246c003f6b59cd482050aba17b9c763bc0c418e9ed2e96b7e438020a593af111",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_45",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "527.49": {
+   "section": "527.49",
+   "subpart": null,
+   "heading": "Performance at Minimum Operating Speed",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Performance at Minimum Operating Speed",
+     "status": "in_force",
+     "text": "(amended 2009/05/11; no previous version)\n(a) For helicopters:\n(amended 2009/05/11; no previous version)\n(1) The hovering ceiling must be determined over the ranges of weight, altitude, and temperature for which certification is requested, with:\n(amended 2009/05/11; no previous version)\n(i) Take-off power;\n(amended 2009/05/11; no previous version)\n(ii) The landing gear extended; and\n(amended 2009/05/11; no previous version)\n(iii) The helicopter in-ground effect at a height consistent with normal take-off procedures; and\n(amended 2009/05/11; no previous version)\n(2) The hovering ceiling determined under paragraph (a)(1) of this section must be at least:\n(amended 2009/05/11; no previous version)\n(i) For reciprocating engine powered helicopters, 4,000 feet at maximum weight with a standard atmosphere;\n(amended 2009/05/11; no previous version)\n(ii) For turbine engine powered helicopters, 2,500 feet pressure altitude at maximum weight at a temperature of standard plus 22°C (standard plus 40°F).\n(amended 2009/05/11; no previous version)\n(3) The out-of-ground effect hovering performance must be determined over the ranges of weight, altitude, and temperature for which certification is requested, using take-off power.\n(amended 2009/05/11; no previous version)\n(b) For rotorcraft other than helicopters, the steady rate of climb at the minimum operating speed must be determined over the ranges of weight, altitude, and temperature for which certification is requested, with:\n(amended 2009/05/11; no previous version)\n(1) Take-off power; and\n(amended 2009/05/11; no previous version)\n(2) The landing gear extended.\n(amended 2009/05/11; no previous version)",
+     "sha256": "540cb02dd9e4378f3eca20177b2eede77a8da10db8e374368d99273313849de8",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_49",
      "guid": null,
      "change_markers": [
       "amended 2009/05/11"
@@ -299,12 +363,32 @@
      "effective": null,
      "heading": "Climb: One Engine Inoperative",
      "status": "in_force",
-     "text": "For multi-engine helicopters, the steady rate of climb (or descent), at VY (or at the speed for minimum rate of descent), must be determined with:\n(a) Maximum weight;\n(b) The critical engine inoperative and the remaining engines at either:\n(1) Maximum continuous power and, for helicopters for which certification for the use of 30-minute OEI power is requested, at 30-minute OEI power; or\n(2) Continuous OEI power for helicopters for which certification for the use of continuous OEI power is requested.\n(Change 527-1 (89-01-01))\n527.71 Autorotation Performance\n(amended 2009/05/11)\nFor single-engine helicopters and multi-engine helicopters that do not meet the Category A engine isolation requirements of Chapter 529 of this Manual, the minimum rate of descent airspeed and the best angle-of-glide airspeed must be determined in autorotation at:\n(a) Maximum weight; and\n(b) Rotor speed(s) selected by the applicant.",
-     "sha256": "26b70a5a5543ed4b5098af753accb4c8d89568187e744763482e24c5018277c3",
+     "text": "For multi-engine helicopters, the steady rate of climb (or descent), at VY (or at the speed for minimum rate of descent), must be determined with:\n(a) Maximum weight;\n(b) The critical engine inoperative and the remaining engines at either:\n(1) Maximum continuous power and, for helicopters for which certification for the use of 30-minute OEI power is requested, at 30-minute OEI power; or\n(2) Continuous OEI power for helicopters for which certification for the use of continuous OEI power is requested.\n(Change 527-1 (89-01-01))",
+     "sha256": "cdc7c5d59d00c71e71fe116bf1431528962f1c52dbc84a8f71e72e5cb498fcf8",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_67",
      "guid": null,
      "change_markers": [
-      "Change 527-1",
+      "Change 527-1"
+     ]
+    }
+   ]
+  },
+  "527.71": {
+   "section": "527.71",
+   "subpart": null,
+   "heading": "Autorotation Performance",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Autorotation Performance",
+     "status": "in_force",
+     "text": "(amended 2009/05/11)\nFor single-engine helicopters and multi-engine helicopters that do not meet the Category A engine isolation requirements of Chapter 529 of this Manual, the minimum rate of descent airspeed and the best angle-of-glide airspeed must be determined in autorotation at:\n(a) Maximum weight; and\n(b) Rotor speed(s) selected by the applicant.",
+     "sha256": "e268bfe0db52dbe76263b28a024bc5c9a98daeffa746876b42774a5f24f07b05",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_71",
+     "guid": null,
+     "change_markers": [
       "amended 2009/05/11"
      ]
     }
@@ -321,11 +405,33 @@
      "effective": null,
      "heading": "Landing",
      "status": "in_force",
-     "text": "(a) The rotorcraft must be able to be landed with no excessive vertical acceleration, no tendency to bounce, nose over, ground loop, porpoise, or water loop, and without exceptional piloting skill or exceptionally favourable conditions, with:\n(1) Approach or autorotation speeds appropriate to the type of rotorcraft and selected by the applicant;\n(amended 2009/05/11)\n(2) The approach and landing made with:\n(i) Power off, for single engine rotorcraft and entered from steady state autorotation; or\n(amended 2009/05/11)\n(ii) One-engine inoperative (OEI) for multiengine rotorcraft, with each operating engine within approved operating limitations, and entered from an established OEI approach.\n(amended 2009/05/11)\n(3) The approach and landing entered from steady autorotation.\n(b) Multi-engine rotorcraft must be able to be landed safely after complete power failure under normal operating conditions.\n527.87 Height-Velocity Envelope\n(effective 2024/01/24)\n(a) If there is any combination of height and forward velocity (including hover) under which a safe landing cannot be made under the applicable power failure condition in paragraph (b) of this section, a limiting height-velocity envelope must be established (including all pertinent information) for that condition, throughout the ranges of:\n(effective 2024/01/24)\n(1) Altitude, from standard sea level conditions to the maximum altitude capability of the rotorcraft, or 7,000 feet density altitude, whichever is less; and\n(amended 2009/05/11; no previous version)\n(2) Weight, from the maximum weight at sea level to the weight selected by the applicant for each altitude covered by paragraph (a)(1) of this section. For helicopters, the weight at altitudes above sea level may not be less than the maximum weight or the highest weight allowing hovering out-of-ground effect, whichever is lower.\n(amended 2009/05/11; no previous version)\n(b) The applicable power failure conditions are:\n(amended 2009/05/11; no previous version)\n(1) For single-engine helicopters, full autorotation;\n(amended 2009/05/11; no previous version)\n(2) For multiengine helicopters, OEI (where engine isolation features ensure continued operation of the remaining engines), and the remaining engine(s) within approved limits and at the minimum installed specification power available for the most critical combination of approved ambient temperature and pressure altitude resulting in 7,000 feet density altitude or the maximum altitude capability of the helicopter, whichever is less, and\n(amended 2009/05/11; no previous version)\n(3) For other rotorcraft, conditions appropriate to the type.\n(amended 2009/05/11; no previous version)",
-     "sha256": "7f74a2f1507c61e5f38576e410dcceb3df56d020d4ed5e93cd9b5942df1864de",
+     "text": "(a) The rotorcraft must be able to be landed with no excessive vertical acceleration, no tendency to bounce, nose over, ground loop, porpoise, or water loop, and without exceptional piloting skill or exceptionally favourable conditions, with:\n(1) Approach or autorotation speeds appropriate to the type of rotorcraft and selected by the applicant;\n(amended 2009/05/11)\n(2) The approach and landing made with:\n(i) Power off, for single engine rotorcraft and entered from steady state autorotation; or\n(amended 2009/05/11)\n(ii) One-engine inoperative (OEI) for multiengine rotorcraft, with each operating engine within approved operating limitations, and entered from an established OEI approach.\n(amended 2009/05/11)\n(3) The approach and landing entered from steady autorotation.\n(b) Multi-engine rotorcraft must be able to be landed safely after complete power failure under normal operating conditions.",
+     "sha256": "8610dbaf53f38675f756273a1665739e6aa1f0e4612d688a6d6bdd885ae96c88",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_75",
      "guid": null,
      "change_markers": [
+      "amended 2009/05/11"
+     ]
+    }
+   ]
+  },
+  "527.87": {
+   "section": "527.87",
+   "subpart": null,
+   "heading": "Height-Velocity Envelope",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Height-Velocity Envelope",
+     "status": "in_force",
+     "text": "(effective 2024/01/24)\n(a) If there is any combination of height and forward velocity (including hover) under which a safe landing cannot be made under the applicable power failure condition in paragraph (b) of this section, a limiting height-velocity envelope must be established (including all pertinent information) for that condition, throughout the ranges of:\n(effective 2024/01/24)\n(1) Altitude, from standard sea level conditions to the maximum altitude capability of the rotorcraft, or 7,000 feet density altitude, whichever is less; and\n(amended 2009/05/11; no previous version)\n(2) Weight, from the maximum weight at sea level to the weight selected by the applicant for each altitude covered by paragraph (a)(1) of this section. For helicopters, the weight at altitudes above sea level may not be less than the maximum weight or the highest weight allowing hovering out-of-ground effect, whichever is lower.\n(amended 2009/05/11; no previous version)\n(b) The applicable power failure conditions are:\n(amended 2009/05/11; no previous version)\n(1) For single-engine helicopters, full autorotation;\n(amended 2009/05/11; no previous version)\n(2) For multiengine helicopters, OEI (where engine isolation features ensure continued operation of the remaining engines), and the remaining engine(s) within approved limits and at the minimum installed specification power available for the most critical combination of approved ambient temperature and pressure altitude resulting in 7,000 feet density altitude or the maximum altitude capability of the helicopter, whichever is less, and\n(amended 2009/05/11; no previous version)\n(3) For other rotorcraft, conditions appropriate to the type.\n(amended 2009/05/11; no previous version)",
+     "sha256": "903859744ba75c76187c6fa46157c709dfeaacdeb1e5ff71eccef683d2d1e23a",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_87",
+     "guid": null,
+     "change_markers": [
+      "effective 2024/01/24",
       "amended 2009/05/11"
      ]
     }
@@ -1290,12 +1396,33 @@
      "effective": null,
      "heading": "Fatigue Evaluation of Flight Structure",
      "status": "in_force",
-     "text": "(a) General. Each portion of the flight structure (the flight structure includes rotors, rotor drive systems between the engines and the rotor hubs, controls, fuselage, landing gear, and their related primary attachments), the failure of which could be catastrophic, must be identified and must be evaluated under paragraph (b), (c), (d) or (e) of this section. The following apply to each fatigue evaluation:\n(1) The procedure for the evaluation must be approved.\n(2) The locations of probable failure must be determined.\n(3) In-flight measurement must be included in determining the following:\n(i) Loads or stresses in all critical conditions throughout the range of limitations in 527.309, except that manoeuvring load factors need not exceed the maximum values expected in operation.\n(ii) The effect of altitude upon these loads or stresses.\n(4) The loading spectra must be as severe as those expected in operation including, but not limited to, external cargo operations, if applicable, and ground-air-ground cycles. The loading spectra must be based on loads or stresses determined under paragraph (a)(3) of this section.\n(b) Fatigue tolerance evaluation. It must be shown that the fatigue tolerance of the structure ensures that the probability of catastrophic fatigue failure is extremely remote without establishing replacement times, inspection intervals or other procedures under A527.4 of Appendix A.\n(c) Replacement time evaluation. It must be shown that the probability of catastrophic fatigue failure is extremely remote within a replacement time furnished under A527.4 of Appendix A.\n(d) Fail-safe evaluation. The following apply to fail-safe evaluations:\n(1) It must be shown that all partial failures will become readily detectable under inspection procedures furnished under A527.4 of Appendix A.\n(2) The interval between the time when any partial failure becomes readily detectable under subparagraph (1), and the time when any such failure is expected to reduce the remaining strength of the structure to limit or maximum attainable loads (whichever is less), must be determined.\n(3) It must be shown that the interval determined under subparagraph (2) is long enough, in relation to the inspection intervals and related procedures furnished under A527.4 of Appendix A, to provide a probability of detection great enough to ensure that the probability of catastrophic failure is extremely remote.\n(e) Combination of replacement time and fail-safe evaluations. A component may be evaluated under a combination of paragraphs (c) and (d) of this section. For such component it must be shown that the probability of catastrophic failure is extremely remote with an approved combination of replacement time, inspection intervals, and related procedures furnished under A527.4 of Appendix A.\n(Change 527-2 (92-02-01))\n527.573 Damage Tolerance and Fatigue Evaluation of Composite Rotorcraft Structures)\n(effective 2014/07/08)\n(a) Each applicant shall evaluate the composite rotorcraft structure under the damage tolerance standards in (d) of this section unless the applicant establishes that a damage tolerance evaluation is impractical within the limits of geometry, inspectability, and good design practice. If an applicant establishes that it is impractical within the limits of geometry, inspectability, and good design practice, the applicant shall do a fatigue evaluation in accordance with (e) of this section.\n(b) The methodology used to establish compliance with this section must be submitted to and approved by the Minister.\n(c) Definitions:\n(1) Catastrophic failure is an event that could prevent continued safe flight and landing.\n(2) Principal Structural Elements (PSEs) are structural elements that contribute significantly to the carrying of flight or ground loads, the failure of which could result in catastrophic failure of the rotorcraft.\n(3) Threat Assessment is an assessment that specifies the locations, types, and sizes of damage, considering fatigue, environmental effects, intrinsic and discrete flaws, and impact or other accidental damage (including the discrete source of the accidental damage) that may occur during manufacture or operation.\n(d) Damage Tolerance Evaluation:\n(1) Each applicant shall show that catastrophic failure due to static and fatigue loads, considering the intrinsic or discrete manufacturing defects or accidental damage, is avoided throughout the operational life or prescribed inspection intervals of the rotorcraft by performing damage tolerance evaluations of the strength of composite PSEs and other parts, detail design points, and fabrication techniques. Each applicant shall account for the effects of material and process variability along with environmental conditions in the strength and fatigue evaluations. Each applicant shall evaluate parts that include PSEs of the airframe, main and tail rotor drive systems, main and tail rotor blades and hubs, rotor controls, fixed and movable control surfaces, engine and transmission mountings, landing gear, other parts, detail design points, and fabrication techniques deemed critical by the Minister. Each damage tolerance evaluation must include:\n(i) the identification of all PSEs;\n(ii) in-flight and ground measurements for determining the loads or stresses for all PSEs for all critical conditions throughout the range of limits in 527.309 (including altitude effects), except that manoeuvring load factors need not exceed the maximum values expected in service;\n(iii) the loading spectra as severe as those expected in service based on loads or stresses determined in (d)(1)(ii) of this section, including external load operations, if applicable, and other operations including high-torque events;\n(iv) a threat assessment for all PSEs that specifies the locations, types, and sizes of damage, considering fatigue, environmental effects, intrinsic and discrete flaws, and impact or other accidental damage (including the discrete source of the accidental damage) that may occur during manufacture or operation; and\n(v) an assessment of the residual strength and fatigue characteristics of all PSEs that supports the replacement times and inspection intervals established in (d)(2) of this section.\n(2) Each applicant shall establish replacement times, inspections, or other procedures for all PSEs to require the repair or replacement of damaged parts before a catastrophic failure. These replacement times, inspections, or other procedures must be included in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by section 527.1529.\n(i) Replacement times for PSEs must be determined by tests, or by analysis supported by tests, and must show that the structure is able to withstand the repeated loads of variable magnitude expected in service. In establishing these replacement times, the following items must be considered:\n(A) damage identified in the threat assessment required by (d)(1)(iv) of this section;\n(B) maximum acceptable manufacturing defects and in-service damage (i.e., those that do not lower the residual strength below ultimate design loads and those that can be repaired to restore ultimate strength); and\n(C) ultimate load strength capability after applying repeated loads.\n(ii) Inspection intervals for PSEs must be established to reveal any damage identified in the threat assessment required by (d)(1)(iv) of this section that may occur from fatigue or other in-service causes before such damage has grown to the extent that the component cannot sustain the required residual strength capability. In establishing these inspection intervals, the following items must be considered:\n(A) the growth rate, including no-growth, of the damage under the repeated loads expected in service determined by tests or analysis supported by tests;\n(B) the required residual strength for the assumed damage established after considering the damage type, inspection interval, detectability of damage, and the techniques adopted for damage detection. The minimum required residual strength is limit load; and\n(C) whether the inspection will detect the damage growth before the minimum residual strength is reached and restored to ultimate load capability, or whether the component will require replacement.\n(3) Each applicant shall consider the effects of damage on stiffness, dynamic behaviour, loads, and functional performance on all PSEs when substantiating the maximum assumed damage size and inspection interval.\n(e) Fatigue Evaluation: If an applicant establishes that the damage tolerance evaluation described in (d) of this section is impractical within the limits of geometry, inspectability, or good design practice, the applicant shall do a fatigue evaluation of the particular composite rotorcraft structure and:\n(1) identify all PSEs considered in the fatigue evaluation;\n(2) identify the types of damage for all PSEs considered in the fatigue evaluation;\n(3) establish supplemental procedures to minimize the risk of catastrophic failure associated with the damages identified in (d) of this section; and\n(4) include these supplemental procedures in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by section 527.1529.\nDate modified:\n2024-02-22",
-     "sha256": "7c1ef96d44e0b88634b2a1aac8c9ec0d5c0948e8ed20c178f7c875066215fe15",
+     "text": "(a) General. Each portion of the flight structure (the flight structure includes rotors, rotor drive systems between the engines and the rotor hubs, controls, fuselage, landing gear, and their related primary attachments), the failure of which could be catastrophic, must be identified and must be evaluated under paragraph (b), (c), (d) or (e) of this section. The following apply to each fatigue evaluation:\n(1) The procedure for the evaluation must be approved.\n(2) The locations of probable failure must be determined.\n(3) In-flight measurement must be included in determining the following:\n(i) Loads or stresses in all critical conditions throughout the range of limitations in 527.309, except that manoeuvring load factors need not exceed the maximum values expected in operation.\n(ii) The effect of altitude upon these loads or stresses.\n(4) The loading spectra must be as severe as those expected in operation including, but not limited to, external cargo operations, if applicable, and ground-air-ground cycles. The loading spectra must be based on loads or stresses determined under paragraph (a)(3) of this section.\n(b) Fatigue tolerance evaluation. It must be shown that the fatigue tolerance of the structure ensures that the probability of catastrophic fatigue failure is extremely remote without establishing replacement times, inspection intervals or other procedures under A527.4 of Appendix A.\n(c) Replacement time evaluation. It must be shown that the probability of catastrophic fatigue failure is extremely remote within a replacement time furnished under A527.4 of Appendix A.\n(d) Fail-safe evaluation. The following apply to fail-safe evaluations:\n(1) It must be shown that all partial failures will become readily detectable under inspection procedures furnished under A527.4 of Appendix A.\n(2) The interval between the time when any partial failure becomes readily detectable under subparagraph (1), and the time when any such failure is expected to reduce the remaining strength of the structure to limit or maximum attainable loads (whichever is less), must be determined.\n(3) It must be shown that the interval determined under subparagraph (2) is long enough, in relation to the inspection intervals and related procedures furnished under A527.4 of Appendix A, to provide a probability of detection great enough to ensure that the probability of catastrophic failure is extremely remote.\n(e) Combination of replacement time and fail-safe evaluations. A component may be evaluated under a combination of paragraphs (c) and (d) of this section. For such component it must be shown that the probability of catastrophic failure is extremely remote with an approved combination of replacement time, inspection intervals, and related procedures furnished under A527.4 of Appendix A.\n(Change 527-2 (92-02-01))",
+     "sha256": "7f311c784f6072dcf9e1ff808630eca8557b476f8d78c125eed3c9a6079623d2",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-c-strength-requirements-canadian-aviation#527_571",
      "guid": null,
      "change_markers": [
       "Change 527-2"
+     ]
+    }
+   ]
+  },
+  "527.573": {
+   "section": "527.573",
+   "subpart": null,
+   "heading": "Damage Tolerance and Fatigue Evaluation of Composite Rotorcraft Structures)",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Damage Tolerance and Fatigue Evaluation of Composite Rotorcraft Structures)",
+     "status": "in_force",
+     "text": "(effective 2014/07/08)\n(a) Each applicant shall evaluate the composite rotorcraft structure under the damage tolerance standards in (d) of this section unless the applicant establishes that a damage tolerance evaluation is impractical within the limits of geometry, inspectability, and good design practice. If an applicant establishes that it is impractical within the limits of geometry, inspectability, and good design practice, the applicant shall do a fatigue evaluation in accordance with (e) of this section.\n(b) The methodology used to establish compliance with this section must be submitted to and approved by the Minister.\n(c) Definitions:\n(1) Catastrophic failure is an event that could prevent continued safe flight and landing.\n(2) Principal Structural Elements (PSEs) are structural elements that contribute significantly to the carrying of flight or ground loads, the failure of which could result in catastrophic failure of the rotorcraft.\n(3) Threat Assessment is an assessment that specifies the locations, types, and sizes of damage, considering fatigue, environmental effects, intrinsic and discrete flaws, and impact or other accidental damage (including the discrete source of the accidental damage) that may occur during manufacture or operation.\n(d) Damage Tolerance Evaluation:\n(1) Each applicant shall show that catastrophic failure due to static and fatigue loads, considering the intrinsic or discrete manufacturing defects or accidental damage, is avoided throughout the operational life or prescribed inspection intervals of the rotorcraft by performing damage tolerance evaluations of the strength of composite PSEs and other parts, detail design points, and fabrication techniques. Each applicant shall account for the effects of material and process variability along with environmental conditions in the strength and fatigue evaluations. Each applicant shall evaluate parts that include PSEs of the airframe, main and tail rotor drive systems, main and tail rotor blades and hubs, rotor controls, fixed and movable control surfaces, engine and transmission mountings, landing gear, other parts, detail design points, and fabrication techniques deemed critical by the Minister. Each damage tolerance evaluation must include:\n(i) the identification of all PSEs;\n(ii) in-flight and ground measurements for determining the loads or stresses for all PSEs for all critical conditions throughout the range of limits in 527.309 (including altitude effects), except that manoeuvring load factors need not exceed the maximum values expected in service;\n(iii) the loading spectra as severe as those expected in service based on loads or stresses determined in (d)(1)(ii) of this section, including external load operations, if applicable, and other operations including high-torque events;\n(iv) a threat assessment for all PSEs that specifies the locations, types, and sizes of damage, considering fatigue, environmental effects, intrinsic and discrete flaws, and impact or other accidental damage (including the discrete source of the accidental damage) that may occur during manufacture or operation; and\n(v) an assessment of the residual strength and fatigue characteristics of all PSEs that supports the replacement times and inspection intervals established in (d)(2) of this section.\n(2) Each applicant shall establish replacement times, inspections, or other procedures for all PSEs to require the repair or replacement of damaged parts before a catastrophic failure. These replacement times, inspections, or other procedures must be included in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by section 527.1529.\n(i) Replacement times for PSEs must be determined by tests, or by analysis supported by tests, and must show that the structure is able to withstand the repeated loads of variable magnitude expected in service. In establishing these replacement times, the following items must be considered:\n(A) damage identified in the threat assessment required by (d)(1)(iv) of this section;\n(B) maximum acceptable manufacturing defects and in-service damage (i.e., those that do not lower the residual strength below ultimate design loads and those that can be repaired to restore ultimate strength); and\n(C) ultimate load strength capability after applying repeated loads.\n(ii) Inspection intervals for PSEs must be established to reveal any damage identified in the threat assessment required by (d)(1)(iv) of this section that may occur from fatigue or other in-service causes before such damage has grown to the extent that the component cannot sustain the required residual strength capability. In establishing these inspection intervals, the following items must be considered:\n(A) the growth rate, including no-growth, of the damage under the repeated loads expected in service determined by tests or analysis supported by tests;\n(B) the required residual strength for the assumed damage established after considering the damage type, inspection interval, detectability of damage, and the techniques adopted for damage detection. The minimum required residual strength is limit load; and\n(C) whether the inspection will detect the damage growth before the minimum residual strength is reached and restored to ultimate load capability, or whether the component will require replacement.\n(3) Each applicant shall consider the effects of damage on stiffness, dynamic behaviour, loads, and functional performance on all PSEs when substantiating the maximum assumed damage size and inspection interval.\n(e) Fatigue Evaluation: If an applicant establishes that the damage tolerance evaluation described in (d) of this section is impractical within the limits of geometry, inspectability, or good design practice, the applicant shall do a fatigue evaluation of the particular composite rotorcraft structure and:\n(1) identify all PSEs considered in the fatigue evaluation;\n(2) identify the types of damage for all PSEs considered in the fatigue evaluation;\n(3) establish supplemental procedures to minimize the risk of catastrophic failure associated with the damages identified in (d) of this section; and\n(4) include these supplemental procedures in the Airworthiness Limitations Section of the Instructions for Continued Airworthiness required by section 527.1529.\nDate modified:\n2024-02-22",
+     "sha256": "3c74304ef277b9cb6655bcfb1219a3319e26f2561dbf026f490b45238fc77f45",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-c-strength-requirements-canadian-aviation#527_573",
+     "guid": null,
+     "change_markers": [
+      "effective 2014/07/08"
      ]
     }
    ]
@@ -1311,9 +1438,28 @@
      "effective": null,
      "heading": "Design",
      "status": "in_force",
-     "text": "(a) The rotorcraft may have no design features or details that experience has shown to be hazardous or unreliable.\n(b) The suitability of each questionable design detail and part must be established by tests.\n527.602 Critical Parts\n(amended 2003/06/23)\n(a) Critical part. A critical part is a part, the failure of which could have a catastrophic effect upon the rotorcraft and for which critical characteristics have been identified which, in turn, must be controlled to ensure the required level of integrity.\n(amended 2009/12/01; previous version)\n(b) If the type design includes critical parts, a critical parts list is established. Procedures are established to define the critical design characteristics, identify processes that affect those characteristics and identify the design change and process change controls necessary for showing compliance with the quality assurance requirements of Part V, Subparts 21, 61, 71 and Part VI, Subpart 5 of the Canadian Aviation Regulations.\n(amended 2009/12/01; previous version)",
-     "sha256": "edd01b0750367bd696c3f03de6e95ad7170ae9d3092f62e006e6cc422c9de3c1",
+     "text": "(a) The rotorcraft may have no design features or details that experience has shown to be hazardous or unreliable.\n(b) The suitability of each questionable design detail and part must be established by tests.",
+     "sha256": "336d7bae56a3b1b78e3705908aadf4cd434f648154a4f69f31c0ab6a34a21012",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_601",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "527.602": {
+   "section": "527.602",
+   "subpart": null,
+   "heading": "Critical Parts",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Critical Parts",
+     "status": "in_force",
+     "text": "(amended 2003/06/23)\n(a) Critical part. A critical part is a part, the failure of which could have a catastrophic effect upon the rotorcraft and for which critical characteristics have been identified which, in turn, must be controlled to ensure the required level of integrity.\n(amended 2009/12/01; previous version)\n(b) If the type design includes critical parts, a critical parts list is established. Procedures are established to define the critical design characteristics, identify processes that affect those characteristics and identify the design change and process change controls necessary for showing compliance with the quality assurance requirements of Part V, Subparts 21, 61, 71 and Part VI, Subpart 5 of the Canadian Aviation Regulations.\n(amended 2009/12/01; previous version)",
+     "sha256": "391fae157d07f5c0cdc4a89a1ed26aefd3045c5d5f9214ad10204f31bc68a32b",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_602",
      "guid": null,
      "change_markers": [
       "amended 2003/06/23",
@@ -1414,6 +1560,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_610",
      "guid": null,
      "change_markers": [
+      "effective 2014/07/08",
       "Change 527-4"
      ]
     }
@@ -1454,8 +1601,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_613",
      "guid": null,
      "change_markers": [
-      "Change 527-2",
-      "amended 2003/11/19"
+      "amended 2003/11/19",
+      "Change 527-2"
      ]
     }
    ]
@@ -1808,7 +1955,9 @@
      "sha256": "62c50c4dbf74905145e8849b3bce23897254eaa405e2d5f63df2244da60d407b",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_685",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2020/01/14"
+     ]
     }
    ]
   },
@@ -2114,7 +2263,10 @@
      "sha256": "3ce90bcca96d75508bbd079aca999a7059adc4a5ca880e4a647409e489a8be90",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_773",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2020/01/14",
+      "effective 2019/08/15"
+     ]
     }
    ]
   },
@@ -2541,7 +2693,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-e-powerplant-canadian-aviation-regulations#527_903",
      "guid": null,
      "change_markers": [
-      "Change 527-1"
+      "Change 527-1",
+      "effective 2024/01/24"
      ]
     }
    ]
@@ -3356,11 +3509,6 @@
       "Change 527-4"
      ]
     }
-   ],
-   "history_notes": [
-    "Paragraph (b)(1)(ii) and (iii) are Canadian variations (Change 527-1, 1989; 527-2, 1992).",
-    "Change 527-4 (published 2002-06-01) amended (b)(1)(iii) to correct the terminology (NPA 2000-99). The wording in force at Change 527-3 differs from the current text and is not loaded.",
-    "No change to this section from 527-5 to 527-14 that affects (b): the current (b) wording is the wording at Change 527-8."
    ]
   },
   "527.1121": {
@@ -3475,28 +3623,9 @@
      "effective": null,
      "heading": "Mixture Controls",
      "status": "in_force",
-     "text": "If there are mixture controls, each engine must have a separate control and the controls must be arranged to allow:\n(a) Separate control of each engine; and\n(b) Simultaneous control of all engines.",
-     "sha256": "92bf064b0e1c7fa3fcb83a48480ccd555247d2a2c192acd501ca5b6e13fe287e",
+     "text": "If there are mixture controls, each engine must have a separate control and the controls must be arranged to allow:\n(a) Separate control of each engine; and\n(b) Simultaneous control of all engines.\n[527.1151 Rotor Brake Controls\n(a) It must be impossible to apply the rotor brake inadvertently in flight.\n(b) There must be means to warn the crew if the rotor brake has not been completely released before takeoff .\n(Change 527-4)",
+     "sha256": "e0b07557c904bfb3eec5bad0bc96a46dbb381df5ef251d2bbad2180bb0903e50",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-e-powerplant-canadian-aviation-regulations#527_1147",
-     "guid": null,
-     "change_markers": []
-    }
-   ]
-  },
-  "527.1151": {
-   "section": "527.1151",
-   "subpart": null,
-   "heading": "[527.1151 Rotor Brake Controls",
-   "versions": [
-    {
-     "amendment": "current",
-     "seq": null,
-     "effective": null,
-     "heading": "[527.1151 Rotor Brake Controls",
-     "status": "in_force",
-     "text": "(a) It must be impossible to apply the rotor brake inadvertently in flight.\n(b) There must be means to warn the crew if the rotor brake has not been completely released before takeoff .\n(Change 527-4)",
-     "sha256": "e65afc0997dc2321d9a4925df9608d42acfd80f1ae60f89b3f0f5220405e4e88",
-     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-e-powerplant-canadian-aviation-regulations#527_1151",
      "guid": null,
      "change_markers": [
       "Change 527-4"
@@ -3723,10 +3852,6 @@
       "amended 2004/12/01"
      ]
     }
-   ],
-   "history_notes": [
-    "Canadian requirement (FAR: no equivalent text). Amended 2004-12-01: the wording at Change 527-3 differs from the current text and is not loaded.",
-    "Unchanged from 2004-12-01 through Change 527-8: the current text is the wording at Change 527-8."
    ]
   },
   "527.1303": {
@@ -3764,6 +3889,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1305",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-1",
       "Change 527-4"
      ]
@@ -3804,7 +3930,9 @@
      "sha256": "0e154a88f4ac6574610c49b6e7ea4cde20c7d7af682e3ab913b92c2fb5509081",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1309",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -3823,7 +3951,9 @@
      "sha256": "24a9a18f151fdfffad43a69a8fa725f05e63031ab5382a635c1fefe0ff97ba4d",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1316",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2014/07/08"
+     ]
     }
    ]
   },
@@ -3959,6 +4089,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1329",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-4"
      ]
     }
@@ -4022,7 +4153,9 @@
      "sha256": "1f33385ce2455fd195f5449ff2400483f9516971ae5bc801e238b7253c6259aa",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1353",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4424,8 +4557,9 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1457",
      "guid": null,
      "change_markers": [
-      "Change 527-1",
-      "amended 2009/05/11"
+      "effective 2014/07/08",
+      "amended 2009/05/11",
+      "Change 527-1"
      ]
     }
    ]
@@ -4446,8 +4580,9 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1459",
      "guid": null,
      "change_markers": [
-      "Change 527-1",
-      "amended 2009/05/11"
+      "effective 2014/07/08",
+      "amended 2009/05/11",
+      "Change 527-1"
      ]
     }
    ]
@@ -4725,7 +4860,9 @@
      "sha256": "7a268fe5c220829e0fcfb8927035d63bbcba0b6febf7a91efa53fd29f67a8fd4",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1545",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4764,6 +4901,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1549",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-1",
       "Change 527-4"
      ]
@@ -4823,7 +4961,9 @@
      "sha256": "870438c9d9a6dc4d30a23cfd5845a4778c39ccdcd298f00d276ca7fb18a362bb",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1555",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4844,9 +4984,6 @@
      "guid": null,
      "change_markers": []
     }
-   ],
-   "history_notes": [
-    "Paragraph (c)(3) (fuel and oil capacity in litres) is a First Edition (1986) Canadian variation with no later change: the current (c)(3) is the wording at Change 527-3 and 527-8."
    ]
   },
   "527.1559": {
@@ -4925,10 +5062,6 @@
       "Change 527-4"
      ]
     }
-   ],
-   "history_notes": [
-    "Paragraph (e) (use of metric units) and (f) (reference to operating rules) were First Edition (1986) Canadian variations, parallel to AWM 525.1581(e).",
-    "Change 527-4 (published 2002-06-01) cancelled (e)(2), (e)(3) and (f) (NPA 2000-100) and (e)(1) (NPA 2001-014). The (e) wording at Change 527-3 is not loaded; it needs an archived or paper copy of AWM 527 before June 2002."
    ]
   },
   "527.1583": {
@@ -4948,9 +5081,6 @@
      "guid": null,
      "change_markers": []
     }
-   ],
-   "history_notes": [
-    "Paragraph (h) (ambient temperature limitations) is a First Edition (1986) Canadian variation with no later change: the current (h) is the wording at Change 527-3 and 527-8."
    ]
   },
   "527.1585": {
@@ -4988,7 +5118,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1587",
      "guid": null,
      "change_markers": [
-      "amended 2009/05/11"
+      "amended 2009/05/11",
+      "effective 2024/01/24"
      ]
     }
    ]
@@ -5012,6 +5143,5 @@
     }
    ]
   }
- },
- "history_source": "AWM 527 preamble (Changes 527-1 to 527-14), tc.canada.ca, read 2026-10-21"
+ }
 }

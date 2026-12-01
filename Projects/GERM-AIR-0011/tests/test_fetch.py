@@ -61,6 +61,61 @@ class AwmBuild(unittest.TestCase):
         self.assertIn("(e) [Deleted].", v["text"])
         self.assertEqual(secs["527.1581"]["heading"], "General")
 
+    def test_every_heading_form_is_caught(self):
+        page = ('<h2 id="529_1">529.1 Applicability</h2><p>(a) text one.</p>'
+                '<h2 class="mrgn-bttm-0">External Loads</h2><p><strong>(amended 1999/12/01)</strong></p>'
+                '<h3 class="mrgn-bttm-0" id="529_865">529.865 External Loads</h3><p>(a) text two.</p>'
+                '<h3 class="mrgn-bttm-0">529.573 Damage Tolerance</h3><p>(a) text three.</p>'
+                '<h3 class="text-center" id="529_1301_1">529.1301-1 Cold Soak</h3><p>(a) text four.</p><footer>')
+        secs = build_awm.sections_from_page("529", page, "https://x")
+        self.assertEqual(list(secs), ["529.1", "529.865", "529.573", "529.1301-1"])
+        self.assertEqual(secs["529.865"]["heading"], "External Loads")
+        self.assertIn("text one", secs["529.1"]["versions"][0]["text"])
+        self.assertNotIn("External Loads", secs["529.1"]["versions"][0]["text"])
+        self.assertEqual(secs["529.573"]["versions"][0]["source"], "https://x#529_573")
+        self.assertEqual(secs["529.865"]["versions"][0]["source"], "https://x#529_865")
+
+    def test_markers_keep_the_dated_forms_in_text_order(self):
+        text = "a (effective 2024/01/24) b (amended 2009/05/11) c (Change 527-4) d (effective 2024/01/24)"
+        self.assertEqual(build_awm.markers_from_text("527", text),
+                         ["effective 2024/01/24", "amended 2009/05/11", "Change 527-4"])
+
+    def test_remark_recomputes_from_stored_text(self):
+        book = {"sections": {"527.1309": {"versions": [
+            {"text": "x (effective 2024/01/24)", "change_markers": []}]}}}
+        self.assertEqual(build_awm.remark(book, "527"), 1)
+        self.assertEqual(book["sections"]["527.1309"]["versions"][0]["change_markers"],
+                         ["effective 2024/01/24"])
+        self.assertEqual(build_awm.remark(book, "527"), 0)
+
+    def test_live_awm_markers_match_the_text(self):
+        book = json.loads((DATA / "awm-527.json").read_text())
+        for sec in book["sections"].values():
+            for v in sec["versions"]:
+                self.assertEqual(v["change_markers"], build_awm.markers_from_text("527", v["text"]),
+                                 sec["section"])
+        self.assertIn("effective 2024/01/24",
+                      book["sections"]["527.1309"]["versions"][0]["change_markers"])
+
+    def test_live_rotorcraft_books_hold_the_sections_that_were_missed(self):
+        b527 = json.loads((DATA / "awm-527.json").read_text())
+        b529 = json.loads((DATA / "awm-529.json").read_text())
+        for sec in ("527.1", "527.2", "527.573", "527.602", "527.865", "527.1301-1"):
+            self.assertIn(sec, b527["sections"])
+        for sec in ("529.1", "529.865", "529.1581", "529.1583", "529.1585", "529.1587", "529.1589"):
+            self.assertIn(sec, b529["sections"])
+        self.assertGreaterEqual(len(b527["sections"]), 252)
+        self.assertGreaterEqual(len(b529["sections"]), 309)
+
+    def test_live_part29_file(self):
+        book = json.loads((DATA / "14cfr-29.json").read_text())
+        self.assertGreaterEqual(len(book["sections"]), 330)
+        self.assertEqual([v["amendment"] for v in book["sections"]["29.865"]["versions"]],
+                         ["29-12", "29-30", "29-43"])
+        for s in book["sections"].values():
+            seqs = [v["seq"] for v in s["versions"]]
+            self.assertEqual(seqs, sorted(seqs), s["section"])
+
     def test_preamble_changes(self):
         text = "Change 527-3\nEffective: January 3, 1994\nblah\nChange 527-8\nPublished: 30 June 2009"
         ch = build_awm.changes_from_preamble("527", text)

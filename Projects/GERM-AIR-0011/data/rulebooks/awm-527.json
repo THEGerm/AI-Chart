@@ -143,8 +143,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_25",
      "guid": null,
      "change_markers": [
-      "Change 527-4",
-      "amended 2009/05/11"
+      "amended 2009/05/11",
+      "Change 527-4"
      ]
     }
    ]
@@ -326,7 +326,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-b-flight-canadian-aviation-regulations-cars#527_75",
      "guid": null,
      "change_markers": [
-      "amended 2009/05/11"
+      "amended 2009/05/11",
+      "effective 2024/01/24"
      ]
     }
    ]
@@ -1295,7 +1296,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-c-strength-requirements-canadian-aviation#527_571",
      "guid": null,
      "change_markers": [
-      "Change 527-2"
+      "Change 527-2",
+      "effective 2014/07/08"
      ]
     }
    ]
@@ -1414,6 +1416,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_610",
      "guid": null,
      "change_markers": [
+      "effective 2014/07/08",
       "Change 527-4"
      ]
     }
@@ -1454,8 +1457,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_613",
      "guid": null,
      "change_markers": [
-      "Change 527-2",
-      "amended 2003/11/19"
+      "amended 2003/11/19",
+      "Change 527-2"
      ]
     }
    ]
@@ -1808,7 +1811,9 @@
      "sha256": "62c50c4dbf74905145e8849b3bce23897254eaa405e2d5f63df2244da60d407b",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_685",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2020/01/14"
+     ]
     }
    ]
   },
@@ -2114,7 +2119,10 @@
      "sha256": "3ce90bcca96d75508bbd079aca999a7059adc4a5ca880e4a647409e489a8be90",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-design-construction-canadian-aviation#527_773",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2020/01/14",
+      "effective 2019/08/15"
+     ]
     }
    ]
   },
@@ -2541,7 +2549,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-e-powerplant-canadian-aviation-regulations#527_903",
      "guid": null,
      "change_markers": [
-      "Change 527-1"
+      "Change 527-1",
+      "effective 2024/01/24"
      ]
     }
    ]
@@ -3764,6 +3773,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1305",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-1",
       "Change 527-4"
      ]
@@ -3804,7 +3814,9 @@
      "sha256": "0e154a88f4ac6574610c49b6e7ea4cde20c7d7af682e3ab913b92c2fb5509081",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1309",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -3823,7 +3835,9 @@
      "sha256": "24a9a18f151fdfffad43a69a8fa725f05e63031ab5382a635c1fefe0ff97ba4d",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1316",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2014/07/08"
+     ]
     }
    ]
   },
@@ -3959,6 +3973,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1329",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-4"
      ]
     }
@@ -4022,7 +4037,9 @@
      "sha256": "1f33385ce2455fd195f5449ff2400483f9516971ae5bc801e238b7253c6259aa",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1353",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4424,8 +4441,9 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1457",
      "guid": null,
      "change_markers": [
-      "Change 527-1",
-      "amended 2009/05/11"
+      "effective 2014/07/08",
+      "amended 2009/05/11",
+      "Change 527-1"
      ]
     }
    ]
@@ -4446,8 +4464,9 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-f-equipment-canadian-aviation-regulations-cars#527_1459",
      "guid": null,
      "change_markers": [
-      "Change 527-1",
-      "amended 2009/05/11"
+      "effective 2014/07/08",
+      "amended 2009/05/11",
+      "Change 527-1"
      ]
     }
    ]
@@ -4725,7 +4744,9 @@
      "sha256": "7a268fe5c220829e0fcfb8927035d63bbcba0b6febf7a91efa53fd29f67a8fd4",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1545",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4764,6 +4785,7 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1549",
      "guid": null,
      "change_markers": [
+      "effective 2024/01/24",
       "Change 527-1",
       "Change 527-4"
      ]
@@ -4823,7 +4845,9 @@
      "sha256": "870438c9d9a6dc4d30a23cfd5845a4778c39ccdcd298f00d276ca7fb18a362bb",
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1555",
      "guid": null,
-     "change_markers": []
+     "change_markers": [
+      "effective 2024/01/24"
+     ]
     }
    ]
   },
@@ -4988,7 +5012,8 @@
      "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-527-normal-category-rotorcraft/airworthiness-manual-chapter-527-subchapter-g-operating-limitations-information-canadian#527_1587",
      "guid": null,
      "change_markers": [
-      "amended 2009/05/11"
+      "amended 2009/05/11",
+      "effective 2024/01/24"
      ]
     }
    ]

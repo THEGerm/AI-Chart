@@ -29,6 +29,14 @@ The plan the build started from is [docs/plan-rev2-2026-10-21.md](docs/plan-rev2
 
 TC publishes only the current AWM text. When a basis cites an older Change, for example AWM 527 Change 527-3 in the Bell 407 basis, the page shows the current text with a warning. Example: 527.1581(e) was deleted at Change 527-4, so its 527-3 text is not on the TC site.
 
+## Known gaps
+
+- **AWM change markers come in three forms**: "(Change 527-4)", "(amended 2009/05/11)" and "(effective 2024/01/24)". The page lists all three, in text order. The dated forms carry the date of the amendment, which is earlier than the date the Change was published, and no table here ties a date to a Change number.
+- **Some AWM 527 sections are missing** from `awm-527.json`: 527.1, 527.2, 527.573 and 527.602 at least. The builder splits each subchapter page on its section headings and these did not match. Fixing it needs a fresh pull from tc.canada.ca.
+- **Levels are held by section.** A basis that holds one paragraph at another level, for example 527.25(c), is shown at the section's level with a note.
+- **Part 29, Part 25 and their AWM chapters are not loaded.**
+- `python3 Projects/GERM-AIR-0011/fetch/build_awm.py 527 --remark` recomputes the markers from the stored text, with no network.
+
 ## Refreshing the data
 
 Run these from a computer that holds the DRS key. The key never goes in this repo.

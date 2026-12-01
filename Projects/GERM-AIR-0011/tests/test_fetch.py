@@ -61,6 +61,28 @@ class AwmBuild(unittest.TestCase):
         self.assertIn("(e) [Deleted].", v["text"])
         self.assertEqual(secs["527.1581"]["heading"], "General")
 
+    def test_markers_keep_the_dated_forms_in_text_order(self):
+        text = "a (effective 2024/01/24) b (amended 2009/05/11) c (Change 527-4) d (effective 2024/01/24)"
+        self.assertEqual(build_awm.markers_from_text("527", text),
+                         ["effective 2024/01/24", "amended 2009/05/11", "Change 527-4"])
+
+    def test_remark_recomputes_from_stored_text(self):
+        book = {"sections": {"527.1309": {"versions": [
+            {"text": "x (effective 2024/01/24)", "change_markers": []}]}}}
+        self.assertEqual(build_awm.remark(book, "527"), 1)
+        self.assertEqual(book["sections"]["527.1309"]["versions"][0]["change_markers"],
+                         ["effective 2024/01/24"])
+        self.assertEqual(build_awm.remark(book, "527"), 0)
+
+    def test_live_awm_markers_match_the_text(self):
+        book = json.loads((DATA / "awm-527.json").read_text())
+        for sec in book["sections"].values():
+            for v in sec["versions"]:
+                self.assertEqual(v["change_markers"], build_awm.markers_from_text("527", v["text"]),
+                                 sec["section"])
+        self.assertIn("effective 2024/01/24",
+                      book["sections"]["527.1309"]["versions"][0]["change_markers"])
+
     def test_preamble_changes(self):
         text = "Change 527-3\nEffective: January 3, 1994\nblah\nChange 527-8\nPublished: 30 June 2009"
         ch = build_awm.changes_from_preamble("527", text)

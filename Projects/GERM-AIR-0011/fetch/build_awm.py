@@ -91,6 +91,30 @@ def changes_from_preamble(chapter, page_text):
     return out
 
 
+def markers_from_text(chapter, text):
+    """Change markers in a section text, in the order they first appear.
+
+    TC marks a change three ways: "(Change 527-4)", "(amended 2009/05/11)" and
+    "(effective 2024/01/24)". All three are kept. The dated forms carry the date
+    of the amendment, which is earlier than the date the Change was published.
+    """
+    found = re.findall(r"Change\s*%s-\d+|amended \d{4}/\d{2}/\d{2}|effective \d{4}/\d{2}/\d{2}"
+                       % chapter, text)
+    return list(dict.fromkeys(re.sub(r"\s+", " ", m) for m in found))
+
+
+def remark(book, chapter):
+    """Recompute change_markers from the text already in a rulebook. No network."""
+    changed = 0
+    for sec in book["sections"].values():
+        for v in sec["versions"]:
+            new = markers_from_text(chapter, v.get("text") or "")
+            if v.get("change_markers") != new:
+                v["change_markers"] = new
+                changed += 1
+    return changed
+
+
 def sections_from_page(chapter, raw, url):
     """Split a subchapter page on <h3 id="527_1093"> headings."""
     out = {}
@@ -103,14 +127,13 @@ def sections_from_page(chapter, raw, url):
         heading = to_text(h.group(2))
         heading = re.sub(r"^%s\s*" % re.escape(sec), "", heading).strip()
         text = to_text(body)
-        markers = sorted(set(re.findall(r"Change\s*%s-\d+" % chapter, text)) |
-                         set(re.findall(r"amended \d{4}/\d{2}/\d{2}", text)))
+        markers = markers_from_text(chapter, text)
         out[sec] = {"section": sec, "subpart": None, "heading": heading, "versions": [{
             "amendment": "current", "seq": None, "effective": None, "heading": heading,
             "status": "in_force", "text": text,
             "sha256": hashlib.sha256(text.encode()).hexdigest(),
             "source": "%s#%s_%s" % (url, chapter, h.group(1)), "guid": None,
-            "change_markers": [re.sub(r"\s+", " ", m) for m in markers],
+            "change_markers": markers,
         }]}
     return out
 
@@ -145,7 +168,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("chapter")
     ap.add_argument("--cache", help="folder to cache fetched pages")
+    ap.add_argument("--remark", action="store_true",
+                    help="recompute change_markers from the stored text; no network")
     a = ap.parse_args()
+    if a.remark:
+        out = OUT_DIR / ("awm-%s.json" % a.chapter)
+        book = json.loads(out.read_text())
+        n = remark(book, a.chapter)
+        out.write_text(json.dumps(book, indent=1, ensure_ascii=False))
+        print("%s: change_markers recomputed on %d section versions -> %s" % (book["rulebook"], n, out))
+        return
     book = build(a.chapter, a.cache)
     out = OUT_DIR / ("awm-%s.json" % a.chapter)
     out.write_text(json.dumps(book, indent=1, ensure_ascii=False))

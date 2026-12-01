@@ -1,0 +1,1998 @@
+{
+ "rulebook": "AWM 529",
+ "authority": "TCCA",
+ "id": "awm-529",
+ "title": "AWM Chapter 529, Transport Category Rotorcraft",
+ "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft-canadian-aviation-regulations-cars",
+ "built": "2026-12-01",
+ "confidence": "current-only",
+ "note": "TC publishes the current text only. Text at an earlier Change is not shown unless an archived copy is loaded; check the change markers.",
+ "amendments": [],
+ "sections": {
+  "529.301": {
+   "section": "529.301",
+   "subpart": null,
+   "heading": "Loads",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Loads",
+     "status": "in_force",
+     "text": "(a) Strength requirements are specified in terms of limit loads (the maximum loads to be expected in service) and ultimate loads (limit loads multiplied by prescribed factors of safety). Unless otherwise provided, prescribed loads are limit loads.\n(b) Unless otherwise provided, the specified air, ground, and water loads shall be placed in equilibrium with inertia forces, considering each item of mass in the rotorcraft. These loads shall be distributed to closely approximate or conservatively represent actual conditions.\n(c) If deflections under load would significantly change the distribution of external or internal loads, this redistribution shall be taken into account.",
+     "sha256": "52dfad00e375da30af12b12899d99761bfa8bb42a99fc8496a2f33f909b13f38",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_301",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.303": {
+   "section": "529.303",
+   "subpart": null,
+   "heading": "Factor of Safety",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Factor of Safety",
+     "status": "in_force",
+     "text": "Unless otherwise provided, a factor of safety of 1.5 shall be used. This factor applies to external and inertia loads unless its application to the resulting internal stresses is more conservative.",
+     "sha256": "4df05b7cd3faffa415a0af90066d3e7a4bb1cf6bc39b98eb180880c7a0751fb3",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_303",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.305": {
+   "section": "529.305",
+   "subpart": null,
+   "heading": "Strength and Deformation",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Strength and Deformation",
+     "status": "in_force",
+     "text": "(a) The structure shall be able to support limit loads without detrimental or permanent deformation. At any load up to limit loads, the deformation may not interfere with safe operation.\n(b) The structure shall be able to support ultimate loads without failure. This shall be demonstrated by:\n(1) applying ultimate loads to the structure in a static test for at least 3 seconds; or\n(2) dynamic tests simulating actual load application.",
+     "sha256": "362b8f7d8a133bf35806c2f0686c09446d0b589d1e31479c606b640f12bb5824",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_305",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.307": {
+   "section": "529.307",
+   "subpart": null,
+   "heading": "Proof of Structure",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Proof of Structure",
+     "status": "in_force",
+     "text": "(a) Compliance with the strength and deformation requirements of this subchapter shall be demonstrated for each critical loading condition accounting for the environment to which the structure will be exposed in operation. Structural analysis (static or fatigue) may be used only if the structure conforms to those for which experience has demonstrated this method to be reliable. In other cases, substantiating load tests shall be made.\n(b) Proof of compliance with the strength requirements of this subchapter shall include:\n(1) dynamic and endurance tests of rotors, rotor drives, and rotor controls;\n(2) limit load tests of the control system, including control surfaces;\n(3) operation tests of the control system;\n(4) flight stress measurement tests;\n(5) landing gear drop tests; and\n(6) any additional tests required for new or unusual design features.",
+     "sha256": "40583829f872891cab1f36f50b77a992bd3110edd0b834cafccf72310f0ba9cd",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_307",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.309": {
+   "section": "529.309",
+   "subpart": null,
+   "heading": "Design Limitations",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Design Limitations",
+     "status": "in_force",
+     "text": "The following values and limitations shall be established to demonstrate compliance with the structural requirements of this subchapter:\n(a) the design maximum and design minimum weights;\n(b) the main rotor r.p.m. ranges, power-on and power-off;\n(c) the maximum forward speeds for each main rotor r.p.m. within the ranges determined under (b) of this section;\n(d) the maximum rearward and sideward flight speeds;\n(e) the centre of gravity limits corresponding to the limitations determined under (b), (c), and (d) of this section;\n(f) the rotational speed ratios between each powerplant and each connected rotating component; and\n(g) the positive and negative limit manoeuvring load factors.",
+     "sha256": "f795679efd3d8cb17be2cbbd4856dcac1033210fa91c78bd14202647ff4edab3",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_309",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.321": {
+   "section": "529.321",
+   "subpart": null,
+   "heading": "General",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "General",
+     "status": "in_force",
+     "text": "(a) The flight load factor shall be assumed to act normal to the longitudinal axis of the rotorcraft, and to be equal in magnitude and opposite in direction to the rotorcraft inertia load factor at the centre of gravity.\n(b) Compliance with the flight load requirements of this subchapter: shall be demonstrated:\n(1) at each weight from the design minimum weight to the design maximum weight; and\n(2) with any practical distribution of disposable load within the operating limitations in the Rotorcraft Flight Manual.",
+     "sha256": "2628cd00772b90179d412ec8f0972a3b55560b9f222793264a45f943a9a34dec",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_321",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.337": {
+   "section": "529.337",
+   "subpart": null,
+   "heading": "Limit Manoeuvring Load Factor",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Limit Manoeuvring Load Factor",
+     "status": "in_force",
+     "text": "The rotorcraft shall be designed for:\n(a) a limit manoeuvring load factor ranging from a positive limit of 3.5 to a negative limit of -1.0; or\n(b) any positive limit manoeuvring load factor not less than 2.0 and any negative limit manoeuvring load factor of not less than -0.5, for which:\n(1) the probability of being exceeded is demonstrated by analysis and flight tests to be extremely remote; and\n(2) the selected values are appropriate to each weight condition between the design maximum and design minimum weights.",
+     "sha256": "d7905cc82be460c1025ced6af4e8a62364fabc7d73cba23602986e330c11faa8",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_337",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.339": {
+   "section": "529.339",
+   "subpart": null,
+   "heading": "Resultant Limit Manoeuvring Loads",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Resultant Limit Manoeuvring Loads",
+     "status": "in_force",
+     "text": "The loads resulting from the application of limit manoeuvring load factors are assumed to act at the centre of each rotor hub and at each auxiliary lifting surface, and to act in directions and with distributions of load among the rotors and auxiliary lifting surfaces, so as to represent each critical manoeuvring condition, including power-on and power-off flight with the maximum design rotor tip speed ratio. The rotor tip speed ratio is the ratio of the rotorcraft flight velocity component in the plane of the rotor disc to the rotational tip speed of the rotor blades, and is expressed as follows:\nWhere:\nV = The airspeed along the flight path (f.p.s.);\na = The angle between the projection, in the plane of symmetry, of the axis of no feathering and a line perpendicular to the flight path (radians, positive when axis is pointing aft);\nW =The angular velocity of rotor (radians per second); and\nR = The rotor radius (ft.).",
+     "sha256": "1562ea9fec9b2823b2d63945b8271dec012241844b711fcf7e468eca927cafa9",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_339",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.341": {
+   "section": "529.341",
+   "subpart": null,
+   "heading": "Gust Loads",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Gust Loads",
+     "status": "in_force",
+     "text": "Each rotorcraft shall be designed to withstand, at each critical airspeed including hovering, the loads resulting from vertical and horizontal gusts of 30 feet per second.",
+     "sha256": "2086dd747bfdafcfdaaaa49b088b9dfaafa9e20ab5847929d8538996cf4b47de",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_341",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.351": {
+   "section": "529.351",
+   "subpart": null,
+   "heading": "Yawing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Yawing Conditions",
+     "status": "in_force",
+     "text": "(a) Each rotorcraft shall be designed for the loads resulting from the manoeuvres specified in (b) and (c) of this section, with:\n(1) unbalanced aerodynamic moments about the centre of gravity which the aircraft reacts to in a rational or conservative manner considering the principal masses furnishing the reacting inertia forces; and\n(2) maximum main rotor speed.\n(b) To produce the load required in (a) of this section, in unaccelerated flight with zero yaw, at forward speeds from zero up to 0.6 VNE:\n(1) displace the cockpit directional control suddenly to the maximum deflection limited by the control stops or by the maximum pilot force specified in section 529.397 (a);\n(amended 1998/10/29)\n(2) attain a resulting sideslip angles or 90°, whichever is less; and\n(3) return the directional control suddenly to neutral.\n(c) To produce the load required in (a) of this section, in unaccelerated flight with zero yaw, at forward speeds from 0.6 VNE up to VNE or VH, whichever is less:\n(1) displace the cockpit directional control suddenly to the maximum deflection limited by the control stops or by the maximum pilot force specified in section 529.397 (a);\n(amended 1998/10/29)\n(2) attain a resulting sideslip angle or 15°, whichever is less, at the lesser speed of VNE or VH;\n(3) vary the sideslip angles of (b)(2) and (c)(2) of this section directly with speed; and\n(4) return the directional control suddenly to neutral.",
+     "sha256": "ca54fae34404451117438220c11551357d40403e6c576386edce662386f47923",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_351",
+     "guid": null,
+     "change_markers": [
+      "amended 1998/10/29"
+     ]
+    }
+   ]
+  },
+  "529.361": {
+   "section": "529.361",
+   "subpart": null,
+   "heading": "Engine Torque",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Engine Torque",
+     "status": "in_force",
+     "text": "The limit engine torque may not be less than the following:\n(a) for turbine engines, the highest of:\n(1) the mean torque for maximum continuous power multiplied by 1.25;\n(2) the torque required by section 529.923;\n(3) the torque required by section 529.927; or\n(4) the torque imposed by sudden engine stoppage due to malfunction or structural failure (such as compressor jamming);\n(b) for reciprocating engines, the mean torque for maximum continuous power multiplied by:\n(1) 1.33, for engines with five or more cylinders; and\n(2) two, three, and four, for engines with four, three, and two cylinders, respectively.",
+     "sha256": "3b14af6a47f1650c0f21b8ccd40ed6ae0bda565da68900715d8de5ba8db80a29",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_361",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.391": {
+   "section": "529.391",
+   "subpart": null,
+   "heading": "General",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "General",
+     "status": "in_force",
+     "text": "Each auxiliary rotor, each fixed or movable stabilizing or control surface, and each system operating any flight control shall meet the requirements of sections 529.395 through 529.399, 529.411, and 529.427.\n(amended 1998/10/29)",
+     "sha256": "1d2d85a6c828907156e2974dcfdbb4c87666451410463ba449f9bbdd366dd5e7",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_391",
+     "guid": null,
+     "change_markers": [
+      "amended 1998/10/29"
+     ]
+    }
+   ]
+  },
+  "529.395": {
+   "section": "529.395",
+   "subpart": null,
+   "heading": "Control System",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Control System",
+     "status": "in_force",
+     "text": "(a) The reaction to the loads prescribed in section 529.397 shall be provided by:\n(1) the control stops only;\n(2) the control locks only;\n(3) the irreversible mechanism only (with the mechanism locked and with the control surface in the critical positions for the effective parts of the system within its limit of motion);\n(4) the attachment of the control system to the rotor blade pitch control horn only (with the control in the critical positions for the affected parts of the system within the limits of its motion); and\n(5) the attachment of the control system to the control surface horn (with the control in the critical positions for the affected parts of the system within the limits of its motion).\n(b) Each primary control system, including its supporting structure, shall be designed as follows:\n(1) the system shall withstand loads resulting from the limit pilot forces prescribed in section 529.397;\n(2) notwithstanding (b)(3) of this section, when power-operated actuator controls or power boost controls are used, the system shall also withstand the loads resulting from the limit pilot forces prescribed in section 529.397 in conjunction with the forces output of each normally energized power device, including any single power boost or actuator system failure;\n(3) if the system design or the normal operating loads are such that a part of the system cannot react to the limit pilot forces prescribed in section 529.397, that part of the system shall be designed to withstand the maximum loads that can be obtained in normal operation. The minimum design loads shall, in any case, provide a rugged system for service use, including consideration of fatigue, jamming, ground gusts, control inertia, and friction loads. In the absence of a rational analysis, the design loads resulting from 0.60 of the specified limit pilot forces are acceptable minimum design loads; and\n(4) if operational loads may be exceeded through jamming, ground gusts, control inertia, or friction, the system shall withstand the limit pilot forces specified in section 529.397, without yielding.",
+     "sha256": "8d1b5fbfcdc038af05cbdfe87fe3a68cfae6a46ca7fdbca8a02c1facde5f38f1",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_395",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.397": {
+   "section": "529.397",
+   "subpart": null,
+   "heading": "Limit Pilot Forces and Torques",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Limit Pilot Forces and Torques",
+     "status": "in_force",
+     "text": "(a) Except as provided in (b) of this section, the limit pilot forces are as follows:\n(1) for foot controls, 130 pounds; and\n(2) for stick controls, 100 pounds fore and aft, and 67 pounds laterally.\n(b) For flap, tab, stabilizer, rotor brake, and landing gear operating controls, the following apply (R = radius in inches):\n(1) crank, wheel, and lever controls, (1 + R)/3 x 50 pounds, but not less than 50 pounds nor more than 100 pounds for hand operated controls or 130 pounds for foot operated controls, applied at any angle within 20 degrees of the plane of motion of the control; and\n(2) twist controls, 80R inch-pounds.",
+     "sha256": "be168689d812da87170af77a13f6c02a2a5a11cbb85bc668e890d85c80b26df8",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_397",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.399": {
+   "section": "529.399",
+   "subpart": null,
+   "heading": "Dual Control System",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Dual Control System",
+     "status": "in_force",
+     "text": "Each dual primary flight control system shall be able to withstand the loads that result when pilot forces not less than 0.75 times those obtained under section 529.395 are applied:\n(a) in opposition; and\n(b) in the same direction.",
+     "sha256": "fd9c8b9860a79d147b8913969ade50b6d39c8f1a109df1095b016a3b015819d5",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_399",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.411": {
+   "section": "529.411",
+   "subpart": null,
+   "heading": "Ground Clearance: Tail Rotor Guard",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Clearance: Tail Rotor Guard",
+     "status": "in_force",
+     "text": "(a) It shall be impossible for the tail rotor to contact the landing surface during a normal landing.\n(b) If a tail rotor guard is required to demonstrate compliance with (a) of this section:\n(1) suitable design loads shall be established for the guard; and\n(2) the guard and its supporting structure shall be designed to withstand those loads.",
+     "sha256": "85f405980beae2865eb40634f4dc6eae9a85e16de2726b51aa42af4501fb20fd",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_411",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.427": {
+   "section": "529.427",
+   "subpart": null,
+   "heading": "Unsymmetrical Loads",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Unsymmetrical Loads",
+     "status": "in_force",
+     "text": "(a) Horizontal tail surfaces and their supporting structure shall be designed for unsymmetrical loads arising from yawing and rotor wake effects in combination with the prescribed flight conditions.\n(b) To meet the design criteria of (a) of this section, in the absence of more rational data, both of the following shall be met:\n(1) one hundred percent of the maximum loading from the symmetrical flight conditions acts on the surface on one side of the plane of symmetry, and no loading acts on the other side; and\n(2) fifty percent of the maximum loading from the symmetrical flight conditions acts on the surface on each side of the plane of symmetry but in opposite directions.\n(c) For empennage arrangements where the horizontal tail surfaces are supported by the vertical tail surfaces, the vertical tail surfaces and supporting structure shall be designed for the combined vertical and horizontal surface loads resulting from each prescribed flight condition, considered separately. The flight conditions shall be selected so that the maximum design loads are obtained on each surface. In the absence of more rational data, the unsymmetrical horizontal tail surface loading distributions described in this section must be assumed.",
+     "sha256": "24c923bc5840c86002e03d63ec25f4044f5d6ad5a27090c6aed8b9621a4a5696",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_427",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.471": {
+   "section": "529.471",
+   "subpart": null,
+   "heading": "General",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "General",
+     "status": "in_force",
+     "text": "(a) Loads and equilibrium. For limit ground loads:\n(1) the limit ground loads obtained in the landing conditions in this Chapter shall be considered to be external loads that would occur in the rotorcraft structure if it were acting as a rigid body; and\n(2) in each specified landing condition, the external loads shall be placed in equilibrium with linear and angular inertia loads in a rational or conservative manner.\n(b) Critical centres of gravity. The critical centres of gravity within the range for which certification is requested shall be selected so that the maximum design loads are obtained in each landing gear element.",
+     "sha256": "db86af932ebb064ca49e79a352c76af4d55c23ae1ff34b666705b9973b6f8f70",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_471",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.473": {
+   "section": "529.473",
+   "subpart": null,
+   "heading": "Ground Loading Conditions and Assumptions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Loading Conditions and Assumptions",
+     "status": "in_force",
+     "text": "(a) For specified landing conditions, a design maximum weight shall be used that is not less than the maximum weight. A rotor lift may be assumed to act through the centre of gravity throughout the landing impact. This lift may not exceed two-thirds of the design maximum weight.\n(b) Unless otherwise prescribed, for each specified landing condition, the rotorcraft shall be designed for a limit load factor of not less than the limit inertia load factor substantiated under section 529.725.\n(c) Triggering or actuating devices for additional or supplementary energy absorption may not fail under loads established in the tests prescribed in sections 529.725 and 529.727, but the factor of safety prescribed in section 529.303 need not be used.",
+     "sha256": "d84d9cdd79ff686eba0b8bdbbf353e3a2d38e1c4480f4f2961e71646bd0ba2b7",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_473",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.475": {
+   "section": "529.475",
+   "subpart": null,
+   "heading": "Tires and Shock Absorbers",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Tires and Shock Absorbers",
+     "status": "in_force",
+     "text": "Unless otherwise prescribed, for each specified landing condition, the tires shall be assumed to be in their static position and the shock absorbers to be in their most critical position.",
+     "sha256": "06825cac53c0646b2933abed30bb28877317fcfb3632ebcca3f61c09c1026a90",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_475",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.477": {
+   "section": "529.477",
+   "subpart": null,
+   "heading": "Landing Gear Arrangement",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Landing Gear Arrangement",
+     "status": "in_force",
+     "text": "Sections 529.235, 529.479 through 529.485, and 529.493 apply to landing gear with two wheels aft, and one or more wheels forward, of the centre of gravity.",
+     "sha256": "6570b02570975a28cffd247b1b3f2bd4468b62c22f40c1e1793a10b461609237",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_477",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.479": {
+   "section": "529.479",
+   "subpart": null,
+   "heading": "Level Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Level Landing Conditions",
+     "status": "in_force",
+     "text": "(a) Attitudes. Under each of the loading conditions prescribed in (b) of this section, the rotorcraft is assumed to be in each of the following level landing attitudes:\n(1) an attitude in which each wheel contacts the ground simultaneously; and\n(2) an attitude in which the aft wheels contact the ground with the forward wheels just clear of the ground.\n(b) Loading conditions. The rotorcraft shall be designed for the following landing loading conditions:\n(1) vertical loads applied under section 529.471;\n(2) the loads resulting from a combination of the loads applied under (b)(1) of this section with drag loads at each wheel of not less than 25 percent of the vertical load at that wheel;\n(3) the vertical load at the instant of peak drag load combined with a drag component simulating the forces required to accelerate the wheel rolling assembly up to the specified ground speed, with:\n(i) the ground speed for determination of the spin-up loads being at least 75 percent of the optimum forward flight speed for minimum rate of descent in autorotation, and\n(ii) the loading conditions of (b) (3) of this section applied to the landing gear and its attaching structure only;\n(4) if there are two wheels forward, a distribution of the loads applied to those wheels under (b)(1) and (b)(2) of this section in a ratio of 40:60.\n(c) Pitching moments. Pitching moments are assumed to be resisted by:\n(1) in the case of the attitude in (a)(1) of this section, the forward landing gear; and\n(2) in the case of the attitude in (a)(2) of this section, the angular inertia forces.",
+     "sha256": "9ba9505af3147383eeb49c81ae9d5e0b4c5098f8359d6700cc9cb8cf4ed54e95",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_479",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.481": {
+   "section": "529.481",
+   "subpart": null,
+   "heading": "Tail-down Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Tail-down Landing Conditions",
+     "status": "in_force",
+     "text": "(a) The rotorcraft is assumed to be in the maximum nose-up attitude allowing ground clearance by each part of the rotorcraft.\n(b) In this attitude, ground loads are assumed to act perpendicular to the ground.",
+     "sha256": "b76f531caa87911a2b02dfed1270e1c9394f1464585670c4414de2bc713f3122",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_481",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.483": {
+   "section": "529.483",
+   "subpart": null,
+   "heading": "One-wheel Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "One-wheel Landing Conditions",
+     "status": "in_force",
+     "text": "For the one-wheel landing condition, the rotorcraft is assumed to be in the level attitude and to contact the ground on one aft wheel. In this attitude:\n(a) the vertical load shall be the same as that obtained on that side under section 529.479(b)(1); and\n(b) the unbalanced external loads shall be reacted by rotorcraft inertia.",
+     "sha256": "006e3c45d6280f41851afc5f64c38372cefa62b8f776fca30ef8cc19b9ed9b93",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_483",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.485": {
+   "section": "529.485",
+   "subpart": null,
+   "heading": "Lateral Drift Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Lateral Drift Landing Conditions",
+     "status": "in_force",
+     "text": "(a) The rotorcraft is assumed to be in the level landing attitude, with:\n(1) side loads combined with one half of the maximum ground reactions obtained in the level landing conditions of section 529.479 (b)(1); and\n(2) the loads obtained under (a)(1) of this section applied:\n(i) at the ground contact point, or\n(ii) for full-swivelling gear, at the centre of the axle.\n(b) The rotorcraft shall be designed to withstand, at ground contact:\n(1) when only the aft wheels contact the ground, side loads of 0.8 times the vertical reaction acting inward on one side and 0.6 times the vertical reaction acting outward on the other side, all combined with the vertical loads specified in (a) of this section; and\n(2) when the wheels contact the ground simultaneously:\n(i) for the aft wheels, the side loads specified in (b)(1) of this section, and\n(ii) for the forward wheels, a side load of 0.8 times the vertical reaction combined with the vertical load specified in (a) of this section.",
+     "sha256": "219be42f33e87d562178630b4bb94ff4e2836a9ef23d8c77a574760ec76b90d6",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_485",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.493": {
+   "section": "529.493",
+   "subpart": null,
+   "heading": "Braked Roll Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Braked Roll Conditions",
+     "status": "in_force",
+     "text": "Under braked roll conditions with the shock absorbers in their static positions:\n(a) the limit vertical load shall be based on a load factor of at least:\n(1) 1.33, for the attitude specified in section 529.479 (a)(1); and\n(2) 1.0, for the attitude specified in section 529.479 (a)(2);\n(b) the structure shall be designed to withstand, at the ground contact point of each wheel with brakes, a drag load of at least the lesser of:\n(1) the vertical load multiplied by a coefficient of friction of 0.8; and\n(2) the maximum value based on limiting brake torque.",
+     "sha256": "4c63812b657403c1cb54f1a337eb05c726c8816759e4d67eea08ae1dfc98c014",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_493",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.497": {
+   "section": "529.497",
+   "subpart": null,
+   "heading": "Ground Loading Conditions: Landing Gear with Tail Wheels",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Loading Conditions: Landing Gear with Tail Wheels",
+     "status": "in_force",
+     "text": "(a) General. Rotorcraft with landing gear with two wheels forward and one wheel aft of the centre of gravity shall be designed for loading conditions as prescribed in this section.\n(b) Level landing attitude with only the forward wheels contacting the ground. In this attitude:\n(1) the vertical loads shall be applied under sections 529.471 through 529.475;\n(2) the vertical load at each axle shall be combined with a drag load at that axle of not less than 25 percent of that vertical load; and\n(3) unbalanced pitching moments are assumed to be resisted by angular inertia forces.\n(c) Level landing attitude with all wheels contacting the ground simultaneously. In this attitude, the rotorcraft shall be designed for landing loading conditions as prescribed in (b) of this section.\n(d) Maximum nose-up attitude with only the rear wheel contacting the ground. The attitude for this condition shall be the maximum nose-up attitude expected in normal operation, including autorotative landings. In this attitude:\n(1) the appropriate ground loads specified in (b)(1) and (b)(2) of this section shall be determined and applied, using a rational method to account for the moment arm between the rear wheel ground reaction and the rotorcraft centre of gravity; or\n(2) the probability of landing with initial contact on the rear wheel shall be demonstrated to be extremely remote.\n(e) Level landing attitude with only one forward wheel contacting the ground. In this attitude, the rotorcraft shall be designed for ground loads as specified in (b)(1) and (b)(3) of this section.\n(f) Side loads in the level landing attitude. In the attitudes specified in (b) and (c) of this section, the following apply:\n(1) the side loads shall be combined at each wheel with one-half of the maximum vertical ground reactions obtained for that wheel under (b) and (c) of this section. In this condition, the side loads shall be:\n(i) for the forward wheels, 0.8 times the vertical reaction (on one side) acting inward, and 0.6 times the vertical reaction (on the other side) acting outward, and\n(ii) for the rear wheel, 0.8 times the vertical reaction;\n(2) the loads specified in (f)(1) of this section shall be applied:\n(i) at the ground contact point with the wheel in the trailing position (for non-full swivelling landing gear or for full swivelling landing gear with a lock, steering device, or shimmy damper to keep the wheel in the trailing position), or\n(ii) at the centre of the axle (for full swivelling landing gear without a lock, steering device, or shimmy damper).\n(g) Braked roll conditions in the level landing attitude. In the attitudes specified in (b) and (c) of this section, and with the shock absorbers in their static positions, the rotorcraft shall be designed for braked roll loads as follows:\n(1) the limit vertical load shall be based on a limit vertical load factor of not less than:\n(i) 1.0, for the attitude specified in (b) of this section, and\n(ii) 1.33, for the attitude specified in (c) of this section;\n(2) For each wheel with brakes, a drag load shall be applied, at the ground contact point, of not less than the lesser of:\n(i) 0.8 times the vertical load, and\n(ii) the maximum based on limiting brake torque.\n(h) Rear wheel turning loads in the static ground attitude. In the static ground attitude, and with the shock absorbers and tires in their static positions, the rotorcraft shall be designed for rear wheel turning loads as follows:\n(1) a vertical ground reaction equal to the static load on the rear wheel shall be combined with an equal side load;\n(2) the load specified in (h)(1) of this section shall be applied to the rear landing gear:\n(i) through the axle, if there is a swivel (the rear wheel being assumed to be swivelled 90° to the longitudinal axis of the rotorcraft), or\n(ii) at the ground contact point if there is a lock, steering device or shimmy damper (the rear wheel being assumed to be in the trailing position).\n(i) Taxiing condition. The rotorcraft and its landing gear shall be designed for the loads that would occur when the rotorcraft is taxied over the roughest ground that may reasonably be expected in normal operation.",
+     "sha256": "d23661d8685f0e08b97e22e3ec1fe9e2147a6b70772a945107f15bee64f5e493",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_497",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.501": {
+   "section": "529.501",
+   "subpart": null,
+   "heading": "Ground Loading Conditions: Landing Gear with Skids",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Loading Conditions: Landing Gear with Skids",
+     "status": "in_force",
+     "text": "(a) General. Rotorcraft with landing gear with skids shall be designed for the loading conditions specified in this section. In demonstrating compliance with this section, the following apply:\n(1) the design maximum weight, centre of gravity, and load factor shall be determined under sections 529.471 through 529.475;\n(2) structural yielding of elastic spring members under limit loads is acceptable;\n(3) design ultimate loads for elastic spring members need not exceed those obtained in a drop test of the gear with:\n(i) a drop height of 1.5 times that specified in section 529.725, and\n(ii) an assumed rotor lift of not more than 1.5 times that used in the limit drop tests prescribed in section 529.725;\n(4) compliance with (b) through (e) of this section shall be demonstrated with:\n(i) the gear in its most critically deflected position for the landing condition being considered, and\n(ii) the ground reactions rationally distributed along the bottom of the skid tube.\n(b) Vertical reactions in the level landing attitude. In the level attitude, and with the rotorcraft contacting the ground along the bottom of both skids, the vertical reactions shall be applied as prescribed in (a) of this section.\n(c) Drag reactions in the level landing attitude. In the level attitude, and with the rotorcraft contacting the ground along the bottom of both skids, the following apply:\n(1) the vertical reactions shall be combined with horizontal drag reactions of 50 percent of the vertical reaction applied at the ground; and\n(2) the resultant ground loads shall equal the vertical load specified in (b) of this section.\n(d) Sideloads in the level landing attitude. In the level attitude, and with the rotorcraft contacting the ground along the bottom of both skids, the following apply:\n(1) the vertical ground reaction shall be:\n(i) equal to the vertical loads obtained in the condition specified in (b) of this section, and\n(ii) divided equally among the skids;\n(2) the vertical ground reactions shall be combined with a horizontal sideload of 25 percent of their value;\n(3) the total sideload shall be applied equally between skids and along the length of the skids;\n(4) the unbalanced moments are assumed to be resisted by angular inertia;\n(5) the skid gear shall be investigated for:\n(i) inward acting sideloads, and\n(ii) outward acting sideloads.\n(e) One-skid landing loads in the level attitude. In the level attitude, and with the rotorcraft contacting the ground along the bottom of one skid only, the following apply:\n(1) the vertical load on the ground contact side shall be the same as that obtained on that side in the condition specified in (b) of this section; and\n(2) the unbalanced moments are assumed to be resisted by angular inertia.\n(f) Special conditions. In addition to the conditions specified in (b) and (c) of this section, the rotorcraft shall be designed for the following ground reactions:\n(1) a ground reaction load acting up and aft at an angle of 45° to the longitudinal axis of the rotorcraft. This load shall be:\n(i) equal to 1.33 times the maximum weight,\n(ii) distributed symmetrically among the skids,\n(iii) concentrated at the forward end of the straight part of the skid tube, and\n(iv) applied only to the forward end of the skid tube and its attachment to the rotorcraft;\n(2) with the rotorcraft in the level landing attitude, a vertical ground reaction load equal to one-half of the vertical load determined under (b) of this section. This load shall be:\n(i) applied only to the skid tube and its attachment to the rotorcraft, and\n(ii) distributed equally over 33.3 percent of the length between the skid tube attachments and centrally located midway between the skid tube attachments.",
+     "sha256": "434fa4b27c78f2c66bb25f0c5c99ab5538573098b4282274c7936c54f6a1bf07",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_501",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.505": {
+   "section": "529.505",
+   "subpart": null,
+   "heading": "Ski Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ski Landing Conditions",
+     "status": "in_force",
+     "text": "If certification for ski operation is requested, the rotorcraft, with skis, shall be designed to withstand the following loading conditions (where P is the maximum static weight on each ski with the rotorcraft at design maximum weight, and n is the limit load factor determined under section 529.473(b):\n(a) up-load conditions in which:\n(1) a vertical load of Pn and a horizontal load of Pn/4 are simultaneously applied at the pedestal bearings; and\n(2) a vertical load of 1.33 P is applied at the pedestal bearings;\n(b) a side load condition in which a side load of 0.35 Pn is applied at the pedestal bearings in a horizontal plane perpendicular to the centreline of the rotorcraft; and\n(c) a torque-load condition in which a torque load of 1.33 P (in foot-pounds) is applied to the ski about the vertical axis through the centreline of the pedestal bearings.",
+     "sha256": "8cf2550fee881dabcaed615f9fd0c9bb18df9f3bdc444e6bcf528d7d64f2d70c",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_505",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.511": {
+   "section": "529.511",
+   "subpart": null,
+   "heading": "Ground Load: Unsymmetrical Loads on Multiple-Wheel Units",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Load: Unsymmetrical Loads on Multiple-Wheel Units",
+     "status": "in_force",
+     "text": "(a) In dual-wheel gear units, 60 percent of the total ground reaction for the gear unit shall be applied to one wheel and 40 percent to the other.\n(b) To provide for the case of one deflated tire, 60 percent of the specified load for the gear unit shall be applied to either wheel except that the vertical ground reaction may not be less than the full static value.\n(c) In determining the total load on a gear unit, the transverse shift in the load centroid, due to unsymmetrical load distribution on the wheels, may be neglected.",
+     "sha256": "c09e46944d97dbba1614467e51bcc0f0562fd013a26b9d4319a74b946552b367",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_511",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.519": {
+   "section": "529.519",
+   "subpart": null,
+   "heading": "Hull Type Rotorcraft: Water-based and Amphibian",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Hull Type Rotorcraft: Water-based and Amphibian",
+     "status": "in_force",
+     "text": "(a) General. For hull type rotorcraft, the structure shall be designed to withstand the water loading set forth in (b), (c), and (d) of this section considering the most severe wave heights and profiles for which approval is desired. The loads for the landing conditions of (b) and (c) of this section shall be developed and distributed along and among the hull and auxiliary floats, if used, in a rational and conservative manner, assuming a rotor lift not exceeding two-thirds of the rotorcraft weight to act throughout the landing impact.\n(b) Vertical landing conditions. The rotorcraft shall initially contact the most critical wave surface at zero forward speed in likely pitch and roll attitudes which result in critical design loadings. The vertical descent velocity may not be less than 6.5 f.p.s. relative to the mean water surface.\n(c) Forward speed landing conditions. The rotorcraft shall contact the most critical wave at forward velocities from 0 up to 30 knots in likely pitch, roll, and yaw attitudes and with a vertical descent velocity of not less than 6.5 f.p.s. relative to the mean water surface. A maximum forward velocity of less than 30 knots may be used in design if it can be demonstrated that the forward velocity selected would not be exceeded in a normal one-engine-out landing.\n(d) Auxiliary float immersion condition. In addition to the loads from the landing conditions, the auxiliary float and its support and attaching structure in the hull, shall be designed for the load developed by a fully immersed float unless it can be demonstrated that full immersion of the float is unlikely, in which case the highest likely float buoyancy load shall be applied that considers loading of the float immersed to create restoring moments compensating for upsetting moments caused by side wind, asymmetrical rotorcraft loading, water wave action, and rotorcraft inertia.",
+     "sha256": "b71201a6d8f5cfe1ba159269b26368430b81573c1f393c421b3b4c6fa0b0e8fd",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_519",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.521": {
+   "section": "529.521",
+   "subpart": null,
+   "heading": "Float Landing Conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Float Landing Conditions",
+     "status": "in_force",
+     "text": "If certification for float operation (including float amphibian operation) is requested, the rotorcraft, with floats, shall be designed to withstand the following loading conditions (where the limit load factor is determined under section 529.473(b) or assumed to be equal to that determined for wheel landing gear):\n(a) up-load conditions in which:\n(1) a load is applied so that, with the rotorcraft in the static level attitude, the resultant water reaction passes vertically through the centre of gravity; and\n(2) the vertical load prescribed in (a)(1) of this section is applied simultaneously with an aft component of 0.25 times the vertical component;\n(b) a side load condition in which:\n(1) a vertical load of 0.75 times the total vertical load specified in (a)(1) of this section is divided equally among the floats; and\n(2) for each float, the load share determined under (b)(1) of this section combined with a total side load of 0.25 times the total vertical load specified in (b)(1) of this section, is applied to that float only.",
+     "sha256": "7f13b4c56f2ec7c0368f4ea7c3665d94af4559a0163872c58b54373a0d49f4fb",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_521",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.549": {
+   "section": "529.549",
+   "subpart": null,
+   "heading": "Fuselage and Rotor Pylon Structures",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fuselage and Rotor Pylon Structures",
+     "status": "in_force",
+     "text": "(a) Each fuselage and rotor pylon structure shall be designed to withstand:\n(1) the critical loads prescribed in sections 529.337 through 529.341, and 529.351;\n(2) the applicable ground loads prescribed in sections 529.235, 529.471 through 529.485, 529.493, 529.497, 529.505, and 529.521; and\n(3) the loads prescribed in section 529.547 (d)(1) and (e)(1)(i).\n(b) Auxiliary rotor thrust, the torque reaction of each rotor drive system, and the balancing air and inertia loads occurring under accelerated flight conditions, shall be considered.\n(c) Each engine mount and adjacent fuselage structure shall be designed to withstand the loads occurring under accelerated flight and landing conditions, including engine torque.\n(d) Removed\n(e) If approval for the use of 2 1/2-minute OEI power is requested, each engine mount and adjacent structure shall be designed to withstand the loads resulting from a limit torque equal to 1.25 times the mean torque for 2 1/2-minute OEI power combined with 1 g flight loads.",
+     "sha256": "5731d06d6a72d017b5b9e5090231575f743a7ddcbf3286a31493c4c6823ec285",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_549",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.551": {
+   "section": "529.551",
+   "subpart": null,
+   "heading": "Auxiliary Lifting Surfaces",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Auxiliary Lifting Surfaces",
+     "status": "in_force",
+     "text": "Each auxiliary lifting surface shall be designed to withstand:\n(a) the critical flight loads in sections 529.337 through 529.341, and 529.351;\n(b) the applicable ground loads in sections 529.235, 529.471 through 529.485, 529.493, 529.505, and 529.521; and\n(c) any other critical condition expected in normal operation.",
+     "sha256": "9f007b1f8fee877f39706ccba54abe3fc39e52ef542fa84ac5a72226311e94ad",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_551",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.561": {
+   "section": "529.561",
+   "subpart": null,
+   "heading": "General",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "General",
+     "status": "in_force",
+     "text": "(a) The rotorcraft, although it may be damaged in emergency landing conditions on land or water, shall be designed as prescribed in this section to protect the occupants under those conditions.\n(b) The structure shall be designed to give each occupant every reasonable chance of escaping serious injury in a crash landing when:\n(1) proper use is made of seats, belts, and other safety design provisions;\n(2) the wheels are retracted (where applicable); and\n(3) each occupant and each item of mass inside the cabin that could injure an occupant is restrained when subjected to the following ultimate inertial load factors relative to the surrounding structure:\n(i) upward - 4g,\n(ii) forward - 16g,\n(iii) sideward - 8g,\n(iv) downward - 20g after the intended displacement of the seat device, and\n(v) rearward - 1.5g.\n(amended 1997/04/07)\n(c) The supporting structure shall be designed to restrain under any ultimate inertial load factor up to those specified in (c) of this section, any item of mass above and/or behind the crew and passenger compartment that could injure an occupant if it came loose in an emergency landing. Items of mass to be considered include, but are not limited to, rotors, transmission, and engines. The items of mass shall be restrained for the following ultimate inertial load factors:\n(1) upward - 1.5g;\n(2) forward - 12g;\n(amended 1997/04/07)\n(3) sideward - 6g;\n(amended 1997/04/07)\n(4) downward -12g; and\n(amended 1997/04/07)\n(5) rearward - 1.5g.\n(amended 1997/04/07)\n(d) Any fuselage structure in the area of internal fuel tanks below the passenger floor level shall be designed to resist the following ultimate inertial factors and loads, and to protect the fuel tanks from rupture, if rupture is likely when those loads are applied to that area:\n(1) upward - 1.5g;\n(2) forward - 4.0g;\n(3) sideward - 2.0g; and\n(4) downward - 4.0g.",
+     "sha256": "82b3a3c03d3caaa4d78170eb5466173c766dc82203f751f0e8aa453da12ce9c5",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_561",
+     "guid": null,
+     "change_markers": [
+      "amended 1997/04/07"
+     ]
+    }
+   ]
+  },
+  "529.562": {
+   "section": "529.562",
+   "subpart": null,
+   "heading": "Emergency landing dynamic conditions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency landing dynamic conditions",
+     "status": "in_force",
+     "text": "(a) The rotorcraft, although it may be damaged in a crash landing, shall be designed to reasonably protect each occupant when:\n(1) the occupant properly uses the seats, safety belts, and shoulder harnesses provided in the design; and\n(2) the occupant is exposed to loads equivalent to those resulting from the conditions prescribed in this section.\n(b) Each seat type design or other seating device approved for crew or passenger occupancy during take-off and landing shall successfully complete dynamic tests or be demonstrated by rational analysis based on dynamic tests of a similar type seat in accordance with the following criteria. The tests shall be conducted with an occupant, simulated by a 170-pound anthropomorphic test dummy (ATD), as defined by 49 CFR 572, Subpart B, or its equivalent, sitting in the normal upright position.\n(1) a change in downward velocity of not less than 30 feet per second when the seat or other seating device is oriented in its nominal position with respect to the rotorcraft's reference system, the rotorcraft's longitudinal axis is canted upward 60° with respect to the impact velocity vector, and the rotorcraft's lateral axis is perpendicular to a vertical plane containing the impact velocity vector and the rotorcraft's longitudinal axis. Peak floor deceleration shall occur in not more than 0.031 seconds after impact and shall reach a minimum of 30g's.\n(2) a change in forward velocity of not less than 42 feet per second when the seat or other seating device is oriented in its nominal position with respect to the rotorcraft's reference system, the rotorcraft's longitudinal axis is yawed 10° either right or left of the impact velocity vector (whichever would cause the greatest load on the shoulder harness), the rotorcraft's lateral axis is contained in a horizontal plane containing the impact velocity vector, and the rotorcraft's vertical axis is perpendicular to a horizontal plane containing the impact velocity vector. Peak floor deceleration shall occur in not more than 0.071 seconds after impact and shall reach a minimum of 18.4g's.\n(3) where floor rails or floor or [sidewall attachment] devices are used to attach the seating devices to the airframe structure for the conditions of this section, the rails or devices shall be misaligned with respect to each other by at least 10° vertically (i.e., pitch out of parallel) and by at least a 10° lateral roll, with the directions optional, to account for possible floor warp.\n(c) Compliance with the following shall be demonstrated:\n(1) the seating device system shall remain intact although it may experience separation intended as part of its design;\n(2) the attachment between the seating device and the airframe structure shall remain intact, although the structure may have exceeded its limit load;\n(3) the ATD's shoulder harness strap or straps shall remain on or in the immediate vicinity of the ATD's shoulder during the impact;\n(4) the safety belt must remain on the ATD's pelvis during the impact;\n(5) the ATD's head either does not contact any portion of the crew or passenger compartment, or if contact is made, the head impact does not exceed a head injury criteria (HIC) of 1,000 as determined by this equation.\nWhere:\na(t) is the resultant acceleration at the centre of gravity of the head form expressed as a multiple of g (the acceleration of gravity) and\nt2 - t1 is the time duration, in seconds, of major head impact, not to exceed 0.05 seconds; and\n(6) loads in individual shoulder harness straps shall not exceed 1,750 pounds. If dual straps are used for retaining the upper torso, the total harness strap loads shall not exceed 2,000 pounds;\n(7) the maximum compressive load measured between the pelvis and the lumbar column of the ATD shall not exceed 1,500 pounds.\n(d) An alternate approach that achieves an equivalent or greater level of occupant protection, as required by this section, shall be substantiated on a rational basis.",
+     "sha256": "c6ea6c0ae8ed80aee596e925839ef1c08c38fa60187f6f11f85733eee485d186",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_562",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.563": {
+   "section": "529.563",
+   "subpart": null,
+   "heading": "Structural ditching provisions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Structural ditching provisions",
+     "status": "in_force",
+     "text": "If certification with ditching provisions is requested, structural strength for ditching shall meet the requirements of this section and section 529.801 (e).\n(a) Forward speed landing conditions. The rotorcraft shall initially contact the most critical wave for reasonably probable water conditions at forward velocities from zero up to 30 knots in likely pitch, roll, and yaw attitudes. The rotorcraft limit vertical descent velocity may not be less than 5 feet per second relative to the mean water surface. Rotor lift may be used to act through the centre of gravity throughout the landing impact. This lift may not exceed two-thirds of the design maximum weight. A maximum forward velocity of less than 30 knots may be used in design if it can be demonstrated that the forward velocity selected would not be exceeded in a normal one-engine-out touchdown;\n(b) Auxiliary or emergency float conditions:\n(1) Floats fixed or deployed before initial water contact. In addition to the landing loads in (a) of this section, each auxiliary or emergency float, or its support and attaching structure in the airframe or fuselage, shall be designed for the load developed by a fully immersed float unless it can be demonstrated that full immersion is unlikely. If full immersion is unlikely, the highest likely float buoyancy load shall be applied. The highest likely buoyancy load shall include consideration of a partially immersed float creating restoring moments to compensate the upsetting moments caused by side wind, unsymmetrical rotorcraft loading, water wave action, rotorcraft inertia, and probable structural damage and leakage considered under section 529.801(d). Maximum roll and pitch angles determined from compliance with 529.801(d) may be used, if significant, to determine the extent of immersion of each float. If the floats are deployed in flight, appropriate air loads derived from the flight limitations with the floats deployed shall be used in substantiation of the floats and their attachment to the rotorcraft. For this purpose, the design airspeed for limit load is the float deployed airspeed operating limit multiplied by 1.11; and\n(2) Floats deployed after initial water contact. Each float shall be designed for full or partial immersion prescribed in (b)(1) of this section. In addition, each float shall be designed for combined vertical and drag loads using a relative limit speed of 20 knots between the rotorcraft and the water. The vertical load may not be less than the highest likely buoyancy load determined under b)(1) of this section.",
+     "sha256": "ffe7c3c01de253bc3e8db8dcbf344b677e953bd5632c5b53acd9de4d5d0e4518",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-c-strength-requirements-canadian-aviation#529_563",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.601": {
+   "section": "529.601",
+   "subpart": null,
+   "heading": "Design",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Design",
+     "status": "in_force",
+     "text": "(a) The rotorcraft shall have no design features or details that experience has demonstrated to be hazardous or unreliable.\n(b) The suitability of each questionable design detail and part shall be established by tests.\n529.602 Critical Parts\n(amended 2003/06/23)\n(a) Critical part. A critical part is a part, the failure of which could have a catastrophic effect upon the rotorcraft and for which critical characteristics have been identified which, in turn, must be controlled to ensure the required level of integrity.\n(amended 2009/12/01)\n(b) If the type design includes critical parts, a critical parts list shall be established. Procedures are established to define the critical design characteristics, identify processes that affect those characteristics and identify the design change and process change controls necessary for showing compliance with the quality assurance requirements of Part V, Subparts 21, 61, 71 and Part VI, Subpart 5 of the Canadian Aviation Regulations.\n(amended 2009/12/01)",
+     "sha256": "7b5ddc39d7af03224a44ebc91acb892bd6b4703faead56d8ff6dae301afdf471",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_601",
+     "guid": null,
+     "change_markers": [
+      "amended 2003/06/23",
+      "amended 2009/12/01"
+     ]
+    }
+   ]
+  },
+  "529.603": {
+   "section": "529.603",
+   "subpart": null,
+   "heading": "Materials",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Materials",
+     "status": "in_force",
+     "text": "The suitability and durability of materials used for parts, the failure of which could adversely affect safety, shall:\n(a) be established on the basis of experience or tests;\n(b) meet approved specifications that ensure their having the strength and other properties assumed in the design data; and\n(c) take into account the effects of environmental conditions, such as temperature and humidity, expected in service.",
+     "sha256": "0cc4ed28371a5296d04077885c5abf137436cef83258be39ae2143f8196ead2e",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_603",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.605": {
+   "section": "529.605",
+   "subpart": null,
+   "heading": "Fabrication Methods",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fabrication Methods",
+     "status": "in_force",
+     "text": "(a) The methods of fabrication used shall produce consistently sound structures. If a fabrication process (such as gluing, spot welding or heat-treating) requires close control to reach this objective, the process shall be performed according to an approved process specification.\n(b) Each new aircraft fabrication method shall be substantiated by a test program.",
+     "sha256": "55cf2480869d5d72318f24f21f0c6417460c9fed1cc261ae9adf8c53beee282b",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_605",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.607": {
+   "section": "529.607",
+   "subpart": null,
+   "heading": "Fasteners",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fasteners",
+     "status": "in_force",
+     "text": "(a) Each removable bolt, screw, nut, pin or other fastener whose loss could jeopardize the safe operation of the rotorcraft shall incorporate two separate locking devices. The fastener and its locking devices may not be adversely affected by the environmental conditions associated with the particular installation.\n(b) No self-locking nut shall be used on any bolt subject to rotation in operation unless a non-friction locking device is used in addition to the self-locking device.",
+     "sha256": "694fbcdb1ae7360103a874876608030c036d9ae270e2995ae2216cee06c139d8",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_607",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.609": {
+   "section": "529.609",
+   "subpart": null,
+   "heading": "Protection of Structure",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Protection of Structure",
+     "status": "in_force",
+     "text": "Each part of the structure shall:\n(a) be suitably protected against deterioration or loss of strength in service due to any cause, including:\n(1) weathering,\n(2) corrosion, and\n(3) abrasion; and\n(b) have provisions for ventilation and drainage where necessary to prevent the accumulation of corrosive, flammable or noxious fluids.",
+     "sha256": "8bd6497a71955639f8e4e65513f07f4df53a578702251911998a413874a1a2c5",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_609",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.610": {
+   "section": "529.610",
+   "subpart": null,
+   "heading": "Lightning and Static Electricity Protection",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Lightning and Static Electricity Protection",
+     "status": "in_force",
+     "text": "(a) The rotorcraft structure shall be protected against catastrophic effects from lightning.\n(amended 1997/04/07)\n(b) For metallic components, compliance with (a) of this section may be demonstrated by:\n(1) electrically bonding the components properly to the airframe; or\n(2) designing the components so that a strike will not endanger the rotorcraft.\n(c) For non-metallic components, compliance with (a) of this section may be demonstrated by:\n(1) designing the components to minimize the effect of a strike; or\n(2) incorporating acceptable means of diverting the resulting electrical current to not endanger the rotorcraft.\n(d) The electrical bonding and protection against lightning and static electricity must:\n(effective 2014/07/08)\n(1) minimize the accumulation of electrostatic charge;\n(2) minimize the risk of electric shock to crew, passengers, and service and maintenance personnel using normal precautions;\n(3) provide an electrical return path, under both normal and fault conditions, on rotorcraft having grounded electrical systems; and\n(4) reduce to an acceptable level the effects of static electricity on the functioning of essential electrical and electronic equipment.\n(effective 2014/07/08)",
+     "sha256": "fcc794bf78824a42acedc7e3f2273ea0e6200285ad7d58b88434279a5aadd58c",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_610",
+     "guid": null,
+     "change_markers": [
+      "amended 1997/04/07",
+      "effective 2014/07/08"
+     ]
+    }
+   ]
+  },
+  "529.611": {
+   "section": "529.611",
+   "subpart": null,
+   "heading": "Inspection Provisions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Inspection Provisions",
+     "status": "in_force",
+     "text": "There shall be means to allow close examination of each part that requires:\n(a) recurring inspection;\n(b) adjustment for proper alignment and functioning; or\n(c) lubrication.",
+     "sha256": "b6af2b33ae7c32a1971bc8273ea154d42fe2dcc303c8e64a94d2e62c08edb53b",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_611",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.613": {
+   "section": "529.613",
+   "subpart": null,
+   "heading": "Material Strength Properties and Design Values",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Material Strength Properties and Design Values",
+     "status": "in_force",
+     "text": "(a) Material strength properties shall be based on enough tests of material meeting specifications to establish design values on a statistical basis.\n(b) Design values shall be chosen to minimize the probability of structural failure due to material variability. Except as provided in (d) and (e) of this section, compliance with (a) of this section shall be demonstrated by selecting design values that assure material strength with the following probability:\n(1) where applied loads are eventually distributed through a single member within an assembly, the failure of which would result in loss of structural integrity of the component, 99 percent probability with 95 percent confidence; and\n(2) for redundant structures, those in which the failure of individual elements would result in applied loads being safely distributed to other load-carrying members, 90 percent probability with 95 percent confidence.\n(c) The strength, detail design, and fabrication of the structure shall minimize the probability of disastrous fatigue failure, particularly at points of stress concentration.\n(d) Design values may be those contained in the following publications (available from the Naval Publications and Forms Centre, 5801 Tabor Avenue, Philadelphia, Pennsylvania 19120):\n(1) MIL-HDBK-5, “Metallic Materials and Elements for Flight Vehicle Structure”;\n(2) MIL-HDBK-17, “Plastics for Flight Vehicles”;\n(3) ANC-18, “Design of Wood Aircraft Structures”;\n(4) MIL-HDBK-23, “Composite Construction for Flight Vehicles”.\n(e) Other design values may be used if a selection of the material is made in which a specimen of each individual item is tested before use and it is determined that the actual strength properties of that particular item will equal or exceed those used in design.",
+     "sha256": "d4c8de5866aa316b16bf0e04310cb2e05922d1ab8fc41a9628cfc7e296fa8973",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_613",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.619": {
+   "section": "529.619",
+   "subpart": null,
+   "heading": "Special Factors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Special Factors",
+     "status": "in_force",
+     "text": "(a) The special factors prescribed in sections 529.621 through 529.625 apply to each part of the structure whose strength is:\n(1) uncertain;\n(2) likely to deteriorate in service before normal replacement; or\n(3) subject to appreciable variability due to:\n(i) uncertainties in manufacturing processes, or\n(ii) uncertainties in inspection methods.\n(b) For each part of the rotorcraft to which sections 529.621 through 529.625 apply, the factor of safety prescribed in section 529.303 shall be multiplied by a special factor equal to:\n(1) the applicable special factors prescribed in sections 529.621 through 529.625; or\n(2) any other factor great enough to ensure that the probability of the part being understrength because of the uncertainties specified in (a) of this section is extremely remote.",
+     "sha256": "d5175870d5c313abf0d3a89d70fc261d44cb23f67425570c03fe17f2481526a5",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_619",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.621": {
+   "section": "529.621",
+   "subpart": null,
+   "heading": "Casting Factors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Casting Factors",
+     "status": "in_force",
+     "text": "(a) General. The factors, tests and inspections specified in (b) and (c) of this section shall be applied in addition to those necessary to establish foundry quality control. The inspections shall meet approved specifications. The dispositions (c) and (d) of this section apply to structural castings except castings that are pressure tested as parts of hydraulic or other fluid systems and do not support structural loads.\n(b) Bearing stresses and surfaces. The casting factors specified in (c) and (d) of this section:\n(1) need not exceed 1.25 with respect to bearing stresses regardless of the method of inspection used; and\n(2) need not be used with respect to the bearing surfaces of a part whose bearing factor is larger than the applicable casting factor.\n(c) Critical castings. For each casting whose failure would preclude continued safe flight and landing of the rotorcraft or result in serious injury to any occupant, the following apply:\n(1) each critical casting shall:\n(i) have a casting factor of not less than 1.25, and\n(ii) receive 100 percent inspection by visual, radiographic and magnetic particle (for ferromagnetic materials) or penetrant (for non-ferromagnetic materials) inspection methods or approved equivalent inspection methods;\n(amended 1998/10/29)\n(2) for each critical casting with a casting factor less than 1.50, three sample castings shall be static tested and demonstrated to meet:\n(i) the strength requirements of section 529.305 at an ultimate load corresponding to a casting factor of 1.25, and\n(ii) the deformation requirements of section 529.305 at a load of 1.15 times the limit load.\n(d) Non-critical castings. For each casting other than those specified in (c) of this section, the following apply:\n(1) except as provided in (d)(2) and (d)(3) of this section, the casting factors and corresponding inspections shall meet the following table:\nCasting Factor\nInspection\n2.0 or greater\n100% visual\nLess than 2.0, greater than 1.5\n100% visual, and magnetic particle (ferromagnetic materials), penetrant (non-ferromagnetic materials), or approved equivalent inspection methods.\n1.25 through 1.50\n100% visual, and magnetic particle (ferromagnetic materials), penetrant (non-ferromagnetic materials), and radiographic or approved equivalent inspection methods.\n(2) the percentage of castings inspected by non-visual methods may be reduced below that specified in (d)(1) of this section when an approved quality control procedure is established;\n(3) for castings procured to a specification that guarantees the mechanical properties of the material in the casting and provides for demonstration of these properties by test of coupons cut from the castings on a sampling basis:\n(i) a casting factor of 1.0 may be used, and\n(ii) the castings shall be inspected as provided in (d)(1) of this section for casting factors of “1.25 through 1.50” and tested under (c)(2) of this section.",
+     "sha256": "5696734b508234641862681f5b35e1ba10d4025303cc3b0c189fbb4210b9606d",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_621",
+     "guid": null,
+     "change_markers": [
+      "amended 1998/10/29"
+     ]
+    }
+   ]
+  },
+  "529.623": {
+   "section": "529.623",
+   "subpart": null,
+   "heading": "Bearing Factors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Bearing Factors",
+     "status": "in_force",
+     "text": "(a) Except as provided in (b) of this section, each part that has clearance (free fit), and that is subject to pounding or vibration, shall have a bearing factor large enough to provide for the effects of normal relative motion.\n(b) No bearing factor is needed to be used on a part for which any larger special factor is prescribed.",
+     "sha256": "6c79af973ca0066c4c56ed17332b931f88e7f3811fcdc539c5bce96718f355c2",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_623",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.625": {
+   "section": "529.625",
+   "subpart": null,
+   "heading": "Fitting Factors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fitting Factors",
+     "status": "in_force",
+     "text": "For each fitting (part or terminal used to join one structural member to another) the following apply:\n(a) for each fitting whose strength is not proven by limit and ultimate load tests in which actual stress conditions are simulated in the fitting and surrounding structures, a fitting factor of at least 1.15 shall be applied to each part of:\n(1) the fitting,\n(2) the means of attachment, and\n(3) the bearing on the joined members;\n(b) no fitting factor is needed to be used:\n(1) for joints made under approved practices and based on comprehensive test data (such as continuous joints in metal plating, welded joints, and scarf joints in wood); and\n(2) with respect to any bearing surface for which a larger special factor is used.\n(c) for each integral fitting, the part shall be treated as a fitting up to the point at which the section properties become typical of the member;\n(d) each seat, berth, litter, safety belt and harness attachment to the structure shall be demonstrated by analysis, tests, or both, to be able to withstand the inertia forces prescribed in section 529.561 (b)(3) multiplied by a factor of 1.33.\n(amended 1998/11/23)\n529.629 Flutter and Divergence\n(amended 1997/04/07)\nEach aerodynamic surface of the rotorcraft shall be free from flutter and divergence under each appropriate speed and power condition.\n(amended 1997/04/07)",
+     "sha256": "848b62a76686a4b9d0e1d6a1a6c77135200f28198442081821e5857723090982",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_625",
+     "guid": null,
+     "change_markers": [
+      "amended 1998/11/23",
+      "amended 1997/04/07"
+     ]
+    }
+   ]
+  },
+  "529.653": {
+   "section": "529.653",
+   "subpart": null,
+   "heading": "Pressure Venting and Drainage of Rotor Blades",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Pressure Venting and Drainage of Rotor Blades",
+     "status": "in_force",
+     "text": "(a) For each rotor blade:\n(1) there shall be means for venting the internal pressure of the blade;\n(2) drainage holes shall be provided for the blade; and\n(3) the blade shall be designed to prevent water from becoming trapped in it.\n(b) The conditions prescribed under (a) (1) and (2) of this section do not apply to sealed rotor blades capable of withstanding the maximum pressure differentials expected in service.",
+     "sha256": "7c32834cdb212cce8420e2968dd0f4b9c3c90e14291243d0461c79d5c44b30c4",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_653",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.659": {
+   "section": "529.659",
+   "subpart": null,
+   "heading": "Mass Balance",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Mass Balance",
+     "status": "in_force",
+     "text": "(a) The rotor and blades shall be mass balanced as necessary to:\n(1) prevent excessive vibration; and\n(2) prevent flutter at any speed up to the maximum forward speed.\n(b) The structural integrity of the mass balance installation shall be substantiated.",
+     "sha256": "41c836adbd0a907f603b8ff7436a28eae7f84cbc4ce6d00882d1a15356a6be76",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_659",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.661": {
+   "section": "529.661",
+   "subpart": null,
+   "heading": "Rotor Blade Clearance",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Rotor Blade Clearance",
+     "status": "in_force",
+     "text": "There shall be enough clearance between the rotor blades and other parts of the structure to prevent the blades from striking any part of the structure during any operating condition.",
+     "sha256": "cbf5d94c4aca161bd56312bcb51c31ea9e5e4d39f99b67edf617a49be6741e4e",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_661",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.663": {
+   "section": "529.663",
+   "subpart": null,
+   "heading": "Ground Resonance Prevention Means",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ground Resonance Prevention Means",
+     "status": "in_force",
+     "text": "(a) The reliability of the means for preventing ground resonance shall be demonstrated either by analysis and tests, or reliable service experience, or by demonstrating through analysis or tests that malfunction or failure of a single means will not cause ground resonance.\n(b) The probable range of variations, during service, of the damping action of the ground resonance prevention means shall be established and shall be investigated during the test required by section 529.241.",
+     "sha256": "f14391f714990202e561807f02639d1ff5a3b875cddde40a526db015417a8dfe",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_663",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.671": {
+   "section": "529.671",
+   "subpart": null,
+   "heading": "General",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "General",
+     "status": "in_force",
+     "text": "(a) Each control and control system shall operate with the ease, smoothness and positiveness appropriate to its function.\n(b) Each element of each flight control system shall be designed, or distinctively and permanently marked, to minimize the probability of any incorrect assembly that could result in the malfunction of the system.\n(c) A means shall be provided to allow full control movement of all primary flight controls prior to flight, or a means shall be provided that will allow the pilot to determine that full control authority is available prior to flight.",
+     "sha256": "91a0d596369f495618897b276581a18bb14b523297ab7ec9a957fc0f98ed50b4",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_671",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.672": {
+   "section": "529.672",
+   "subpart": null,
+   "heading": "Stability Augmentation, Automatic, and Power operated Systems",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Stability Augmentation, Automatic, and Power operated Systems",
+     "status": "in_force",
+     "text": "If the functioning of stability augmentation or other automatic or power-operated systems is necessary to demonstrate compliance with the flight characteristics requirements of this Chapter, the system shall comply with section 529.671 of this Chapter and the following:\n(a) a warning which is clearly distinguishable to the pilot under expected flight conditions without requiring the pilot’s attention shall be provided for any failure in the stability augmentation system or in any other automatic or power-operated system which could result in an unsafe condition if the pilot is unaware of the failure. Warning systems shall not activate the control systems;\n(b) the design of the stability augmentation system or of any other automatic or power-operated system shall allow initial counteraction of failures without requiring exceptional pilot skill or strength, by overriding the failure by moving the flight controls in the normal sense, and by deactivating the failed system;\n(c) it shall be demonstrated that after any single failure of the stability augmentation system or any other automatic or power-operated system:\n(1) the rotorcraft is safely controllable when the failure or malfunction occurs at any speed or altitude within the approved operating limitations;\n(2) the controllability and manoeuvrability requirements of this Chapter are met within a practical operational flight envelope (for example, speed, altitude, normal acceleration and rotorcraft configurations) which is described in the Rotorcraft Flight Manual; and\n(3) the trim and stability characteristics are not impaired below a level needed to allow continued safe flight and landing.",
+     "sha256": "0f93d014bc0a55ccc7ba0cc772bfd7676cb163b107e0d56307062ecd1b80feb1",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_672",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.673": {
+   "section": "529.673",
+   "subpart": null,
+   "heading": "Primary Flight Controls",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Primary Flight Controls",
+     "status": "in_force",
+     "text": "Primary flight controls are those used by the pilot for immediate control of pitch, roll, yaw and vertical motion of the rotorcraft.",
+     "sha256": "a6421550bcd3eb2e0afd445aef24ef4fffebefbfb4810aaa03209ca3c70902ef",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_673",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.674": {
+   "section": "529.674",
+   "subpart": null,
+   "heading": "Interconnected Controls",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Interconnected Controls",
+     "status": "in_force",
+     "text": "Each primary flight control system shall provide for safe flight and landing and operate independently after a malfunction, failure or jam of any auxiliary interconnected control.",
+     "sha256": "022bea43d067a13561a641d68b0f0d79f48d7fa6d7cf59e385fe82b2e193d1d6",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_674",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.675": {
+   "section": "529.675",
+   "subpart": null,
+   "heading": "Stops",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Stops",
+     "status": "in_force",
+     "text": "(a) Each control system shall have stops that positively limit the range of motion of the pilot’s controls.\n(b) Each stop shall be located in the system so that the range of travel of its control is not appreciably affected by:\n(1) wear;\n(2) slackness; or\n(3) take-up adjustments.\n(c) Each stop shall be able to withstand the loads corresponding to the design conditions for the system.\n(d) For each main rotor blade:\n(1) stops that are appropriate to the blade design shall be provided to limit travel of the blade about its hinge points; and\n(2) there shall be means to keep the blade from hitting the droop stops during any operation other than starting and stopping the rotor.",
+     "sha256": "4214a3f39991a9e37f3d56fc0fc24a13f19e30dd7f5dfbff079891e1f5031494",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_675",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.679": {
+   "section": "529.679",
+   "subpart": null,
+   "heading": "Control System Locks",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Control System Locks",
+     "status": "in_force",
+     "text": "If there is a device to lock the control system with the rotorcraft on the ground or water, there shall be means to:\n(a) automatically disengage the lock when the pilot operates the controls in a normal manner, or limit the operation of the rotorcraft so as to give unmistakable warning to the pilot before take-off; and\n(b) prevent the lock from engaging in flight.",
+     "sha256": "3887ef56820844d13299bba2f5fc45a34c12524ddd0c6425f1a7e3d2d8bbb72a",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_679",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.681": {
+   "section": "529.681",
+   "subpart": null,
+   "heading": "Limit Load Static Tests",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Limit Load Static Tests",
+     "status": "in_force",
+     "text": "(a) Compliance with the limit load requirements of this Chapter shall be demonstrated by tests in which:\n(1) the direction of the test loads produces the most severe loading in the control system; and\n(2) each fitting, pulley and bracket used in attaching the system to the main structure is included.\n(b) Compliance shall be demonstrated (by analyses or individual load tests) with the special factor requirements for control system joints subject to angular motion.",
+     "sha256": "fb2b31301aa2be2eba383b130f35a20b4bd9c60407589ef6ef99f0024046b407",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_681",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.683": {
+   "section": "529.683",
+   "subpart": null,
+   "heading": "Operation Tests",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Operation Tests",
+     "status": "in_force",
+     "text": "It shall be demonstrated by operation tests that, when the controls are operated form the pilot compartment with the control system loaded to correspond with loads specified for the system, the system is free from:\n(a) jamming;\n(b) excessive friction; and\n(c) excessive deflection.",
+     "sha256": "6ce6e001fe69f76afa85a271304ebff46c24e3e39a1143797f8f6054e5cf3301",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_683",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.685": {
+   "section": "529.685",
+   "subpart": null,
+   "heading": "Control System Details",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Control System Details",
+     "status": "in_force",
+     "text": "(a) Each detail of each control system shall be designed to prevent jamming, chafing and interference from cargo, passengers, loose objects, or the freezing of moisture.\n(b) There shall be means in the cockpit to prevent the entry of foreign objects into places where they would jam the system.\n(c) There shall be means to prevent the slapping of cables or tubes against other parts.\n(d) Cable systems shall be designed as follows:\n(1) cables, cable fittings, turnbuckles, splices and pulleys shall be of an acceptable kind;\n(2) the design of cable systems shall prevent any hazardous change in cable tension throughout the range of travel under any operating conditions and temperature variations;\n(3) no cable smaller than one eight inch diameter shall be used in any primary control system;\n(4) pulley kinds and sizes shall correspond to the cables with which they are used. The pulley-cable combinations and strength values specified in MIL-HDBK-5 shall be used unless they are inapplicable;\n(5) pulleys shall have close fitting guards to prevent the cables from being displaced or fouled;\n(6) pulleys shall lie close enough to the plane passing through the cable to prevent the cable from rubbing against the pulley flange;\n(7) no fairlead shall cause a change in cable direction of more than 3°;\n(8) no clevis pin, subject to load or motion and retained only by cotter pins, shall be used in the control system;\n(9) turnbuckles, attached to parts having angular motion, shall be installed to prevent binding throughout the range of travel; and\n(10) there shall be means for visual inspection at each fairlead, pulley, terminal, and turnbuckle.\n(e) Control system joints subject to angular motion shall incorporate the following special factors with respect to the ultimate bearing strength of the softest material used as a bearing:\n(1) 3.33 for push-pull systems other than ball and roller bearing systems;\n(2) 2.0 for cable systems.\n(f) For control system joints, the manufacturer’s static, non-Brinell rating of ball and roller bearings shall not be exceeded.",
+     "sha256": "0addd746a92ff949ba29ace39b63893183de9ce756d2cd25f1366c2bc9ec381f",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_685",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.687": {
+   "section": "529.687",
+   "subpart": null,
+   "heading": "Spring Devices",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Spring Devices",
+     "status": "in_force",
+     "text": "(a) Each control system spring device whose failure could cause flutter or other unsafe characteristics shall be reliable.\n(b) Compliance with (a) of this section shall be demonstrated by tests simulating service conditions.",
+     "sha256": "d889bbb2f7e37883cb5c551e36658c28a226fba5da09cc5320c01c59d038a9f5",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_687",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.691": {
+   "section": "529.691",
+   "subpart": null,
+   "heading": "Autorotation Control Mechanism",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Autorotation Control Mechanism",
+     "status": "in_force",
+     "text": "Each main rotor blade pitch control mechanism shall allow rapid entry into autorotation after power failure.",
+     "sha256": "d4809c4ab3aae1d746a8df5e2909e2a0e30a5cf9e3bdbb61803fff7590e0d3c9",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_691",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.695": {
+   "section": "529.695",
+   "subpart": null,
+   "heading": "Power Boost and Power-operated Control System",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Power Boost and Power-operated Control System",
+     "status": "in_force",
+     "text": "(a) If a power boost or power-operated control system is used, an alternate system shall be immediately available that allows continued safe flight and landing in the event of:\n(1) any single failure in the power portion of the system; or\n(2) the failure of all engines.\n(b) Each alternate system may be a duplicate power portion or a manually operated mechanical system. The power portion includes the power source (such as hydraulic pumps), and such items as valves, lines and actuators.\n(c) The failure of mechanical parts (such as piston rods and links), and the jamming of power cylinders, shall be considered unless they are extremely improbable.",
+     "sha256": "4bd98dd9b692c2169bbfffc11efec7f10dec841336616857f296d2375c1babcd",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_695",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.723": {
+   "section": "529.723",
+   "subpart": null,
+   "heading": "Shock Absorption Tests",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Shock Absorption Tests",
+     "status": "in_force",
+     "text": "The landing inertia load factor and the reserve energy absorption capacity of the landing gear shall be substantiated by the tests prescribed in sections 529.725 and 529.727 respectively. These tests shall be conducted on the complete rotorcraft or on units consisting of wheel, tire and shock absorber in their proper relation.",
+     "sha256": "81bf214d9d8684416ba2e17c8a79ce83884ae72e02f47b3ff279f781a32f4b4a",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_723",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.725": {
+   "section": "529.725",
+   "subpart": null,
+   "heading": "Limit Drop Test",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Limit Drop Test",
+     "status": "in_force",
+     "text": "The limit drop test shall be conducted as follows:\n(a) the drop height shall be at least 8 inches (203 mm);\n(b) if considered, the rotor lift specified in section 529.473 (a) shall be introduced into the drop test by appropriate energy absorbing devices or by the use of an effective mass;\n(c) each landing gear unit shall be tested in the attitude simulating the landing condition that is most critical from the standpoint of the energy to be absorbed by it;\n(d) when an effective mass is used in demonstrating compliance with (b) of this section, the following formula may be used instead of more rational computations:\nWe =W h+(1-L)dh+d\nand\nn =nj WeW+L\nwhere:\nWe = the effective weight to be used in the drop test (lbs);\nW = WM for main gear units (lbs), equal to the static reaction on the particular unit with the rotorcraft in the most critical attitude. A rational method may be used in computing a main gear static reaction, taking into consideration the moment arm between the main wheel reaction and the rotorcraft centre of gravity;\nW = WN for nose gear units (lbs), equal to the vertical component of the static reaction that would exist at the nose wheel, assuming that the mass of the rotorcraft acts at the centre of gravity and exerts a force of 1.0g downward and 0.25g forward;\nW = WT for tailwheel units (lbs), equal to whichever of the following is critical:\n(1) the static weight on the tailwheel with the rotorcraft resting on all wheels; or\n(2) the vertical component of the ground reaction that would occur at the tailwheel assuming that the mass of the rotorcraft acts at the centre of gravity and exerts a force of 1g downward with the rotorcraft in the maximum nose-up attitude considered in the nose-up landing conditions;\nh = specified free drop height (inches);\nL = ratio of assumed rotor lift to the rotorcraft weight;\nd = deflection under impact of the tire (at the proper inflation pressure) plus the vertical component of the axle travel (inches) relative to the drop mass;\nn = limit inertia load factor;\nnj = the load factor developed during impact on the mass used in the drop test (i.e., the acceleration dv/dt in g’s recorded in the drop test plus 1.0).",
+     "sha256": "d5be3ae6266db9c2d4d465a566746e5787e002cbb0c0416d47a50a1dbc258cfb",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_725",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.727": {
+   "section": "529.727",
+   "subpart": null,
+   "heading": "Reserve Energy Absorption Drop Test",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Reserve Energy Absorption Drop Test",
+     "status": "in_force",
+     "text": "The reserve energy absorption drop test shall be conducted as follows:\n(a) the drop height shall be 1.5 times that specified in section 529.725 (a);\n(b) rotor lift, where considered in a manner similar to that prescribed in section 529.725 (b), shall not exceed 1.5 times the lift allowed under section 529.725 (b); and\n(c) the landing gear shall withstand this test without collapsing. Collapse of the landing gear occurs when a member of the nose, tail or main gear will not support the rotorcraft in the proper attitude or allows the rotorcraft structure, other than landing gear and external accessories, to impact the landing surface.",
+     "sha256": "d21cbafbc69598b7c9f12d0b9dc14187778b57a671e530bbfb8c40d2de873867",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_727",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.729": {
+   "section": "529.729",
+   "subpart": null,
+   "heading": "Retracting Mechanism",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Retracting Mechanism",
+     "status": "in_force",
+     "text": "For rotorcraft with retractable landing gear, the following apply:\n(a) Loads. The landing gear, retracting mechanism, wheel well doors and supporting structure shall be designed for:\n(1) the loads occurring in any manoeuvring condition with the gear retracted;\n(2) the combined friction, inertia and air loads occurring during retraction and extension at any airspeed up to the design maximum landing gear operating speed; and\n(3) the flight loads, including those in yawed flight, occurring with the gear extended at any airspeed up to the design maximum landing gear extended speed;\n(b) Landing gear lock. A positive means shall be provided to keep the gear extended;\n(c) Emergency operation. When other than manual power is used to operate the gear, emergency means shall be provided for extending the gear in the event of:\n(1) any reasonably probable failure in the normal retraction system; or\n(2) the failure of any single source of hydraulic, electric or equivalent energy;\n(d) Operation tests. The proper functioning of the retracting mechanism shall be demonstrated by operation tests;\n(e) Position indicator. There shall be means to indicate to the pilot when the gear is secured in the extreme positions;\n(f) Control. The location and operation of the retraction control shall meet the requirements of sections 529.777 and 529.779;\n(g) Landing gear warning. An aural or equally effective landing gear warning device shall be provided that functions continuously when the rotorcraft is in a normal landing mode and the landing gear is not fully extended and locked. A manual shut-off capability shall be provided for the warning device and the warning system shall automatically reset when the rotorcraft is no longer in the landing mode.",
+     "sha256": "4367fe3702c3a82168791bec071a2dd30ded0e6c8d460328dc12dcabd4c74fa2",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_729",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.731": {
+   "section": "529.731",
+   "subpart": null,
+   "heading": "Wheels",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Wheels",
+     "status": "in_force",
+     "text": "(a) Each landing gear wheel shall be approved.\n(b) The maximum static load rating of each wheel shall not be less than the corresponding static ground reaction with:\n(1) maximum weight; and\n(2) critical centre of gravity.\n(c) The maximum limit load rating of each wheel shall equal or exceed the maximum radial limit load determined under the applicable ground load requirements of this Chapter.",
+     "sha256": "3d2ab99678bc23d020a479672c8e75dbf8ae27d05e760d0cb76b75865773a8a0",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_731",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.733": {
+   "section": "529.733",
+   "subpart": null,
+   "heading": "Tires",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Tires",
+     "status": "in_force",
+     "text": "Each landing gear wheel shall have a tire:\n(a) that is a proper fit on the rim of the wheel;\n(b) of a rating that is not exceeded under:\n(1) the design maximum weight,\n(2) a load on each main wheel tire equal to the static ground reaction corresponding to the critical centre of gravity, and\n(3) a load on nose wheel tires (to be compared with the dynamic rating established for those tires) equal to the reaction obtained at the nose wheel, assuming that the mass of the rotorcraft acts at the most critical centre of gravity and exerts a force of 1.0 g. downward and 0.25 g. forward, the reactions being distributed to the nose and main wheels according to the principles of statics with the drag reaction at the ground applied only at wheels with brakes; and\n(c) each tire installed on a retractable landing gear system shall, at the maximum size of the tire type expected in service, have a clearance to surrounding structure and systems that is adequate to prevent contact between the tire and any part of the structure or systems.",
+     "sha256": "6e6f876f6192f0ad1227889658cb64b0dbec7f7ee53b969f3acaae956d48c04d",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_733",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.735": {
+   "section": "529.735",
+   "subpart": null,
+   "heading": "Brakes",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Brakes",
+     "status": "in_force",
+     "text": "For rotorcraft with wheel-type landing gear, a braking device shall be installed that is:\n(a) controllable by the pilot;\n(b) useable during power-off landings; and\n(c) adequate to:\n(1) counteract any normal unbalanced torque when starting or stopping the rotor;and\n(2) hold the rotorcraft parked on a 10 degree slope on a dry, smooth pavement.",
+     "sha256": "0ef11de019177c7e9cfc6b087a699a6fa2e3a179f6c7d7b5e54159f85a85e910",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_735",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.737": {
+   "section": "529.737",
+   "subpart": null,
+   "heading": "Skis",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Skis",
+     "status": "in_force",
+     "text": "(a) The maximum limit load rating of each ski shall equal or exceed the maximum limit load determined under the applicable ground load requirements of this Chapter.\n(b) There shall be a stabilizing means to maintain the ski in an appropriate position during flight. This means shall have enough strength to withstand the maximum aerodynamic and inertia loads on the ski.",
+     "sha256": "560381a5934382e6a184ef14d36cf46b26a30ebc2d556888d41ed4ef4e0e9047",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_737",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.751": {
+   "section": "529.751",
+   "subpart": null,
+   "heading": "Main Float Buoyancy",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Main Float Buoyancy",
+     "status": "in_force",
+     "text": "(a) For main floats, the buoyancy necessary to support the maximum weight of the rotorcraft in fresh water shall be exceeded by:\n(1) 50 percent, for single floats; and\n(2) 60 percent, for multiple floats.\n(b) Each main float shall have enough watertight compartments so that, with any single main float compartment flooded, the main floats will provide a margin of positive stability great enough to minimize the probability of capsizing.",
+     "sha256": "85b50e035d8a294483f5d01c50710dd4ae59c1708816ae9bf90addb80a99d577",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_751",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.753": {
+   "section": "529.753",
+   "subpart": null,
+   "heading": "Main Float Design",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Main Float Design",
+     "status": "in_force",
+     "text": "(a) Bag floats. Each bag float shall be designed to withstand:\n(1) the maximum pressure differential that might be developed at the maximum altitude for which certification with the float is requested; and\n(2) the vertical loads prescribed in section 529.521 (a), distributed along the length of the bag over three quarters of its projected area.\n(b) Rigid floats. Each rigid float shall be able to withstand the vertical, horizontal and side loads prescribed in section 529.521. An appropriate load distribution under critical conditions shall be used.",
+     "sha256": "687f83b47d4ebc0c92230a483b2e59fa8f77a82f6994c3082f1ff3bd2674457b",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_753",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.755": {
+   "section": "529.755",
+   "subpart": null,
+   "heading": "Hull Buoyancy",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Hull Buoyancy",
+     "status": "in_force",
+     "text": "Water-based and amphibian rotorcraft. The hull and auxiliary floats, if used, shall have enough watertight compartments so that, with any single compartment of the hull or auxiliary floats flooded, the buoyancy of the hull and auxiliary floats, and wheel tires if used, provides a margin of positive water stability great enough to minimize the probability of capsizing the rotorcraft for the worst combination of wave heights and surface winds for which approval is desired.",
+     "sha256": "ac08bea8ee0dbeb896a320087d7361610c417ab10308b14048b7e9b7077c6e66",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_755",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.757": {
+   "section": "529.757",
+   "subpart": null,
+   "heading": "Hull and Auxiliary Float Strength",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Hull and Auxiliary Float Strength",
+     "status": "in_force",
+     "text": "The hull, and auxiliary floats if used, shall withstand the water loads prescribed in section 529.519 with a rational and conservative distribution of local and distributed water pressures over the hull and float bottom.",
+     "sha256": "ff7faf8872766a2e2a96e8b294b226eaa716dab8525b9704a124d6658fcadbe8",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_757",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.771": {
+   "section": "529.771",
+   "subpart": null,
+   "heading": "Pilot Compartment",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Pilot Compartment",
+     "status": "in_force",
+     "text": "For each pilot compartment:\n(a) the compartment and its equipment shall allow each pilot to perform his duties without unreasonable concentration or fatigue;\n(b) if there is provision for a second pilot, the rotorcraft shall be controllable with equal safety from either pilot position. Flight and powerplant controls shall be designed to prevent confusion or inadvertent operation when the rotorcraft is piloted from either position;\n(c) the vibration and noise characteristics of cockpit appurtenances shall not interfere with safe operation;\n(d) in-flight leakage of rain or snow that could distract the crew or harm the structure shall be prevented.",
+     "sha256": "f53c7b6c56fc571761778c7cc6fdceac4d89a33aa6bca7224d674637beeb5906",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_771",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.773": {
+   "section": "529.773",
+   "subpart": null,
+   "heading": "Pilot Compartment View",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Pilot Compartment View",
+     "status": "in_force",
+     "text": "(a) Nonprecipitation conditions. For nonprecipitation conditions, the following apply:\n[...]\n(2) each pilot compartment must be free of glare and reflection that could interfere with the pilot’s view. If certification for night operation is requested, this must be shown by ground or night flight tests.\n(effective 2020/01/14)\n(b) Precipitation conditions. For precipitation conditions, the following apply:\n(1) each pilot shall have a sufficiently extensive view for safe operation:\n(i) in heavy rain at forward speeds up to VH, and\n(ii) in the most severe icing condition for which certification is requested;\n(2) the first pilot shall have a window that:\n(i) is openable under the conditions prescribed in (b)(1) of this section; and\n(ii) provides the view prescribed in (b)(1) of this section.\n(c) Vision systems with transparent displays. A vision system with a transparent display surface located in the pilot’s outside field of view, such as a head-up display, head mounted display, or other equivalent display, must meet the following requirements in non-precipitation and precipitation conditions:\n(effective 2019/08/15)\n(1) While the vision system display is in operation, it must compensate for interference with the pilot’s outside field of view such that the combination of what is visible in the display and what remains visible through and around it, allows the pilot compartment to satisfy the requirements of paragraphs (a) and (b) of this section.\n(2) The pilot’s view of the external scene may not be distorted by the transparent display surface or by the vision system imagery. When the vision system displays imagery or any symbology that is referenced to the imagery and outside scene topography, including attitude symbology, flight path vector, and flight path angle reference cue, that imagery and symbology must be aligned with, and scaled to, the external scene.\n(3) The vision system must provide a means to allow the pilot using the display to immediately deactivate and reactivate the vision system imagery, on demand, without removing the pilot’s hands from the primary flight and power controls, or their equivalent.\n(4) When the vision system is not in operation it must permit the pilot compartment to satisfy the requirements of paragraphs (a) and (b).",
+     "sha256": "a41241e09b71ab5dd2d2e1235e33320f239b379c0a92a5af3f73883ea5c2771b",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_773",
+     "guid": null,
+     "change_markers": [
+      "effective 2020/01/14",
+      "effective 2019/08/15"
+     ]
+    }
+   ]
+  },
+  "529.775": {
+   "section": "529.775",
+   "subpart": null,
+   "heading": "Windshield and Windows",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Windshield and Windows",
+     "status": "in_force",
+     "text": "Windshields and windows shall be made of material that will not break into dangerous fragments.",
+     "sha256": "9754928c95bc1a10f2d8f25a64b042e38e956ae0ac3cbbc9da5be87d8c30b5c7",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_775",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.777": {
+   "section": "529.777",
+   "subpart": null,
+   "heading": "Cockpit Controls",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Cockpit Controls",
+     "status": "in_force",
+     "text": "Cockpit controls shall be:\n(a) located to provide convenient operation and to prevent confusion and inadvertent operation; and\n(b) located and arranged with respect to the pilot’s seats so that there is full and unrestricted movement of each control without interference from the cockpit structure or the pilot’s clothing when pilots from 5’2\" to 6’0\" in height are seated.",
+     "sha256": "e419f8c3c3974b08b7e5afe7befb849078cbb43202baed74ccd6d2cc141bd407",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_777",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.779": {
+   "section": "529.779",
+   "subpart": null,
+   "heading": "Motion and Effect of Cockpit Controls",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Motion and Effect of Cockpit Controls",
+     "status": "in_force",
+     "text": "Cockpit controls shall be designed so that they operate in accordance with the following movements and actuation:\n(a) flight controls, including the collective pitch control, shall operate with a sense of motion which corresponds to the effect on the rotorcraft;\n(b) twist-grip engine power controls shall be designed so that, for left-hand operation, the motion of the pilot’s hand is clockwise to increase power when the hand is viewed from the edge containing the index finger. Other engine power controls, excluding the collective control, shall operate with a forward motion to increase power; and\n(c) normal landing gear controls shall operate downward to extend the landing gear.",
+     "sha256": "96c914982c9be320d52507db4220c999fd59b142dbefe1cc03a6751c8e174243",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_779",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.783": {
+   "section": "529.783",
+   "subpart": null,
+   "heading": "Doors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Doors",
+     "status": "in_force",
+     "text": "(a) Each closed cabin shall have at least one adequate and easily accessible external door.\n(b) Each external door shall be located, and appropriate operating procedures shall be established, to ensure that, persons using the door will not be endangered by the rotors, propellers, engine intakes and exhausts when the operating procedures are used.\n(c) There shall be means for locking crew and external passenger doors and for preventing their opening in flight inadvertently or as a result of mechanical failure. It shall be possible to open external doors from inside and outside the cabin with the rotorcraft on the ground even though persons may be crowded against the door on the inside of the rotorcraft. The means of opening shall be simple and obvious and so arranged and marked that it can be readily located and operated.\n(d) There shall be reasonable provisions to prevent the jamming of any external doors in a minor crash as a result of fuselage deformation under the following ultimate inertial forces except for cargo or service doors not suitable for use as an exit in an emergency:\n(1) upward - 1.5g;\n(2) forward - 4.0g;\n(3) sideward - 2.0g; and\n(4) downward - 4.0g.\n(e) There shall be means for direct visual inspection of the locking mechanism by crew members to determine whether the external doors (including passenger, crew, service and cargo doors) are fully locked. There shall be visual means to signal to appropriate crew members when normally used external doors are closed and fully locked.\n(f) For outward opening external doors useable for entrance or egress, there shall be an auxiliary safety latching device to prevent the door from opening when the primary latching mechanism fails. If the door does not meet the requirements prescribed in (c) of this section with this device in place, suitable operating procedures shall be established to prevent the use of the device during take-off and landing.\n(g) If an integral stair is installed in a passenger entry door that is qualified as a passenger emergency exit, the stair shall be designed so that under the following conditions the effectiveness of passenger emergency egress will not be impaired:\n(1) the door, integral stair and operating mechanism have been subjected to the inertial forces specified in (d) of this section, acting separately relative to the surrounding structure;\n(2) the rotorcraft is in the normal ground attitude and in each of the attitudes corresponding to collapse of one or more legs, or primary members, as applicable, of the landing gear.\n(h) Non-jettisonable doors used as ditching emergency exits shall have means to enable them to be secured in the open position and remain secure for emergency egress in sea state conditions prescribed for ditching.\n529.785 Seats, Berths, Litters, Safety Belts, and Harnesses\n(amended 1998/11/23)\n(a) Each seat, safety belt, harness and adjacent part of the rotorcraft at each station designated for occupancy during take-off and landing shall be free of potentially injurious objects, sharp edges, protuberances and hard surfaces and shall be designed so that a person making proper use of these facilities will not suffer serious injury in an emergency landing as a result of the inertial factors specified in section 529.561 (b) and dynamic conditions specified in section 529.562.\n(b) Each occupant shall be protected from serious head injury by a safety belt plus a shoulder harness that will prevent the head from contacting any injurious object except as provided for in section 529.562 (c)(5). A shoulder harness (upper torso restraint), in combination with the safety belt, constitutes a torso restraint system as described in TSO-C114.\n(c) Each occupant’s seat shall have a combined safety belt and shoulder harness with a single point release. Each pilot’s combined safety belt and shoulder harness shall allow each pilot when seated with safety belt and shoulder harness fastened to perform all functions necessary for flight operations. There shall be a means to secure belts and harnesses when not in use to prevent interference with the operation of the rotorcraft and with rapid egress in an emergency.\n(d) If seat backs do not have a firm handhold, there shall be hand grips or rails along each aisle to let the occupants steady themselves while using the aisle in moderately rough air.\n(e) Each projecting object that would injure persons seated or moving about in the rotorcraft in normal flight shall be padded.\n(f) Each seat and its supporting structure shall be designed for an occupant weight of 170 pounds, considering the maximum load factors, inertia forces and reactions between the occupant, seat, and safety belt or harness corresponding with the applicable flight and ground-load conditions, including the emergency landing conditions prescribed in section 529.561 (b). In addition:\n(1) each pilot seat shall be designed for the reactions resulting from the application of the pilot forces prescribed in section 529.397; and\n(2) the inertial forces prescribed in section 529.561 (b) shall be multiplied by a factor of 1.33 in determining the strength of the attachment of:\n(i) each seat to the structure, and\n(ii) each safety belt or harness to the seat or structure.\n(g) When the safety belt and shoulder harness are combined, the rated strength of the safety belt and shoulder harness shall not be less than that corresponding to the inertial forces specified in section 529.561(b), considering an occupant weight of at least 170 pounds, considering the dimensional characteristics of the restraint system installation, and using a distribution of at least 60 percent load to the safety belt and at least 40 percent load to the shoulder harness. If the safety belt is capable of being used with out the shoulder harness, the inertial forces specified shall be met by the safety belt alone.\n(h) When a headrest is used, the headrest and its supporting structure shall be designed to resist the inertia forces specified in section 529.561, with a 1.33 fitting factor and a head weight of at least 13 pounds.\n(i) Each seating device system includes the device such as the seat, the cushions, the occupant restraint system and attachment devices.\n(j) Each seating device system may use design features such as crushing or separation of certain parts of the seat in the design to reduce occupant loads for the emergency landing dynamic conditions of section 529.562; otherwise, the system shall remain intact and shall not interfere with rapid evacuation of the rotorcraft.\n(k) For the purpose of this section, a litter is defined as a device designed to carry a non-ambulatory person, primarily in a recumbent position, into and on the rotorcraft. Each berth or litter shall be designed to withstand the load reaction of an occupant weight of at least 170 pounds when the occupant is subjected to the forward inertial factors specified in section 529.561 (b). A berth or litter installed within 15° or less of the longitudinal axis of the rotorcraft shall be provided with a padded end-board, cloth diaphragm or equivalent means that can withstand the forward load reaction. A berth or litter oriented greater than 15° with the longitudinal axis of the rotorcraft shall be equipped with appropriate restraints, such as straps or safety belts, to withstand the forward load reaction. In addition:\n(1) the berth or litter shall have a restraint system and shall not have corners or other protuberances likely to cause serious injury to a person occupying it during emergency landing conditions; and\n(2) the berth or litter attachment and the occupant restraint system attachments to the structure shall be designed to withstand the critical loads resulting from flight and ground load conditions and from the conditions prescribed in section 529.561 (b). The fitting factor required by section 529.625 (d) shall be applied.\n(amended 1998/11/23)",
+     "sha256": "fe64d27b42e6929fca9b1ab82121a321d602f8a09ba7800f7089a63870c3e6e9",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_783",
+     "guid": null,
+     "change_markers": [
+      "amended 1998/11/23"
+     ]
+    }
+   ]
+  },
+  "529.787": {
+   "section": "529.787",
+   "subpart": null,
+   "heading": "Cargo and Baggage Compartments",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Cargo and Baggage Compartments",
+     "status": "in_force",
+     "text": "(a) Each cargo and baggage compartment shall be designed with the prescribed conditions of maximum weight of contents and for the critical load distributions at the appropriate maximum load factors corresponding to the specified flight and ground load conditions, except the emergency landing conditions of section 529.561.\n(b) There shall be means to prevent the contents of any compartment from becoming a hazard by shifting under the loads specified in (a) of this section.\n(c) Under the emergency landing conditions of section 529.561, cargo and baggage compartments shall:\n(1) be positioned so that if the contents break loose, they are unlikely to cause injury to the occupants or restrict any of the escape facilities provided for use after an emergency landing; or\n(2) have sufficient strength to withstand the conditions specified in section 529.561 including the means of restraint, and their attachments, required by (b) of this section. Sufficient strength shall be provided for the maximum authorized weight of cargo and baggage at the critical loading distribution.\n(d) If cargo compartment lamps are installed, each lamp shall be installed so as to prevent contact between lamp bulb and cargo.",
+     "sha256": "f748c709dd8ad8153e6d57b9c115f0ac0010f5d519898af7b820bfa97cd20c96",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_787",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.801": {
+   "section": "529.801",
+   "subpart": null,
+   "heading": "Ditching",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ditching",
+     "status": "in_force",
+     "text": "(a) If certification with ditching provisions is requested, the rotorcraft shall meet the requirements of this section and sections 529.807 (d), 529.1411 and 529.1415.\n(b) Each practicable design measure, compatible with the general characteristics of the rotorcraft, shall be taken to minimize the probability that in an emergency landing on water, the behaviour of the rotorcraft would cause immediate injury to the occupants or would make it impossible for them to escape.\n(c) The probable behaviour of the rotorcraft in a water landing shall be investigated by model tests or by comparison with rotorcraft of similar configuration for which the ditching characteristics are known. Scoops, flaps, projections and any other factors likely to affect the hydrodynamic characteristics of the rotorcraft shall be considered.\n(d) It shall be demonstrated that, under reasonably probable water conditions, the flotation time and trim of the rotorcraft will allow the occupants to leave the rotorcraft and enter the life rafts required by section 529.1415. If compliance with this provision is demonstrated by buoyancy and trim computations, appropriate allowances shall be made for probable structural damage and leakage. If the rotorcraft has fuel tanks (with fuel jettisoning provisions) that can reasonably be expected to withstand a ditching without leakage, the jettisonable volume of fuel may be considered as buoyancy volume.\n(e) Unless the effects of the collapse of external doors and windows are accounted for in the investigation of the probable behaviour of the rotorcraft in a water landing (as prescribed in (c) and (d) of this section), the external doors and windows shall be designed to withstand the probable maximum local pressures.",
+     "sha256": "e027132819ef9748d365e863a2bca7ddc6065c14276d8310896cfacee0419e4f",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_801",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.803": {
+   "section": "529.803",
+   "subpart": null,
+   "heading": "Emergency Evacuation",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency Evacuation",
+     "status": "in_force",
+     "text": "(a) Each crew and passenger area shall have means for rapid evacuation in a crash landing, with the landing gear (1) extended and (2) retracted, considering the possibility of fire.\n(b) Passenger entrance, crew and service doors may be considered as emergency exits if they meet the requirements prescribed in this section and in sections 529.805 through 529.815.\n(c) Reserved\n(d) Except as provided in (e) of this section, the following categories of rotorcraft shall be tested in accordance with the requirements of Appendix D of this Chapter to demonstrate that the maximum seating capacity, including the crew members required by the operating rules, can be evacuated from the rotorcraft to the ground within 90 seconds:\n(1) rotorcraft with a seating capacity of more than 44 passengers;\n(2) rotorcraft with all of the following:\n(i) ten or more passengers per passenger exit as determined under section 529.807 (b),\n(ii) no main aisle, as described in section 529.815, for each row of passenger seats,\n(iii) access to each passenger exit for each passenger by virtue of design features of seats, such as folding or break-over seat backs or folding seats.\n(e) A combination of analysis and tests may be used to demonstrate that the rotorcraft is capable of being evacuated within 90 seconds under the conditions specified in section 529.803 (d) if the Minister finds that the combination of analysis and tests will provide data, with respect to the emergency evacuation capability of the rotorcraft, equivalent to that which would be obtained by actual demonstration.",
+     "sha256": "068756db63cca56f3d5629db3d8a3ab693bf20a0b202761b4460c3d73190bcca",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_803",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.805": {
+   "section": "529.805",
+   "subpart": null,
+   "heading": "Flight Crew Emergency Exits",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Flight Crew Emergency Exits",
+     "status": "in_force",
+     "text": "(a) For rotorcraft with passenger emergency exits that are not convenient to the flight crew, there shall be flight crew emergency exits, on both sides of the rotorcraft or as a top hatch, in the flight crew area.\n(b) Each flight crew emergency exit shall be of sufficient size and shall be located so as to allow rapid evacuation of the flight crew. This shall be demonstrated by test.\n(c) Each exit shall not be obstructed by water or flotation devices after a ditching. This shall be demonstrated by test, demonstration or analysis.",
+     "sha256": "c2260593fa508076255a9aaa8f5fe405392c7c703bb6e9e2b087678847d15247",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_805",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.807": {
+   "section": "529.807",
+   "subpart": null,
+   "heading": "Passenger Emergency Exits",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Passenger Emergency Exits",
+     "status": "in_force",
+     "text": "(a) Type. For the purpose of this Chapter, the types of passenger emergency exits are as follows:\n(1) Type I. This type shall have a rectangular opening of not less than 24 inches (610 mm) wide by 48 inches (1 220 mm) high, with corner radii not greater than one-third the width of the exit, in the passenger area in the side of the fuselage at floor level and as far away as practicable from areas that might become potential fire hazards in a crash;\n(2) Type II. This type is the same as Type I, except that the opening shall be at least 20 inches (508 mm) wide by 44 inches (1 117 mm) high;\n(3) Type III. This type is the same as Type I, except that:\n(i) the opening shall be at least 20 inches (508 mm) wide by 36 inches (915 mm) high, and\n(ii) the exits need not be at floor level;\n(4) Type IV. This type shall have a rectangular opening of not less than 19 inches (483 mm) wide by 26 inches (660 mm) high, with corner radii not greater than one-third the width of the exit, in the side of the fuselage with a step-up inside the rotorcraft of not more than 29 inches (736 mm).\nOpenings with dimensions larger than those specified in this section may be used, regardless of shape, if the base of the opening has a flat surface of not less than the specified width.\n(b) Passenger emergency exits; side of fuselage. Emergency exits shall be accessible to the passengers and, except as provided in (d) of this section, shall be provided in accordance with the following table:\nPassenger Seating Capacity\nEmergency Exits For Each Side Of The Fuselage\nType I\nType II\nType III\nType IV\n1 through 10\n.........\n.........\n.........\n1\n11 through 19\n.........\n.........\n1 or\n2\n20 through 39\n.........\n1\n.........\n1\n40 through 59\n1\n.........\n.........\n1\n60 through 79\n1\n.........\n1 or\n2\nInformation Note:\nRefer to Preamble Change 529-4.\n(c) Passenger emergency exits with the rotorcraft resting on its side. In addition to the requirements prescribed in (b) of this section:\n(amended 2003/12/01)\n(1) there shall be enough openings in the fuselage to allow egress with the rotorcraft on its side;\n(amended 2003/12/01)\n(2) Deleted.\n(amended 2003/12/01)\nInformation Note:\nFAR: (c) Passenger emergency exits with the rotorcraft resting on its side. In addition to the requirements of paragraph (b) of this section:\n(1) There must be enough openings in the top, bottom, or ends of the fuselage to allow evacuation with the rotorcraft on its side; or\n(2) The probability of the rotorcraft coming to rest on its side in a crash landing must be extremely remote.\nInformation Note:\nRefer to Preamble Change 529-4.\n(d) Ditching emergency exits for passengers. If certification with ditching provisions is requested, ditching emergency exits shall be provided in accordance with the following requirements and shall be proven by test, demonstration or analysis unless the emergency exits required by (b) of this section already meet them:\n(1) for rotorcraft that have a passenger seating configuration, excluding pilot seats, of nine seats or less, one exit above the waterline in each side of the rotorcraft, meeting at least the dimensions of a Type IV exit;\n(2) for rotorcraft that have a passenger seating configuration, excluding pilot seats, of 10 seats or more, one exit above the waterline in a side of the rotorcraft meeting at least the dimensions of a Type III exit, for each unit (or part of a unit) of 35 passenger seats, but no less than two such exits in the passenger cabin, with one on each side of the rotorcraft. However, where it has been demonstrated through analysis, ditching demonstrations, or any other tests found necessary by the Minister, that the evacuation capability of the rotorcraft during ditching is improved by the use of larger exits, or by other means, the passenger seat to exit ratio may be increased;\n(3) flotation devices, whether stowed or deployed, shall not interfere with or obstruct the exits.\n(e) Ramp exits. One Type I exit only, or one Type II exit only, that is required in the side of the fuselage under (b) of this section, may be installed instead in the ramp of floor ramp rotorcraft if:\n(1) its installation in the side of the fuselage is impractical; and\n(2) its installation in the ramp meets the requirements prescribed in section 529.813.\n(f) Tests. The proper functioning of each emergency exit shall be demonstrated by test.",
+     "sha256": "963406995bf7cba90f159c3cfe608551bfd0f8cc2a02901169fc83a3938a1021",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_807",
+     "guid": null,
+     "change_markers": [
+      "Change 529-4",
+      "amended 2003/12/01"
+     ]
+    }
+   ]
+  },
+  "529.809": {
+   "section": "529.809",
+   "subpart": null,
+   "heading": "Emergency Exit Arrangement",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency Exit Arrangement",
+     "status": "in_force",
+     "text": "(a) Each emergency exit shall consist of a movable door or hatch in the external walls of the fuselage and shall provide an unobstructed opening to the outside.\n(b) Each emergency exit shall be openable from the inside and from the outside.\n(c) The means of opening each emergency exit shall be simple and obvious and shall not require exceptional effort.\n(d) There shall be means for locking each emergency exit and for preventing opening in flight inadvertently or as a result of mechanical failure.\n(e) There shall be means to minimize the probability of the jamming of any emergency exit in a minor crash landing as a result of fuselage deformation under the ultimate inertial forces prescribed in section 529.783(d).\n(f) Except as provided in (h) of this section, each land-based rotorcraft emergency exit shall have an approved slide as stated in (g) of this section, or its equivalent, to assist occupants in descending to the ground from each floor level exit and an approved rope, or its equivalent, for all other exits, if the exit threshold is more that 6 feet above the ground:\n(1) with the rotorcraft on the ground and with the landing gear extended;\n(2) with one or more legs or part of the landing gear collapsed, broken or not extended; and\n(3) with the rotorcraft resting on its side, if required by section 529.803 (d).\n(g) The slide for each passenger emergency exit shall be a self-supporting slide or equivalent, and shall be designed to meet the following requirements:\n(1) it shall be automatically deployed, and deployment shall begin during the interval between the time the exit opening means is actuated from inside the rotorcraft and the time the exit is fully opened. However, each passenger emergency exit which is also a passenger entrance door or a service door shall be provided with means to prevent deployment of the slide when the exit is opened from either the inside or the outside under non emergency conditions for normal use;\n(2) it shall be automatically erected within 10 seconds after deployment is begun;\n(3) it shall be of such length after full deployment that the lower end is self-supporting on the ground and provides safe evacuation of occupants to the ground after collapse of one or more legs or part of the landing gear;\n(4) it shall have the capability, in 25-knot winds directed from the most critical angle, to deploy and, with the assistance of only one person, to remain useable after full deployment to evacuate occupants safely to the ground;\n(5) each slide installation shall be qualified by five consecutive deployment and inflation tests conducted (per exit) without failure, and at least three tests of each such five-test series shall be conducted using a single representative sample of the device. The sample devices shall be deployed and inflated by the system’s primary means after being subjected to the inertia forces specified in section 529.561 (b). If any part of the system fails or does not function properly during the required tests, the cause of the failure or malfunction shall be corrected by positive means and after that, the full series of five consecutive deployment and inflation tests shall be conducted without failure.\n(h) For rotorcraft having 30 or fewer passenger seats and having an exit threshold more than 6 feet above the ground, a rope or other assist means may be used in place of the slide specified in (f) of this section, provided an evacuation demonstration is accomplished as prescribed in section 529.803 (d) or (e).\n(i) If a rope, with its attachment, is used for compliance with (f), (g), or (h) of this section, it shall:\n(1) withstand a 400-pound static load; and\n(2) attach to the fuselage structure at or above the top of the emergency exit opening, or at another approved location if the stowed rope would reduce the pilot’s view in flight.",
+     "sha256": "b559119912295194a6a634660648ce60369edcf01a1d658f4eed33f1b52a2a3c",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_809",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.811": {
+   "section": "529.811",
+   "subpart": null,
+   "heading": "Emergency Exit Marking",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency Exit Marking",
+     "status": "in_force",
+     "text": "(a) Each passenger emergency exit, its means of access, and its means of opening shall be conspicuously marked for the guidance of occupants using the exits in daylight or in the dark. Such markings shall be designed to remain visible for rotorcraft equipped for overwater flights if the rotorcraft is capsized and the cabin is submerged.\n(b) The identity and location of each passenger emergency exit shall be recognizable from a distance equal to the width of the cabin.\n(c) The location of each passenger emergency exit shall be indicated by a sign visible to occupants approaching along the main passenger aisle. There shall be a locating sign:\n(1) next to or above the aisle near each floor emergency exit, except that one sign may serve two exits if both exits can be seen readily from that sign; and\n(2) on each bulkhead or divider that prevents fore and aft vision along the passenger cabin, to indicate emergency exits beyond and obscured by it, except that if this is not possible the sign may be placed at another appropriate location.\n(d) Each passenger emergency exit marking and each locating sign shall have white letters 1 inch (25.4 mm) high on a red background 2 inches (50.8 mm) high, be self or electrically illuminated, and have a minimum luminescence (brightness) of at least 160 microlamberts. The colours may be reversed if this will increase the emergency illumination of the passenger compartment.\n(e) The location of each passenger emergency exit operating handle and instructions for opening shall be identified:\n(1) for each emergency exit, by a marking on or near the exit that is readable from a distance of 30 inches (760 mm); and\n(2) for each Type I or Type II emergency exit with a locking mechanism released by rotary motion of the handle, by:\n(i) a red arrow, with a shaft at least three-fourths inch (19 mm) wide and a head twice the width of the shaft, extending along at least 70° of arc at a radius approximately equal to three-fourths of the handle length, and\n(ii) the word “open” in red letters 1 inch (25.4 mm) high, placed horizontally near the head of the arrow.\n(f) Each emergency exit, and its means of opening, shall be marked on the outside of the rotorcraft. In addition, the following apply:\n(1) there shall be a 2-inch (50.8 mm) coloured band outlining each passenger emergency exit, except small rotorcraft with a maximum weight of 12,500 pounds or less may have a 2-inch coloured band outlining each exit release lever or device of passenger emergency exits which are normally used doors; and\n(2) each outside marking, including the band, shall have colour contrast to be readily distinguishable from the surrounding fuselage surface. The contrast shall be such that, if the reflectance of the darker colour is 15 percent or less, the reflectance of the lighter colour shall be at least 45 percent. “Reflectance” is the ratio of the luminous flux reflected by a body to the luminous flux it receives. When the reflectance of the darker colour is greater than 15 percent, at least a 30 percent difference between its reflectance and the reflectance of the lighter colour shall be provided.\n(g) Exits marked as such, though in excess of the required number of exits, shall meet the requirements for emergency exits of the particular type. Emergency exits need only be marked with the word “Exit.”",
+     "sha256": "f7e6d19eec8eee013eda632e2c8b8deb9b5f6ac7e54db2b88d05d413ef85f847",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_811",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.812": {
+   "section": "529.812",
+   "subpart": null,
+   "heading": "Emergency Lighting",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency Lighting",
+     "status": "in_force",
+     "text": "For transport Category A rotorcraft, the following apply:\n(a) A source of light with its power supply independent of the main lighting system shall be installed to:\n(1) illuminate each passenger emergency exit marking and locating sign; and\n(2) provide enough general lighting in the passenger cabin so that the average illumination, when measured at 40-inch (1.02 m) intervals at seat armrest height on the centre line of the main passenger aisle, is at least 0.05 foot-candles (0.538 lux);\n(b) Exterior emergency lighting shall be provided at each emergency exit. The illumination shall not be less than 0.05 foot-candles (0.538 lux) (measured normal to the direction of incident light) for minimum width on the ground surface, with landing gear extended, equal to the width of the emergency exit where an evacuee is likely to make first contact with the ground outside the cabin. The exterior emergency lighting may be provided by either interior or exterior sources with light intensity measurements made with the emergency exits open;\n(c) Each light required by (a) or (b) of this section, shall be operable manually from the cockpit station and from a point in the passenger compartment that is readily accessible. The cockpit control device shall have an “on”, “off”, and “armed” position so that when turned on at the cockpit or passenger compartment station or when armed at the cockpit station, the emergency lights will either illuminate or remain illuminated upon interruption of the rotorcraft’s normal electric power;\n(d) Any means required to assist the occupants in descending to the ground shall be illuminated so that the erected assist means is visible from the rotorcraft. The following apply:\n(1) the assist means shall be provided with an illumination of not less than 0.03 foot-candles (0.324 lux) (measured normal to the direction of the incident light) at the ground end of the erected assist means where an evacuee using the established escape route would normally make first contact with the ground, with the rotorcraft in each of the attitudes corresponding to the collapse of one or more legs of the landing gear;\n(2) if the emergency lighting subsystem illuminating the assist means is independent of the rotorcraft’s main emergency lighting system, it:\n(i) shall automatically be activated when the assist means is erected,\n(ii) shall provide the illumination required by (d)(1) of this section, and\n(iii) shall not be adversely affected by stowage;\n(e) The energy supply to each emergency lighting unit shall provide the required level of illumination for at least 10 minutes at the critical ambient conditions after an emergency landing;\n(f) If storage batteries are used as the energy supply for the emergency lighting system, they may be recharged from the rotorcraft’s main electrical power system provided the charging circuit is designed to preclude inadvertent battery discharge into charging circuit faults.",
+     "sha256": "71d7fc3e7a32962e11d22cbeeca2bf0a5e3d92db7d8f5385d0bab5eb6cde3d54",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_812",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.813": {
+   "section": "529.813",
+   "subpart": null,
+   "heading": "Emergency Exit Access",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Emergency Exit Access",
+     "status": "in_force",
+     "text": "(a) Each passageway between passenger compartments, and each passageway leading to Type I and Type II emergency exits, shall be:\n(1) unobstructed; and\n(2) at least 20 inches (508 mm) wide.\n(b) For each emergency exit covered by section 529.809 (f), there shall be enough space adjacent to that exit to allow a crew member to assist in the evacuation of passengers without reducing the unobstructed width of the passageway below that required for that exit.\n(c) There shall be access from each aisle to each Type III and Type IV exit, and:\n(1) for rotorcraft that have a passenger seating configuration, excluding pilot seats, of 20 or more, the projected opening of the exit provided shall not be obstructed by seats, berths, or other protrusions (including seatbacks in any position) for a distance from that exit of not less than the width of the narrowest passenger seat installed on the rotorcraft;\n(2) for rotorcraft that have a passenger seating configuration, excluding pilot seats, of 19 or less, there may be minor obstructions in the region described in (c)(1) of this section, if there are compensating factors to maintain the effectiveness of the exit.\n(d) It shall be demonstrated through the design of the rotorcraft that there is easy access to each usable emergency exit when the rotorcraft is resting on its side.\n(amended 2003/12/01)\nInformation Note:\nNo equivalent text is in the FAR.\n(1) Refer to Preamble Change 529-4.",
+     "sha256": "3421eb51e45d2bc02bf4c8cc081911ddc3b6962fcec69898b884198854f2573f",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_813",
+     "guid": null,
+     "change_markers": [
+      "amended 2003/12/01",
+      "Change 529-4"
+     ]
+    }
+   ]
+  },
+  "529.815": {
+   "section": "529.815",
+   "subpart": null,
+   "heading": "Main Aisle Width",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Main Aisle Width",
+     "status": "in_force",
+     "text": "The main passenger aisle width between seats shall equal or exceed the values in the following table:\nPassenger Seating Capacity\nMinimum Main Passenger Aisle Width\nLess than 25 inches (635 mm) from floor\n25 inches (635 mm) and more from floor\n10 or less\n12* inches (305 mm)\n15 inches (457 mm)\n11 through 19\n12 inches (305 mm)\n20 inches (508 mm)\n20 or more\n15 inches (381 mm)\n20 inches (508 mm)\n* A narrow width not less than 9 inches (229 mm) may be approved when substantiated by tests found necessary by the Minister.",
+     "sha256": "4d12dd9f2bb174ba454c83898ca85fd3470fc1ea1a10692cb3a43200187cf8ca",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_815",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.831": {
+   "section": "529.831",
+   "subpart": null,
+   "heading": "Ventilation",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ventilation",
+     "status": "in_force",
+     "text": "(a) Each passenger and crew compartment shall be ventilated, and each crew compartment shall have enough fresh air (but not less than 10 cu. ft. per minute per crew member) to let crew members perform their duties without undue discomfort or fatigue.\n(b) Crew and passenger compartment air shall be free from harmful or hazardous concentrations of gases or vapours.\n(c) The concentration of carbon monoxide shall not exceed one part in 20,000 parts of air during forward flight. If the concentration exceeds this value under other conditions, there shall be suitable operating restrictions.\n(d) There shall be means to ensure compliance with (b) and (c) of this section under any reasonably probable failure of any ventilating, heating, or other system or equipment.",
+     "sha256": "cd45d0036ddf37cd2e99361e0f017c38663dd484215f011259ac4a9f35808b37",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_831",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.833": {
+   "section": "529.833",
+   "subpart": null,
+   "heading": "Heaters",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Heaters",
+     "status": "in_force",
+     "text": "Each combustion heater shall be approved.",
+     "sha256": "33d7c0048a6e057515c08db84c26c808ed0bf98243f16ea95adbbe13950c9652",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_833",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.851": {
+   "section": "529.851",
+   "subpart": null,
+   "heading": "Fire Extinguishers",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fire Extinguishers",
+     "status": "in_force",
+     "text": "(a) Hand fire extinguishers. For hand fire extinguishers the following apply:\n(1) each hand fire extinguisher shall be approved;\n(2) the kinds and quantities of each extinguishing agent used shall be appropriate to the kinds of fires likely to occur where that agent is used; and\n(3) each extinguisher for use in a personnel compartment shall be designed to minimize the hazard of toxic gas concentrations.\n(b) Built-in fire extinguishers. If a built-in fire extinguishing system is required:\n(1) the capacity of each system, in relation to the volume of the compartment where used and the ventilation rate, shall be adequate for any fire likely to occur in that compartment;\n(2) each system shall be installed so that:\n(i) no extinguishing agent likely to enter personnel compartments will be present in a quantity that is hazardous to the occupants, and\n(ii) no discharge of the extinguisher can cause structural damage.",
+     "sha256": "213980e17e3da66b80a6a6b0ff0be1c78279ee943d41dfb3484ca74c887abb27",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_851",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.853": {
+   "section": "529.853",
+   "subpart": null,
+   "heading": "Compartment Interiors",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Compartment Interiors",
+     "status": "in_force",
+     "text": "For each compartment to be used by the crew or passengers, the requirements of this section shall be met.\n(a) The materials (including finishes or decorative surfaces applied to the materials) shall meet the following test criteria as applicable:\n(1) interior ceiling panels, interior wall panels, partitions, galley structure, large cabinet walls, structural flooring, and materials used in the construction of stowage compartments (other than underseat stowage compartments and compartments for stowing small items such as magazines and maps) shall be self-extinguishing when tested vertically in accordance with the applicable portions of Appendix F of Chapter 525 of this Manual, or other approved equivalent methods. The average burn length shall not exceed 6 inches (152 mm) and the average flame time after removal of the flame source shall not exceed 15 seconds. Drippings from the test specimen shall not continue to flame for more than an average of 3 seconds after falling;\n(2) floor covering, textiles (including draperies and upholstery), seat cushions, padding, decorative and non-decorative coated fabrics, leather, trays and galley furnishings, electrical conduit, thermal and acoustical insulation and insulation covering, air ducting joint and edge covering, cargo compartment liners, insulation blankets, cargo cover, and transparencies, moulded and thermoformed parts, air ducting joints, and trim strips (decorative and chafing) that are constructed of materials not covered in (a)(3) of this section, shall be self extinguishing when tested vertically in accordance with the applicable portion of Appendix F of Chapter 525 of this Manual, or other approved equivalent methods. The average burn length shall not exceed 8 inches (203 mm) and the average flame time after removal of the flame source shall not exceed 15 seconds. Drippings from the test specimen shall not continue to flame for more than an average of 5 seconds after falling;\n(3) acrylic windows and signs, parts constructed in whole or in part of elastometric materials, edge lighted instrument assemblies consisting of two or more instruments in a common housing, seat belts, shoulder harnesses, and cargo and baggage tie-down equipment, including containers, bins, pallets, etc., used in passenger or crew compartments, shall not have an average burn rate greater than 2.5 inches (63 mm) per minute when tested horizontally in accordance with the applicable portions of Appendix F of Chapter 525 of this Manual, or other approved equivalent methods;\n(4) except for electrical wire and cable insulation, and for small parts (such as knobs, handles, rollers, fasteners, clips, grommets, rub strips, pulleys, and small electrical parts) that the Minister finds would not contribute significantly to the propagation of a fire, materials and items not specified in (a)(1), (a)(2), or (a)(3) of this section shall not have a burn rate greater than 4 inches (102 mm) per minute when tested horizontally in accordance with the applicable portions of Appendix F of Chapter 525 of this Manual, or other approved equivalent methods.\n(b) In addition to meeting the requirements prescribed in (a)(2) of this section, seat cushions, except those on flight crew member seats, shall meet the test requirements of Part II of Appendix F of Chapter 525 of this Manual, or equivalent.\n(c) If smoking is to be prohibited, there shall be a placard so stating, and if smoking is to be allowed:\n(1) where shall be an adequate number of self-contained removable ashtrays, and\n(2) where the crew compartment is separated from the passenger compartment, there shall be at least one illuminated sign (using either letters or symbols) notifying all passengers when smoking is prohibited. Signs, which notify when smoking is prohibited, shall:\n(i) when illuminated, be legible to each passenger seated in the passenger cabin under all probable lighting conditions, and\n(ii) be so constructed that the crew can turn the illumination on and off;\n(d) Each receptacle for towels, paper, or waste shall be at least fire-resistant and shall have means for containing possible fires;\n(e) There shall be a hand fire extinguisher for the flight crew members;\n(f) At least the following number of hand fire extinguishers shall be conveniently located in passenger compartments:\nPassenger Capacity\nFire Extinguishers\n7 through 30\n1\n31 through 60\n2\n61 or more\n3",
+     "sha256": "bc8584beb33e3e1681940a20aa7755be7a7c2b4a0f11b31d4f6e8cf71b725f85",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_853",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.855": {
+   "section": "529.855",
+   "subpart": null,
+   "heading": "Cargo and Baggage Compartments",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Cargo and Baggage Compartments",
+     "status": "in_force",
+     "text": "(a) Each cargo and baggage compartment shall be constructed of, or lined with materials in accordance with the following:\n(1) for accessible and inaccessible compartments not occupied by passengers or crew, the material shall be at least fire resistant;\n(2) materials shall meet the requirements prescribed in section 529.853 (a)(1), (a)(2), and (a)(3) for cargo or baggage compartments in which:\n(i) the presence of a compartment fire would be easily discovered by a crew member while at the crew member’s station,\n(ii) each part of the compartment is easily accessible in flight,\n(iii) the compartment has a volume of 200 cubic feet or less, and\n(iv) notwithstanding section 529.1439 (a), protective breathing equipment is not required.\n(b) No compartment shall contain any controls, wiring, lines, equipment, or accessories whose damage or failure would affect safe operation, unless those items are protected so that:\n(1) they cannot be damaged by the movement of cargo in the compartment; and\n(2) their breakage or failure will not create a fire hazard.\n(c) The design and sealing of inaccessible compartments shall be adequate to contain compartment fires until a landing and safe evacuation can be made.\n(d) Each cargo and baggage compartment that is not sealed so as to contain cargo compartment fires completely without endangering the safety of a rotorcraft or its occupants shall be designed, or shall have a device, to ensure detection of fires or smoke by a crew member while at his station and to prevent the accumulation of harmful quantities of smoke, flame, extinguishing agents, and other noxious gases in any crew or passenger compartment. This shall be demonstrated in flight.\n(e) For rotorcraft used for the carriage of cargo only, the cabin area may be considered a cargo compartment and, in addition to (a) through (d) of this section, the following apply:\n(1) there shall be means to shut off the ventilating airflow to or within the compartment. Controls for this purpose shall be accessible to the flight crew in the crew compartment.\n(2) required crew emergency exits shall be accessible under all cargo loading conditions.\n(3) sources of heat within each compartment shall be shielded and insulated to prevent igniting the cargo.",
+     "sha256": "6cb53a20ef6a7f30d8bbaba8b78955dfe4a4bee9ae705fba105de9f0c72e7e67",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_855",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.859": {
+   "section": "529.859",
+   "subpart": null,
+   "heading": "Combustion Heater Fire Protection",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Combustion Heater Fire Protection",
+     "status": "in_force",
+     "text": "(a) Combustion heater fire zones. The following combustion heater fire zones shall be protected against fire under the applicable provisions of sections 529.1181 through 529.1191, and sections 529.1195 through 529.1203:\n(1) the region surrounding any heater, if that region contains any flammable fluid system components (including the heater fuel system), that could:\n(i) be damaged by heater malfunctioning, or\n(ii) allow flammable fluids or vapours to reach the heater in case of leakage;\n(2) each part of any ventilating air passage that:\n(i) surround the combustion chamber, and\n(ii) would not contain (without damage to other rotorcraft components) any fire that may occur within the passage.\n(b) Ventilating air ducts. Each ventilating air duct passing through any fire zone shall be fireproof. In addition:\n(1) unless isolation is provided by fireproof valves or by equally effective means, the ventilating air duct downstream of each heater shall be fireproof for a distance great enough to ensure that any fire originating in the heater can be contained in the duct; and\n(2) each part of any ventilating duct passing through any region having a flammable fluid system shall be so constructed or isolated from that system that the malfunctioning of any component of that system cannot introduce flammable fluids or vapours into the ventilating airstream.\n(c) Combustion air ducts. Each combustion air duct shall be fireproof for a distance great enough to prevent damage from backfiring or reverse flame propagation. In addition:\n(1) no combustion air duct shall communicate with the ventilating airstream unless flames from backfires or reverse burning cannot enter the ventilating airstream under any operating condition, including reverse flow or malfunction of the heater or its associated components; and\n(2) no combustion air duct shall restrict the prompt relief of any backfire that, if so restricted, could cause heater failure.\n(d) Heater controls; general. There shall be means to prevent the hazardous accumulation of water or ice on or in any heater control component, control system tubing, or safety control.\n(e) Heater safety controls. For each combustion heater, safety control means shall be provided as follows:\n(1) means independent of the components provide for the normal continuous control of air temperature, airflow, and fuel flow shall be provided, for each heater, to automatically shut off the ignition and fuel supply of that heater at a point remote from that heater when any of the following occurs:\n(i) the heat exchanger temperature exceeds safe limits,\n(ii) the ventilating air temperature exceeds safe limits,\n(iii) the combustion airflow becomes inadequate for safe operation, and\n(iv) the ventilating airflow becomes inadequate for safe operation;\n(2) the means of complying with (e)(1) of this section for any individual heater shall:\n(i) be independent of components serving any other heater whose heat output is essential for safe operation, and\n(ii) keep the heater off until restarted by the crew;\n(3) there shall be means to warn the crew when any heater whose heat output is essential for safe operation has been shut off by the automatic means prescribed in (e)(1) of this section.\n(f) Air intakes. Each combustion and ventilating air intake shall be where no flammable fluids or vapours can enter the heater system under any operating condition:\n(1) during normal operation; or\n(2) as a result of the malfunction of any other component.\n(g) Heater exhaust. Each heater exhaust system shall meet the requirements of sections 529.1121 and 529.1123. In addition:\n(1) each exhaust shroud shall be sealed so that no flammable fluids or hazardous quantities of vapours can reach the exhaust systems through joints; and\n(2) no exhaust system shall restrict the prompt relief of any backfire that, if so restricted, could cause heater failure.\n(h) Heater fuel systems. Each heater fuel system shall meet the powerplant fuel system requirements affecting safe heater operation. Each heater fuel system component in the ventilating airstream shall be protected by shrouds so that no leakage from those components can enter the ventilating airstream.\n(i) Drains. There shall be means for safe drainage of any fuel that might accumulate in the combustion chamber or the heat exchanger. In addition:\n(1) each part of any drain that operates at high temperatures shall be protected in the same manner as heater exhausts; and\n(2) each drain shall be protected against hazardous ice accumulation under any operating condition.",
+     "sha256": "0ca2c90be702f7f0d4421f7b66259d732de40077a2ba065515576fb975a2a996",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_859",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.861": {
+   "section": "529.861",
+   "subpart": null,
+   "heading": "Fire Protection of Structure, Controls, and Other Parts",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Fire Protection of Structure, Controls, and Other Parts",
+     "status": "in_force",
+     "text": "Each part of the structure, controls and the rotor mechanism, and other parts essential to controlled landing and (for Category A) flight that would be affected by powerplant fires, shall be isolated under section 529.1191, or shall be:\n(a) for Category A rotorcraft, fireproof; and\n(b) for Category B rotorcraft, fireproof or protected so that they can perform their essential functions for at least 5 minutes under any foreseeable powerplant fire condition.",
+     "sha256": "994b53e02239686a36bd3d1d332402e3d56ab1a9ecf606d4c55ecd2c19ccaea4",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_861",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.863": {
+   "section": "529.863",
+   "subpart": null,
+   "heading": "Flammable Fluid Fire Protection",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Flammable Fluid Fire Protection",
+     "status": "in_force",
+     "text": "(a) In each area where flammable fluids or vapours might escape by leakage of a fluid system, there shall be means to minimize the probability of ignition of the fluids and vapours, and the resultant hazards if ignition does occur.\n(b) Compliance with (a) of this section shall be demonstrated by analysis or tests, and the following factors shall be considered:\n(1) possible sources and paths of fluid leakage, and means of detecting leakage;\n(2) flammability characteristics of fluids, including effects of any combustible or absorbing materials;\n(3) possible ignition sources, including electrical faults, overheating of equipment, and malfunctioning of protective devices;\n(4) means available for controlling or extinguishing a fire, such as stopping flow of fluids, shutting down equipment, fireproof containment, or use of extinguishing agents; and\n(5) ability of rotorcraft components that are critical to safety of flight to withstand fire and heat.\n(c) If action by the flight crew is required to prevent or counteract a fluid fire (e.g. equipment shutdown or actuation of a fire extinguisher), quick acting means shall be provided to alert the crew.\n(d) Each area where flammable fluids or vapours might escape by leakage of a fluid system shall be identified and defined.",
+     "sha256": "660bf9cb9757a2098f7067650e4656d1850f46e7142dfd0b4c1225fa3b696fd3",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_863",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.871": {
+   "section": "529.871",
+   "subpart": null,
+   "heading": "Levelling Marks",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Levelling Marks",
+     "status": "in_force",
+     "text": "There shall be reference marks for levelling the rotorcraft on the ground.",
+     "sha256": "98214d77af0080ee1e548df545391bc901ede9d410134a71d52cf70ef18e74b4",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_871",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  },
+  "529.873": {
+   "section": "529.873",
+   "subpart": null,
+   "heading": "Ballast Provisions",
+   "versions": [
+    {
+     "amendment": "current",
+     "seq": null,
+     "effective": null,
+     "heading": "Ballast Provisions",
+     "status": "in_force",
+     "text": "Ballast provisions shall be designed and constructed to prevent inadvertent shifting of ballast in flight.\nDate modified:\n2025-10-23",
+     "sha256": "3f1e0dca34904a38d894af5a92b223f9f1566b643132cf88a697a74fdc7f9c81",
+     "source": "https://tc.canada.ca/en/corporate-services/acts-regulations/list-regulations/canadian-aviation-regulations-sor-96-433/standards/airworthiness-manual-chapter-529-transport-category-rotorcraft/airworthiness-manual-chapter-529-subchapter-design-construction-canadian-aviation#529_873",
+     "guid": null,
+     "change_markers": []
+    }
+   ]
+  }
+ }
+}

@@ -97,6 +97,25 @@ class AwmBuild(unittest.TestCase):
         self.assertIn("effective 2024/01/24",
                       book["sections"]["527.1309"]["versions"][0]["change_markers"])
 
+    def test_live_rotorcraft_books_hold_the_sections_that_were_missed(self):
+        b527 = json.loads((DATA / "awm-527.json").read_text())
+        b529 = json.loads((DATA / "awm-529.json").read_text())
+        for sec in ("527.1", "527.2", "527.573", "527.602", "527.865", "527.1301-1"):
+            self.assertIn(sec, b527["sections"])
+        for sec in ("529.1", "529.865", "529.1581", "529.1583", "529.1585", "529.1587", "529.1589"):
+            self.assertIn(sec, b529["sections"])
+        self.assertGreaterEqual(len(b527["sections"]), 252)
+        self.assertGreaterEqual(len(b529["sections"]), 309)
+
+    def test_live_part29_file(self):
+        book = json.loads((DATA / "14cfr-29.json").read_text())
+        self.assertGreaterEqual(len(book["sections"]), 330)
+        self.assertEqual([v["amendment"] for v in book["sections"]["29.865"]["versions"]],
+                         ["29-12", "29-30", "29-43"])
+        for s in book["sections"].values():
+            seqs = [v["seq"] for v in s["versions"]]
+            self.assertEqual(seqs, sorted(seqs), s["section"])
+
     def test_preamble_changes(self):
         text = "Change 527-3\nEffective: January 3, 1994\nblah\nChange 527-8\nPublished: 30 June 2009"
         ch = build_awm.changes_from_preamble("527", text)

@@ -26,6 +26,10 @@ CHAPTERS = {
         "index": "airworthiness-manual-chapter-527-normal-category-rotorcraft-canadian-aviation-regulations-cars",
         "title": "AWM Chapter 527, Normal Category Rotorcraft",
     },
+    "529": {
+        "index": "airworthiness-manual-chapter-529-transport-category-rotorcraft-canadian-aviation-regulations-cars",
+        "title": "AWM Chapter 529, Transport Category Rotorcraft",
+    },
 }
 MONTHS = {m: i for i, m in enumerate(
     ["january", "february", "march", "april", "may", "june", "july", "august",

@@ -1,0 +1,114 @@
+name: CertBasis data refresh
+
+# Rebuilds CertBasis rulebooks from their sources and commits the JSON to the branch
+# that asked for it. It never writes to another branch, and it never runs on main:
+# the rebuilt data reaches main through a pull request.
+#   far N   14 CFR Part N from the FAA DRS API (needs the DRS_API_KEY secret)
+#   awm N   AWM Chapter N from tc.canada.ca (no key)
+# Two ways to ask:
+#   - push a change to Projects/GERM-AIR-0011/fetch/refresh-request.txt (one request per line)
+#   - run it by hand (workflow_dispatch) with the same lines in the "requests" box
+# The key is passed to one step as an environment variable and is never printed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      requests:
+        description: 'Requests, separated by commas, e.g. "far 29, awm 529"'
+        required: true
+        default: 'far 29, awm 529'
+  push:
+    branches-ignore: [main]   # never on main, and never on a tag push
+    paths:
+      - 'Projects/GERM-AIR-0011/fetch/refresh-request.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: certbasis-refresh-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref != 'refs/heads/main'   # a manual run on main cannot commit there either
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Read the requests
+        env:
+          MANUAL: ${{ github.event.inputs.requests }}
+        run: |
+          if [ -n "$MANUAL" ]; then
+            printf '%s\n' "$MANUAL" | tr ',' '\n' > /tmp/requests.txt
+          else
+            cp Projects/GERM-AIR-0011/fetch/refresh-request.txt /tmp/requests.txt
+          fi
+          # keep only "far <digits>" and "awm <digits>"; anything else is dropped
+          grep -E '^[[:space:]]*(far|awm)[[:space:]]+[0-9]{2,3}[[:space:]]*$' /tmp/requests.txt \
+            | awk '{print $1, $2}' | sort -u > /tmp/valid.txt || true
+          echo "Requests:"; cat /tmp/valid.txt
+          test -s /tmp/valid.txt
+
+      - name: Build 14 CFR parts (FAA DRS)
+        env:
+          DRS_API_KEY: ${{ secrets.DRS_API_KEY }}
+        run: |
+          status=0
+          for part in $(awk '$1=="far"{print $2}' /tmp/valid.txt); do
+            if [ -z "$DRS_API_KEY" ]; then echo "far $part: DRS_API_KEY is not set"; status=1; continue; fi
+            python3 Projects/GERM-AIR-0011/fetch/build_far.py "$part" || { echo "far $part: FAILED"; status=1; }
+          done
+          echo "far_status=$status" >> "$GITHUB_ENV"
+
+      - name: Build AWM chapters (tc.canada.ca)
+        run: |
+          status=0
+          for ch in $(awk '$1=="awm"{print $2}' /tmp/valid.txt); do
+            python3 Projects/GERM-AIR-0011/fetch/build_awm.py "$ch" --cache /tmp/awm-cache || { echo "awm $ch: FAILED"; status=1; }
+          done
+          echo "awm_status=$status" >> "$GITHUB_ENV"
+
+      - name: Keep the fetched TC pages (for diagnosis)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: awm-pages
+          path: /tmp/awm-cache
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Tests
+        run: |
+          node --test Projects/GERM-AIR-0011/tests/*.test.js
+          python -m unittest discover -s Projects/GERM-AIR-0011/tests -p 'test_*.py'
+          for f in Projects/GERM-AIR-0011/data/rulebooks/*.json; do
+            python -c "import json,sys; json.load(open(sys.argv[1]))" "$f"
+          done
+
+      - name: Commit the rulebooks to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add Projects/GERM-AIR-0011/data/rulebooks/
+          if git diff --cached --quiet; then
+            echo "No rulebook changed."
+          else
+            git commit -m "CertBasis: rulebooks rebuilt ($(tr '\n' ',' < /tmp/valid.txt | sed 's/,$//'))"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Report
+        run: |
+          ls -l Projects/GERM-AIR-0011/data/rulebooks/
+          if [ "$far_status" != "0" ] || [ "$awm_status" != "0" ]; then
+            echo "One or more builds failed; see the steps above."; exit 1
+          fi

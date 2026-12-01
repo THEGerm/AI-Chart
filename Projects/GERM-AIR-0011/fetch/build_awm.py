@@ -120,23 +120,33 @@ def remark(book, chapter):
 
 
 def sections_from_page(chapter, raw, url):
-    """Split a subchapter page on <h3 id="527_1093"> headings."""
+    """Split a subchapter page on its section headings.
+
+    A section heading is an <h2> or <h3> whose text starts with the section number,
+    "527.1093 Induction System Icing Protection". TC writes the tag several ways:
+    with an id, with a class before the id, with no id at all, and as <h2> for
+    527.1 and 527.2. The number is read from the text, so every form is caught.
+    Group headings ("External Loads") carry no number and are skipped.
+    """
     out = {}
-    heads = list(re.finditer(r'<h3 id="%s_([0-9A-Za-z_\-]+)">(.*?)</h3>' % chapter, raw, re.S))
-    for k, h in enumerate(heads):
-        end = heads[k + 1].start() if k + 1 < len(heads) else raw.find("<footer", h.end())
+    heads = []
+    for h in re.finditer(r"<h([23])\b([^>]*)>(.*?)</h\1>", raw, re.S):
+        m = re.match(r"\s*(%s\.\d+(?:-\d+)?)\b\.?\s*(.*)" % chapter, to_text(h.group(3)), re.S)
+        if m:
+            heads.append((h, m.group(1), m.group(2).strip()))
+    for k, (h, sec, heading) in enumerate(heads):
+        end = heads[k + 1][0].start() if k + 1 < len(heads) else raw.find("<footer", h.end())
         body = raw[h.end():end if end > 0 else None]
         body = re.split(r"<h2[ >]", body)[0]
-        sec = "%s.%s" % (chapter, h.group(1).replace("_", "-"))
-        heading = to_text(h.group(2))
-        heading = re.sub(r"^%s\s*" % re.escape(sec), "", heading).strip()
+        idm = re.search(r'id="([^"]+)"', h.group(2))
+        anchor = idm.group(1) if idm else sec.replace(".", "_").replace("-", "_")
         text = to_text(body)
         markers = markers_from_text(chapter, text)
         out[sec] = {"section": sec, "subpart": None, "heading": heading, "versions": [{
             "amendment": "current", "seq": None, "effective": None, "heading": heading,
             "status": "in_force", "text": text,
             "sha256": hashlib.sha256(text.encode()).hexdigest(),
-            "source": "%s#%s_%s" % (url, chapter, h.group(1)), "guid": None,
+            "source": "%s#%s" % (url, anchor), "guid": None,
             "change_markers": markers,
         }]}
     return out

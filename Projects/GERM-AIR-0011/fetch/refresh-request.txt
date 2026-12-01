@@ -1,3 +1,2 @@
-far 29
-awm 529
 awm 527
+awm 529

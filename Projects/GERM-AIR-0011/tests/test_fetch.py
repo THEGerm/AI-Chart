@@ -61,6 +61,20 @@ class AwmBuild(unittest.TestCase):
         self.assertIn("(e) [Deleted].", v["text"])
         self.assertEqual(secs["527.1581"]["heading"], "General")
 
+    def test_every_heading_form_is_caught(self):
+        page = ('<h2 id="529_1">529.1 Applicability</h2><p>(a) text one.</p>'
+                '<h2 class="mrgn-bttm-0">External Loads</h2><p><strong>(amended 1999/12/01)</strong></p>'
+                '<h3 class="mrgn-bttm-0" id="529_865">529.865 External Loads</h3><p>(a) text two.</p>'
+                '<h3 class="mrgn-bttm-0">529.573 Damage Tolerance</h3><p>(a) text three.</p>'
+                '<h3 class="text-center" id="529_1301_1">529.1301-1 Cold Soak</h3><p>(a) text four.</p><footer>')
+        secs = build_awm.sections_from_page("529", page, "https://x")
+        self.assertEqual(list(secs), ["529.1", "529.865", "529.573", "529.1301-1"])
+        self.assertEqual(secs["529.865"]["heading"], "External Loads")
+        self.assertIn("text one", secs["529.1"]["versions"][0]["text"])
+        self.assertNotIn("External Loads", secs["529.1"]["versions"][0]["text"])
+        self.assertEqual(secs["529.573"]["versions"][0]["source"], "https://x#529_573")
+        self.assertEqual(secs["529.865"]["versions"][0]["source"], "https://x#529_865")
+
     def test_markers_keep_the_dated_forms_in_text_order(self):
         text = "a (effective 2024/01/24) b (amended 2009/05/11) c (Change 527-4) d (effective 2024/01/24)"
         self.assertEqual(build_awm.markers_from_text("527", text),

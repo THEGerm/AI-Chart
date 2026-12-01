@@ -26,18 +26,24 @@ The plan the build started from is [docs/plan-rev2-2026-10-21.md](docs/plan-rev2
 | `14cfr-36.json` | FAA DRS API, doctype `FAR` | official |
 | `car-6.json` | FAA DRS doctype `CAR`, scanned PDFs of the 20 Dec 1956 edition and Amdt 6-1 to 6-7, transcribed | reconstructed |
 | `awm-527.json` | tc.canada.ca, current text only, with the change markers found in each section | current only |
+| `14cfr-29.json` | FAA DRS API, doctype `FAR`: 333 sections, 729 versions, Initial (29-0) to 29-60 | official |
+| `awm-529.json` | tc.canada.ca, current text only, with the change markers found in each section | current only |
 
 TC publishes only the current AWM text. When a basis cites an older Change, for example AWM 527 Change 527-3 in the Bell 407 basis, the page shows the current text with a warning. Example: 527.1581(e) was deleted at Change 527-4, so its 527-3 text is not on the TC site.
 
 ## Known gaps
 
 - **AWM change markers come in three forms**: "(Change 527-4)", "(amended 2009/05/11)" and "(effective 2024/01/24)". The page lists all three, in text order. The dated forms carry the date of the amendment, which is earlier than the date the Change was published, and no table here ties a date to a Change number.
-- **Some AWM 527 sections are missing** from `awm-527.json`: 527.1, 527.2, 527.573 and 527.602 at least. The builder splits each subchapter page on its section headings and these did not match. Fixing it needs a fresh pull from tc.canada.ca.
+- **AWM 529 has no Change list.** Its index page carries no preamble of Changes, so the rulebook's amendment list is empty and only the dated markers in the text show when a section changed.
 - **Levels are held by section.** A basis that holds one paragraph at another level, for example 527.25(c), is shown at the section's level with a note.
-- **Part 29, Part 25 and their AWM chapters are not loaded.**
+- **Part 25 and AWM 525 are not loaded.** Part 29 and AWM 529 were added on 2026-12-01.
 - `python3 Projects/GERM-AIR-0011/fetch/build_awm.py 527 --remark` recomputes the markers from the stored text, with no network.
 
 ## Refreshing the data
+
+On GitHub: edit `fetch/refresh-request.txt` on a branch (one request per line, `far 29` or `awm 529`) and push. The "CertBasis data refresh" workflow rebuilds those rulebooks with the `DRS_API_KEY` secret and commits the JSON to that branch. It never runs on `main`; the data reaches `main` through the pull request.
+
+On a computer that holds the key:
 
 Run these from a computer that holds the DRS key. The key never goes in this repo.
 

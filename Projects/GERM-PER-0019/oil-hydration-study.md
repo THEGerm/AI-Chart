@@ -4,6 +4,8 @@ Started 2026-12-08. Question: olive oil is not water, but it makes dough feel we
 
 Data sheet (Claude Sheet, live): [Dough consistency data sheet: spread and press tests](https://claude.ai/artifact/3qpduxVW3vQvCUpYkvWzwe)
 
+Excel copy on Google Drive: [dough-consistency-data-sheet.xlsx](https://drive.google.com/file/d/1E3i_Xu752qDAQdVElD7vdWq1pm9kARgd/view) in `30 Daily-Report/GERM-PER-0019/`. Same tabs and formulas as the live sheet, tested in LibreOffice. Record readings in one copy only.
+
 ## Terms
 
 - **Hydration:** water weight divided by flour weight. It is set on the scale.

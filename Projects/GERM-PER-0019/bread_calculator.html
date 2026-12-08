@@ -701,6 +701,13 @@
             <span class="suffix">g</span>
           </div>
         </div>
+        <div class="input-group">
+          <label for="input-honey">Honey (raw, unpasteurized)</label>
+          <div class="input-wrap">
+            <input type="number" id="input-honey" min="0" step="1" value="0">
+            <span class="suffix">g</span>
+          </div>
+        </div>
       </div>
 
       <div class="section-title">&gt; Pre-Ferments (auto-split)</div>
@@ -919,6 +926,11 @@ const NUTRIENTS_PER_100G = {
   gluten:     { cal: 375, fat: 0, sat: 0, carbs: 12.5, fibre: 0, sugar: 0, protein: 75, sodium: 0, potassium: 0, calcium: 0, iron: 0 },
   yeast:      { cal: 325, fat: 7.6, sat: 1.1, carbs: 41, fibre: 26.9, sugar: 0, protein: 40, sodium: 51, potassium: 955, calcium: 30, iron: 2.2 },
   salt:       { cal: 0, fat: 0, sat: 0, carbs: 0, fibre: 0, sugar: 0, protein: 0, sodium: 42000, potassium: 0, calcium: 0, iron: 0 },
+  /* Honey: USDA FoodData Central, SR Legacy FDC 169640 "Honey".
+     Raw (unpasteurized) honey has the same macronutrient and mineral
+     profile as pasteurized; heating changes enzymes and pollen, not these
+     values. About 17.1 g water per 100 g, counted in hydration (HONEY_WATER). */
+  honey:      { cal: 304, fat: 0, sat: 0, carbs: 82.4, fibre: 0.2, sugar: 82.12, protein: 0.3, sodium: 4, potassium: 52, calcium: 6, iron: 0.42 },
   oliveOil:   { cal: 884, fat: 100, sat: 13.8, carbs: 0, fibre: 0, sugar: 0, protein: 0, sodium: 2, potassium: 1, calcium: 1, iron: 0.56 },
   olives:     { cal: 145, fat: 15.3, sat: 2.0, carbs: 3.8, fibre: 3.3, sugar: 0.5, protein: 1.0, sodium: 1556, potassium: 42, calcium: 52, iron: 0.49 },
   pancetta:   { cal: 392, fat: 30, sat: 11.0, carbs: 1.4, fibre: 0, sugar: 0, protein: 28, sodium: 1833, potassium: 332, calcium: 14, iron: 1.2 },
@@ -927,6 +939,10 @@ const NUTRIENTS_PER_100G = {
   oats:       { cal: 379, fat: 6.5, sat: 1.1, carbs: 67.7, fibre: 10.1, sugar: 1.0, protein: 13.2, sodium: 6, potassium: 362, calcium: 52, iron: 4.3 },
   sesame:     { cal: 573, fat: 49.7, sat: 7.0, carbs: 23.5, fibre: 11.8, sugar: 0.3, protein: 17.7, sodium: 11, potassium: 468, calcium: 975, iron: 14.6 },
 };
+
+/* Water content of honey, g per g (USDA FDC 169640: 17.1 g / 100 g).
+   Honey water loosens the dough, so it counts toward hydration. */
+const HONEY_WATER = 0.171;
 
 /* Daily value reference, used to compute "% DV" on the nutrition label.
    These are Canadian regulatory values for an adult diet. */
@@ -962,7 +978,7 @@ const EMPTY_STATE = {
   bakerFlour: 0, ryeFlour: 0, wholeWheat: 0, spelt: 0, apFlour: 0, gluten: 0,
   water: 0,
   levain: 0, stiffLevain: 0, poolish: 0,
-  salt: 0, yeast: 0, oliveOil: 0,
+  salt: 0, yeast: 0, oliveOil: 0, honey: 0,
   olives: 0, pancetta: 0,
   sunflower: 0, flax: 0, oats: 0, sesame: 0,
   label: "Custom",
@@ -973,7 +989,7 @@ const EMPTY_STATE = {
    to know which keys are user-editable numbers. */
 const INPUT_KEYS = [
   "bakerFlour", "ryeFlour", "wholeWheat", "spelt", "apFlour", "gluten",
-  "water", "salt", "yeast", "oliveOil",
+  "water", "salt", "yeast", "oliveOil", "honey",
   "levain", "stiffLevain", "poolish",
   "olives", "pancetta", "sunflower", "flax", "oats", "sesame",
 ];
@@ -1074,7 +1090,7 @@ function compute(s) {
   const totalFlour = directFlour + prefermentFlour;
 
   // Total water similarly aggregates direct water and pre-ferment water
-  const totalWater = s.water + liq.water + stiff.water + pool.water;
+  const totalWater = s.water + liq.water + stiff.water + pool.water + s.honey * HONEY_WATER;
   const hydration = totalFlour > 0 ? (totalWater / totalFlour) * 100 : 0;
 
   // For nutrition, we assume pre-ferment flour is baker flour
@@ -1088,12 +1104,14 @@ function compute(s) {
   const yeastPct = totalFlour > 0 ? (s.yeast / totalFlour) * 100 : 0;
   const prefermentedFlourPct = totalFlour > 0 ? (prefermentFlour / totalFlour) * 100 : 0;
   const oilPct = totalFlour > 0 ? (s.oliveOil / totalFlour) * 100 : 0;
+  const honeyPct = totalFlour > 0 ? (s.honey / totalFlour) * 100 : 0;
   const inclusionsTotal = s.olives + s.pancetta + s.sunflower + s.flax + s.oats + s.sesame;
   const inclusionsPct = totalFlour > 0 ? (inclusionsTotal / totalFlour) * 100 : 0;
   const wholeGrainPct = totalFlour > 0 ? ((s.wholeWheat + s.spelt + s.ryeFlour) / totalFlour) * 100 : 0;
 
   // Dough mass and yield. 15% bake loss is a typical estimate.
-  const rawDough = totalFlour + totalWater + s.salt + s.yeast + s.oliveOil + inclusionsTotal;
+  // Honey's water is already in totalWater, so only its solids are added here
+  const rawDough = totalFlour + totalWater + s.salt + s.yeast + s.oliveOil + s.honey * (1 - HONEY_WATER) + inclusionsTotal;
   const bakedLoaf = rawDough * 0.85;
   const slices = Math.max(1, Math.round(bakedLoaf / 50));
 
@@ -1108,6 +1126,7 @@ function compute(s) {
     [s.yeast, NUTRIENTS_PER_100G.yeast],
     [s.salt, NUTRIENTS_PER_100G.salt],
     [s.oliveOil, NUTRIENTS_PER_100G.oliveOil],
+    [s.honey, NUTRIENTS_PER_100G.honey],
     [s.olives, NUTRIENTS_PER_100G.olives],
     [s.pancetta, NUTRIENTS_PER_100G.pancetta],
     [s.sunflower, NUTRIENTS_PER_100G.sunflower],
@@ -1128,7 +1147,7 @@ function compute(s) {
   return {
     totalFlour, prefermentFlour, totalWater, hydration,
     ryePct, glutenPct, saltPct, yeastPct, prefermentedFlourPct,
-    oilPct, inclusionsPct, wholeGrainPct,
+    oilPct, honeyPct, inclusionsPct, wholeGrainPct,
     rawDough, bakedLoaf, slices, totals, perSlice,
     liqFlour: liq.flour, liqWater: liq.water,
     stiffFlour: stiff.flour, stiffWater: stiff.water,
@@ -1351,6 +1370,7 @@ function render() {
     ["Whole grain %", `${fmt(m.wholeGrainPct, 1)}%`, false],
     ["Gluten %", `${fmt(m.glutenPct, 1)}%`, false],
     ["Oil %", `${fmt(m.oilPct, 1)}%`, false],
+    ["Honey %", `${fmt(m.honeyPct, 1)}%`, false],
     ["Inclusions %", `${fmt(m.inclusionsPct, 1)}%`, false],
     ["Raw dough", `${fmt(m.rawDough, 0)} g`, false],
     ["Baked loaf", `${fmt(m.bakedLoaf, 0)} g`, false],
@@ -1451,9 +1471,9 @@ function fixHydration() {
   const liq = levainSplit(state.levain);
   const stiff = stiffLevainSplit(state.stiffLevain);
   const pool = levainSplit(state.poolish);
-  const preFermentWater = liq.water + stiff.water + pool.water;
+  const preFermentWater = liq.water + stiff.water + pool.water + state.honey * HONEY_WATER;
   const targetWater = m.totalFlour * 0.68;
-  // Direct water = target - what's already in pre-ferments. Don't go negative.
+  // Direct water = target - what's already in pre-ferments and honey. Don't go negative.
   const newDirectWater = Math.max(0, Math.round((targetWater - preFermentWater) * 10) / 10);
   setState({ water: newDirectWater });
 }

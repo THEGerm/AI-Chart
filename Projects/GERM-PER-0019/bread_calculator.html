@@ -1058,7 +1058,7 @@ const RECIPE_PRESETS = {
   },
   focaccia: {
     ...EMPTY_STATE, label: "Sourdough Focaccia (salt n sprinkles)",
-    presetName: { name: "Sourdough Focaccia", tag: "salt n sprinkles. 9x13 pan, 81% hyd. Oil, rosemary, salt and garlic butter go on top.", mood: "wet" },
+    presetName: { name: "Focaccia Pocus", tag: "salt n sprinkles. 9x13 pan, 81% hyd. Oil, rosemary, salt and garlic butter go on top.", mood: "wet" },
     bakerFlour: 500, water: 400, levain: 75, salt: 10,
   },
 };
@@ -1171,7 +1171,7 @@ function compute(s) {
 function chooseBreadName(s, m) {
   if (s.presetName) return s.presetName;
 
-  const { hydration, ryePct, glutenPct, saltPct, yeastPct, totalFlour, oilPct, inclusionsPct, wholeGrainPct } = m;
+  const { hydration, ryePct, glutenPct, saltPct, yeastPct, totalFlour, oilPct, inclusionsPct, wholeGrainPct, prefermentedFlourPct } = m;
   const hasOlivesPancetta = s.olives > 0 && s.pancetta > 0;
   const hasSeeds = s.sunflower + s.flax + s.sesame > 0;
   const hasOats = s.oats > 0;
@@ -1213,6 +1213,19 @@ function chooseBreadName(s, m) {
   if (ryePct >= 10) return { name: "Pain au Seigle Léger", tag: `${ryePct.toFixed(0)}% rye. Nuanced, earthy, restrained.`, mood: "rustic" };
   if (wholeGrainPct >= 30 && ryePct < 10) return { name: "Farmer's Field", tag: `${wholeGrainPct.toFixed(0)}% whole grain. Hearty but still bread.`, mood: "rustic" };
   if (ryePct >= 3) return { name: "Whisper of Rye", tag: `${ryePct.toFixed(0)}% rye. Just a rumor in the crumb.`, mood: "rustic" };
+
+  // Focaccia range: white flour, wet dough, a small dose of starter or
+  // yeast (the salt n sprinkles focaccia is 81% hyd., 7% prefermented
+  // flour, no yeast), or any wet white dough with olive oil in it.
+  // Checked before the hydration ladder so it is not read as a Tartine.
+  const whiteFlour = ryePct < 3 && wholeGrainPct < 10;
+  const lightLeaven = prefermentedFlourPct <= 12 && yeastPct <= 1;
+  if (whiteFlour && hydration >= 78 && hydration <= 90 && lightLeaven) {
+    return { name: "Focaccia Pocus", tag: `${hydration.toFixed(0)}% hydration, a whisper of leaven. Poke it, oil it, salt it.`, mood: "wet" };
+  }
+  if (whiteFlour && hydration >= 70 && oilPct >= 2) {
+    return { name: "Focaccia Pocus", tag: `${hydration.toFixed(0)}% hydration, olive oil at ${oilPct.toFixed(1)}%. Dimple-ready.`, mood: "wet" };
+  }
 
   // Hydration ladder for white-ish loaves
   if (hydration >= 85) return { name: "Ciabatta del Coraggio", tag: `${hydration.toFixed(0)}% hydration. Wet dough, brave baker.`, mood: "wet" };

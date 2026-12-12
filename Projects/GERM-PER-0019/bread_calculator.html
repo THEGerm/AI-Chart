@@ -1056,6 +1056,11 @@ const RECIPE_PRESETS = {
     bakerFlour: 485, ryeFlour: 150, wholeWheat: 100, water: 500,
     levain: 100, salt: 15, yeast: 2.5,
   },
+  focaccia: {
+    ...EMPTY_STATE, label: "Sourdough Focaccia (salt n sprinkles)",
+    presetName: { name: "Sourdough Focaccia", tag: "salt n sprinkles. 9x13 pan, 81% hyd. Oil, rosemary, salt and garlic butter go on top.", mood: "wet" },
+    bakerFlour: 500, water: 400, levain: 75, salt: 10,
+  },
 };
 
 /* The order presets appear as buttons. Separate from the data so
@@ -1070,6 +1075,7 @@ const PRESET_ORDER = [
   { id: "oldFashioned", label: "Old Fashioned" },
   { id: "artisanLoaf", label: "Artisan Loaf" },
   { id: "painCampagne", label: "Campagne" },
+  { id: "focaccia", label: "Focaccia" },
 ];
 
 /* ================================================================

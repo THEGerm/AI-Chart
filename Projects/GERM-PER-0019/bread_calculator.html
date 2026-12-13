@@ -1057,9 +1057,17 @@ const RECIPE_PRESETS = {
     levain: 100, salt: 15, yeast: 2.5,
   },
   focaccia: {
-    ...EMPTY_STATE, label: "Sourdough Focaccia (salt n sprinkles)",
-    presetName: { name: "Focaccia Pocus", tag: "salt n sprinkles. 9x13 pan, 81% hyd. Oil, rosemary, salt and garlic butter go on top.", mood: "wet" },
-    bakerFlour: 500, water: 400, levain: 75, salt: 10,
+    ...EMPTY_STATE, label: "Olive & Thyme Focaccia (chef)",
+    presetName: { name: "Focaccia Pocus", tag: "Chef's olive & thyme. Yeasted starter, olive oil, 76% hyd. 375 F, 30-35 min.", mood: "wet" },
+    // Converted from cups at 120 g per cup of AP flour. The overnight
+    // starter (160 g flour, 118 g water, 1 tsp yeast) is entered as
+    // 236 g poolish plus 42 g of the AP flour, so the totals match.
+    // Yeast: 1 tsp in the starter + 1 1/2 tsp in the dough, about 7.5 g.
+    // Salt: the book's 2 tsp flaky salt, about 5 g (low; 12 g is 1.7%).
+    // Olives: 3 tbsp chopped, about 27 g. Sun-dried tomato, thyme,
+    // rosemary and pepper have no field and are left out.
+    apFlour: 582, water: 414, poolish: 236, yeast: 7.5,
+    salt: 5, oliveOil: 54, olives: 27,
   },
 };
 
@@ -1188,6 +1196,12 @@ function chooseBreadName(s, m) {
   if (glutenPct > 8) return { name: "Seitan Incarnate", tag: `Gluten at ${glutenPct.toFixed(1)}%. This is meat now.`, mood: "warn" };
   if (oilPct > 15) return { name: "Focaccia Non Grata", tag: `Olive oil at ${oilPct.toFixed(1)}% of flour. Swimming, not baking.`, mood: "warn" };
   if (inclusionsPct > 80) return { name: "Fruitcake Truther", tag: `Inclusions at ${inclusionsPct.toFixed(0)}% of flour. Bread is a suggestion here.`, mood: "warn" };
+
+  // Oiled wet white dough reads as focaccia even with olives in it,
+  // so the chef's olive & thyme focaccia is not named Pain aux Olives.
+  if (ryePct < 3 && wholeGrainPct < 10 && hydration >= 70 && oilPct >= 2 && !(s.olives > 0 && s.pancetta > 0)) {
+    return { name: "Focaccia Pocus", tag: `${hydration.toFixed(0)}% hydration, olive oil at ${oilPct.toFixed(1)}%. Dimple-ready.`, mood: "wet" };
+  }
 
   // Specialty inclusions
   if (hasOlivesPancetta) {

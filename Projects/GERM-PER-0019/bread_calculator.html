@@ -1032,7 +1032,7 @@ const RECIPE_PRESETS = {
     ...EMPTY_STATE, label: "Fougasse Olives & Pancetta",
     presetName: { name: "Fougasse du Midi", tag: "Provence in dough form. Olives, pancetta, olive oil.", mood: "rustic" },
     bakerFlour: 400, ryeFlour: 60, water: 260,
-    poolish: 200, levain: 75, salt: 4, yeast: 2,
+    poolish: 200, levain: 75, salt: 12, yeast: 2,  // salt 2%; the card says 4 g, which reads as bland
     oliveOil: 25, olives: 50, pancetta: 50,
   },
   painRustique: {
@@ -1203,7 +1203,9 @@ function chooseBreadName(s, m) {
 
   // Oiled wet white dough reads as focaccia even with olives in it,
   // so the chef's olive & thyme focaccia is not named Pain aux Olives.
-  if (ryePct < 3 && wholeGrainPct < 10 && hydration >= 70 && oilPct >= 2 && !(s.olives > 0 && s.pancetta > 0)) {
+  // Floor is 65% so the focaccia still reads as one after "Fix My
+  // Hydration" takes it to 68%.
+  if (ryePct < 3 && wholeGrainPct < 10 && hydration >= 65 && oilPct >= 2 && !(s.olives > 0 && s.pancetta > 0)) {
     return { name: "Focaccia Pocus", tag: `${hydration.toFixed(0)}% hydration, olive oil at ${oilPct.toFixed(1)}%. Dimple-ready.`, mood: "wet" };
   }
 

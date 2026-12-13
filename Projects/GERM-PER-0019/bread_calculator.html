@@ -1063,22 +1063,8 @@ const RECIPE_PRESETS = {
     levain: 100, salt: 15, yeast: 2.5,
   },
   focaccia: {
-    ...EMPTY_STATE, label: "Olive & Thyme Focaccia (chef, 3/4)",
-    presetName: { name: "Focaccia Pocus", tag: "Chef's olive & thyme at 3/4. Yeasted starter, olive oil, 76% hyd. 375 F, 30-35 min.", mood: "wet" },
-    // The chef's recipe at 3/4, converted from cups at 120 g per cup of
-    // AP flour. The overnight starter (120 g flour, 88 g water, 3/4 tsp
-    // yeast) is entered as 176 g poolish plus 32 g of the AP flour, so
-    // the totals match: 525 g flour, 398 g water.
-    // Yeast: 3/4 tsp in the starter + 1 1/8 tsp in the dough, about 5.7 g.
-    // Salt: 9 g fine salt (1.7%), in place of the book's flaky salt.
-    // Olives: about 20 g chopped. Sun-dried tomato, thyme, rosemary and
-    // pepper have no field and are left out.
-    apFlour: 437, water: 310, poolish: 176, yeast: 5.7,
-    salt: 9, oliveOil: 40, olives: 20,
-  },
-  focacciaSD: {
     ...EMPTY_STATE, label: "Olive & Thyme Focaccia (sourdough, 3/4)",
-    presetName: { name: "Sourdough Pocus", tag: "Chef's focaccia, sourdough-raised. Poolish the night before, starter on the day. 76% hyd.", mood: "wet" },
+    presetName: { name: "Focaccia Pocus", tag: "Chef's focaccia, sourdough-raised. Poolish the night before, starter on the day. 76% hyd.", mood: "wet" },
     // Draft, to be refined after the first bake. Same totals as the
     // chef's 3/4 recipe (525 g flour, 399 g water, 76% hydration).
     // Day before: poolish of 150 g AP flour, 150 g water and a pinch
@@ -1102,7 +1088,6 @@ const PRESET_ORDER = [
   { id: "artisanLoaf", label: "Artisan Loaf" },
   { id: "painCampagne", label: "Campagne" },
   { id: "focaccia", label: "Focaccia" },
-  { id: "focacciaSD", label: "Focaccia SD" },
 ];
 
 /* ================================================================

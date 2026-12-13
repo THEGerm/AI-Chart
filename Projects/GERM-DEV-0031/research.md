@@ -47,14 +47,14 @@ The other Tutankhamun boxes are incomplete. Box 393 (JE 62060) has 4 + 5 pieces,
 
 **Lot (evidenced).** Four two-sided throwsticks appear at Hesy-Re and in Tutankhamun's tomb. Knucklebones (astragali) are found paired with sticks in New Kingdom boxes (Met 16.10.475; Tutankhamun boxes). No source says how either was scored. The caption "ḥꜥb 5", "playing five", occurs at Beni Hasan and in Old Kingdom scenes (Jéquier 1922: 18; Kendall 1982: 265; Crist et al. 2016: 51, 85). The word ḏbꜥ, "finger", recurs in captions and may mean throwsticks (Kendall 1982: 271).
 
-**Players (evidenced).** Of 15 Old Kingdom depictions, 9 show two players (Crist et al. 2016: 45-47). In Book of the Dead 17 the dead plays an unseen opponent in a booth. Nefertari (QV66) plays alone against an unseen opponent; sources disagree whether the scene belongs to BD 17 or spell 148.
+**Players (evidenced).** Of 15 Old Kingdom depictions, 9 show two players (Crist et al. 2016: 45-47). In Book of the Dead 17 the dead plays an unseen opponent in a booth. Nefertari (QV66) plays alone against an unseen opponent; sources disagree whether the scene belongs to BD 17 or spell 148. Not every New Kingdom tomb scene is solo: in the burial chamber of Nebenmaat (TT 219) a woman and a man play each other (depictions.md, entry 32).
 
 **Captions (text evidenced, reading inferred).** These are the words spoken by players in tomb scenes.
 
 - Pepiankh, Meir, Dyn 6. A: "It has alighted. Be happy my heart, for I shall cause you to see it taken away." B: "You speak as one weak of tongue, for passing is mine." (Piccione 1980: 55; Blackman 1924.)
 - Nebkauhor: "Take this one off. Hurry, fool." Reply: "I will indeed cause that your finger leads the way to the house of the three bones." The negation is unsettled; it may read "Do not take this one off" (Motte, citing Pusch 1979 pl 6).
 - Idu, Giza, Dyn 6: "I cause my finger to be led to the house of the plough/ibis" (Simpson 1976: 25). Piccione reads "house of penetration/humiliation".
-- Nebenmaat, New Kingdom: "sitting in the pavilion, playing senet, knowing three and finding two" (Piccione 1980).
+- Nebenmaat, New Kingdom: "sitting in the pavilion, playing senet, knowing three and finding two" (Piccione 1980). The tomb's game scene (TT 219, burial chamber) is entry 32 in depictions.md; the caption was not checked against the wall.
 
 **Game texts (text evidenced, reading inferred).** The Great Game Text survives in pTurin Cat. 1775 verso, pCairo JdE 58037 and the tomb of Inherkhau (TT 359), all Dyn 20 and within two generations (Piccione 1990: 97-106). The Turin text, translated by J. Jüngling for the Museo Egizio, reads in part: "[His] draughtsmen shall turn around"; "His fingers are confused"; "I shall pass ... to the house of repeating life, while my opponent is held back in the house of nets"; "I shall hold him back from the per-nefer; I shall take my draughtsmen so that I may find my house"; "my seven are with the wind, in front of my fingers". It ends "[You] are true of voice!" and names the houses of nets, repeating life, water, bread, pouring and the per-nefer. Another text quoted by Piccione (1980: 56) runs: "I seize his game pieces so that he might drown together with his game pieces. I throw him into the water." Piccione reads this as square 27, with the piece removed from the board. In the New Kingdom senet becomes religious, and the opponent is drowned when the deceased wins (Crist et al. 2016: 55). No text read for this project describes entering the board, throw values or the exact capture mechanics.
 
@@ -89,7 +89,7 @@ Status words: evidenced (at an ancient source), inferred (read from ancient mate
 | 15 | Knucklebones | evidenced as finds with the sets; use unknown | Low | Boxes 585r, 393, 345, 593 | Not used |
 | 16 | Solo and religious play | evidenced as scenes; rules unknown | Low for a two-player game | BD 17; Nefertari | Not modelled |
 | 17 | Period drift | rules almost surely changed over 2,500 years | High for authenticity claims | 7 to 5 pieces; board turned; square marks change; the Ptolemaic Setne tale calls the game ḥbꜥ.t, "the game", not zn.t | Every rule set is tagged as a composite |
-| 18 | Throw odds of real sticks | unmeasured | Medium: every published probability rests on it | No throwing experiment on ancient-style sticks found | Sticks assumed 50/50 per face |
+| 18 | Throw odds of real sticks | unmeasured | Medium: every published probability rests on it | No throwing experiment on ancient-style sticks found; one geometric model gives about 63% flat side up for a half cylinder (Nogueira et al.) | Sticks assumed 50/50 per face |
 
 Two gaps cut across the rest. Period drift means any single rule set is a composite: boards, piece counts and square marks span 2,500 years, and a rule built from a Dyn 6 caption and a Dyn 20 papyrus joins evidence from different games. Dependence on tab is the second. Three of the four published stick rule sets borrow tab's scoring, as Lane (1860) recorded it in Cairo. The specialists on tab place its origin in the Byzantine and early Islamic Near East: its 3 x 14 and 4-row boards first appear in the Levant and Arabia in the 5th to 8th centuries CE, and Depaulis (2024) holds they "cannot reasonably be held as senet". The game is first named in 1310 and first scored in 1694. The two sticks-and-race traditions share four two-sided lots and nothing else on record. The borrowing is a modern guess.
 
@@ -102,7 +102,7 @@ The second round settled six points.
 - **Tab, read at source** (Lane 1860, ch XVII pp 346-349). Each stick has one white side and one "black". One white scores 1 ("tab"), 2 white 2, 3 white 3, 4 white 4, 4 black 6; there is no 5. Throws of 1, 4 and 6 throw again; 2 and 3 end the turn. The board (seega) has 4 rows of 7 to 15 squares, and the pieces are called "dogs". Every piece needs a tab (1) for its first move. Capture is by landing, pieces stack, and there is no bearing off. Jéquier's throws are tab exactly. Kendall's (0 = 5, extra throws on 1, 4, 5) are tab modified. Piccione's entry on a 1 is tab. Carter copied Lane's tab rules onto his own cards for box 345.
 - **Ludii self-play metrics**, read on the portal (concepts.php and conceptsUCT.php) on 2026-11-22. The playout count is not stated, and the figures are not peer reviewed. Results are in section 5.
 - **Method.** The Digital Ludeme Project uses self-play measures as plausibility indicators (Browne et al. 2019) and holds that higher-quality rule sets are more likely to have been played (Browne 2019). None of its method papers gives senet results. The Ludii Games Database splits the senet evidence by period into partial rule sets: Simple, Middle Kingdom, Early and Late New Kingdom, Vertical, Double, Cypriot (Crist, Stephenson, Piette and Browne 2024). Crist et al. (2026) apply the method to another board, Ludus Coriovalli (read through press coverage only).
-- **Throw odds.** No physical throwing experiment on ancient-style sticks was found. The common odds (1: 25%, 2: 37.5%, 3: 25%, 4: 6.25%, 0: 6.25%) assume 50/50 sticks, an assumption no one has tested. Nogueira, Rodrigues and Trabucho model a stick as a half cylinder; their numbers were not reached. For astragali, Duggan, Bell and Taylor (2015) found David's odds (4/10 for each wide face, 1/10 for each narrow face) broadly correct on carpet (n = 2,000), with narrow faces rarer on wood (n = 3,000).
+- **Throw odds.** No physical throwing experiment on ancient-style sticks was found. The common odds (1: 25%, 2: 37.5%, 3: 25%, 4: 6.25%, 0: 6.25%) assume 50/50 sticks, an assumption no one has tested. Nogueira, Rodrigues and Trabucho model a stick as a half cylinder at rest (no experiment): the flat side lands up about 63% of the time, and 50/50 holds only for a rod with no thickness (read 2026-12-13). At 63% the throw with no flat side up falls from 6.25% to about 2%. The trials here have not been re-run with those odds. For astragali, Duggan, Bell and Taylor (2015) found David's odds (4/10 for each wide face, 1/10 for each narrow face) broadly correct on carpet (n = 2,000), with narrow faces rarer on wood (n = 3,000).
 
 Still open, not reached:
 
@@ -114,7 +114,6 @@ Still open, not reached:
 - Thesaurus Linguae Aegyptiae caption entries
 - Kendall's 1978 booklet itself
 - Jéquier 1930 at the journal, and Jéquier 1922
-- Nogueira, Rodrigues and Trabucho's stick odds
 - Refat 1972; Decker and Herb 1994; Hoerth 1961; Widura 2015; Konstantakos 2022; Jacquet-Gordon 1974
 
 ### Third round: Egyptian texts, Arabic scholarship and the later stick games
@@ -268,13 +267,13 @@ Starts and seats alternate. The ± figures are 95% intervals. Results: `sweep/re
 
 ### What the depictions add
 
-Every depiction of play we could trace is catalogued in `depictions.md`: 30 entries from Dynasty 3 to Dynasty 26, checked against Porter & Moss. Twenty-two scenes were read image by image; seven reported scenes do not exist where the secondary lists put them, one is a mislabel, and one (Kairer) has no free image. The findings, with confidence:
+Every depiction of play we could trace is catalogued in `depictions.md`: 31 entries from Dynasty 3 to Dynasty 26, checked against Porter & Moss. Twenty-two scenes were read image by image; seven reported scenes do not exist where the secondary lists put them, one is a mislabel, and one (Kairer) has no free image. The findings, with confidence:
 
 - **Seven a side in the Old Kingdom.** Hesy-Re paints 7 and 7 pieces in a tray (high); Kaemankh shows all 14 on the board in one row (high); Mereruka shows 6 and 6 on the board and one more in each player's hand (medium).
 - **Alternating order in most Old Kingdom scenes.** Kaemankh's 14 alternate from piece 3 to 12 (high); Mereruka's 12 alternate without a break (high); Rashepses' 11 alternate across the middle eight (medium); Meir's first five alternate (high), then break where the player's hand hovers, as in a game under way. Two Old Kingdom rows show one kind only (Nebkauhor, Idu pair B). The Middle Kingdom boards at Beni Hasan are mixed: in tombs 15 and 17 one board is grouped 5 and 5 by side and one is mixed: strictly alternating, 6 a side, in tomb 17, and alternating over its left half only in Newberry's drawing of tomb 15, in four copies for tomb 17 (Champollion, Rosellini, Wilkinson, Newberry; depictions.md). Champollion's notes of 1828 give five to a side for the grouped board in both tombs, and say the black pieces in tomb 17 had a knob the yellow ones lacked. The grouped board would show 5 a side and two piece shapes by Dynasty 11, but Crist et al. (2016: 85-87) read it as possibly the game of twenty squares.
 - **Mixed order in the New Kingdom and after.** Sennedjem's door (Dynasty 19) alternates strictly, 5 white spools and 5 red cones (high). Nefertari's row is 5 cones then 5 spools, Nakht's 5 spools then 5 cones, and Ani's is grouped by shape; all four are solo funerary scenes. The British Museum lion and gazelle (Ramesside) has 4 pieces of each kind grouped on the owner's side and a fifth in each player's hand. The Walters lintel (Dynasty 26) shows 10 like pieces, not alternating. The art does not fix a New Kingdom start.
 - **Knucklebones in New Kingdom scenes.** The Imenmes game box (Louvre E 2710) shows two knucklebones under the board's stand (high on shape; the Louvre catalogue lists an osselet), and on the British Museum papyrus the lion holds an object the museum calls a knucklebone die (low from the image). Hesy-Re's Dynasty 3 grave goods show four sticks instead.
-- **One player in funerary scenes, two in daily life.** Nefertari, Ani and Hunefer play alone; every Old and Middle Kingdom scene read, and Medinet Habu, has two.
+- **One player in the Book of the Dead 17 scenes, two elsewhere.** Nakht, Nefertari, Sennedjem, Ani and Hunefer play alone; every Old and Middle Kingdom scene read, and Medinet Habu, has two. So does one New Kingdom burial chamber: in Nebenmaat's tomb (TT 219) a woman and a man each have a hand at their own end of the piece row (high; a plate of 1936 shows the woman, now lost on the wall). The lone player is the convention of one vignette, not of all funerary scenes.
 - **The players' words.** Old Kingdom captions name numbers in play: Rashepses "I have made 3 in the game ... [I make] 2" (Montet 1925, numerals checked on Lepsius' plate) and Idu "the one and the two belong to me" (Simpson 1976). These match the marks of squares 28 to 30. Meir has "I cause you to see that I take it", and Kaemankh "Hurry up! Play!". Details: depictions.md, "What the players say".
 - **Marked squares in Dynasty 3.** Hesy-Re's plan view marks squares 1, 11, 21, 27 and 30 (position high). A colour copy of the same facsimile shows a star on 1, two strokes on 11, five dashes on 21, four loops on 27 and one stroke on 30, the "one" of later Old Kingdom boards (sign identities low to medium).
 
@@ -291,7 +290,7 @@ The app is at https://thegerm.github.io/AI-Chart/Projects/GERM-DEV-0031/. It off
 
 **Board and pieces.** The board glyphs are drawn after Carter 345: ankh-was on 15, three nfr signs on 26, water on 27, three birds on 28, two men on 29. Square 30 carries a sun disc in the app, as on Dyn 19 boards; on Carter 345 it is plain. The pieces are cones and spools.
 
-**Engine.** Every disputed rule is a parameter in the engine. The code has 12 Node rule tests, the simulation script and a CI workflow.
+**Engine.** Every disputed rule is a parameter in the engine. The code has 16 Node rule tests, the simulation script and a CI workflow.
 
 **App-specific choices**, each tagged in the rule sets:
 
@@ -337,7 +336,7 @@ The app is at https://thegerm.github.io/AI-Chart/Projects/GERM-DEV-0031/. It off
 - Motte, A. Chapter 3, author's postprint, 2025, citing Pusch 1979 pl 6.
 - Masters, J.F.R. "Mehen, the Ancient Egyptian Serpent Game". *Interdisciplinary Egyptology* 3(2) (2024).
 - Needler, W. *Journal of Egyptian Archaeology* 39 (1953) 60-75. Not opened.
-- Nogueira, Rodrigues and Trabucho. "On the equilibrium of the Egyptian game Senet". Recreational Mathematics Colloquium. https://core.ac.uk/download/322889449.pdf (not reached).
+- Nogueira, Rodrigues and Trabucho. "On the equilibrium of the Egyptian game Senet". Recreational Mathematics Colloquium. Recreational Mathematics Colloquium VI, pp. 195-212. https://research.unl.pt/ws/files/18180211/2019_On_the_equilibrium_of_the_egyptian_game_Senet.pdf
 - Penn, T., C. Fenwick and H. Limane. Gaming boards from early Islamic Walila. *Libyan Studies* (2026). doi:10.1017/lis.2025.10033.
 - Piccione, P.A. "In Search of the Meaning of Senet". *Archaeology* 33(4) (1980) 55-58.
 - Piccione, P.A. Review of Pusch 1979. *Journal of Egyptian Archaeology* 70 (1984) 172-180.

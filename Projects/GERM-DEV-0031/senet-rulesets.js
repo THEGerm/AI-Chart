@@ -45,7 +45,7 @@
     mustStop26: true, water: 'to15', offFrom: 26, exactOff: true, anyOffFrom30: true,
     backward: true, noBackFrom: 28, win: 'allOff',
     evidence: BOARD.concat([
-      { s: 'I', rule: '7 pieces each, alternating on squares 1 to 14.', note: '7 a side is the Old Kingdom count (Hesy-Re) and "my seven" in Turin 1775; New Kingdom sets have 5. Beni Hasan shows 2 x 7 pieces alternating.' },
+      { s: 'I', rule: '7 pieces each, alternating on squares 1 to 14.', note: '7 a side is the Old Kingdom count (Hesy-Re) and "my seven" in Turin 1775; New Kingdom sets have 5. Old Kingdom scenes alternate (Kaemankh shows all 14); at Beni Hasan (Dynasty 11) the alternating board in Khety\'s tomb has 6 a side.' },
       { s: 'X', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. A 1, 4 or 5 throws again.', note: 'Adapted from tab, a stick game first recorded in 1310 CE, long after senet. No tab source scores zero as 5.' },
       { s: 'X', rule: 'Landing on an enemy piece swaps the two.', note: 'Captions show pieces taken: "capturing (pieces) in senet" (Old Kingdom, after Masters 2024). The swap itself is modern.' },
       { s: 'X', rule: 'Two pieces in a row cannot be struck; three in a row cannot be passed.' },

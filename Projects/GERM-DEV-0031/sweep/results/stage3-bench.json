@@ -1,0 +1,364 @@
+{
+  "project": "GERM-DEV-0031",
+  "stage": 3,
+  "finished_utc": "2026-12-13T19:09:11Z",
+  "seed": 52,
+  "max_throws": 3000,
+  "code_hash": "3d7f2e906111",
+  "trial": "bench",
+  "source": {
+    "repository": "github.com/devinokeefe/senet",
+    "commit": "a201e8dcb30be75f781cf188a6e14f23646312d7",
+    "licence": "MIT",
+    "files": {
+      "senet_net.bin": "60d89d81bce0835f02f0f1fed7ba057fae9a26b6cbe862259e8b62d95b9d0a5e",
+      "strength_positions.json": "7d8c0a53ef95fcfb2206ea8a20c685cfd79f413ddec329d4ceedb9cc1d9f32a6"
+    },
+    "published": {
+      "white_win_perfect": 0.502504,
+      "throws_perfect_selfplay": 198,
+      "decisions_perfect_selfplay": 132,
+      "forfeits_perfect_selfplay": 3.5,
+      "perfect_vs_random": 0.8143,
+      "perfect_vs_greedy": 0.6511,
+      "perfect_vs_expectimax1": 0.61,
+      "perfect_vs_net": 0.5049,
+      "loss_per_decision": {
+        "random": 0.00573,
+        "greedy": 0.00285,
+        "expectimax1": 0.00206,
+        "net": 7e-05
+      }
+    },
+    "net_reference_stats": {
+      "water": {
+        "n": 301,
+        "mean": 0.00010712578447158154,
+        "worst": 0.005161941051483154
+      },
+      "backward": {
+        "n": 300,
+        "mean": 7.517188787460327e-05,
+        "worst": 0.0027292370796203613
+      },
+      "blockade": {
+        "n": 555,
+        "mean": 8.25217715254775e-05,
+        "worst": 0.0027292370796203613
+      },
+      "bear-off": {
+        "n": 332,
+        "mean": 0.00010497140956212238,
+        "worst": 0.009439229965209961
+      },
+      "near-tie": {
+        "n": 838,
+        "mean": 0.00011177769993256271,
+        "worst": 0.0013532042503356934
+      },
+      "typical": {
+        "n": 303,
+        "mean": 8.196543545612802e-05,
+        "worst": 0.003610551357269287
+      }
+    }
+  },
+  "ruleset": {
+    "pieces": 5,
+    "start": "alternate",
+    "lot": "sticks",
+    "zero": 5,
+    "extra": [
+      1,
+      4,
+      5
+    ],
+    "capture": "swap",
+    "protectPairs": true,
+    "blockRun": 3,
+    "mustStop26": true,
+    "water": "to15",
+    "offFrom": 26,
+    "exactOff": true,
+    "anyOffFrom30": false,
+    "backward": true,
+    "noBackFrom": 28,
+    "win": "allOff"
+  },
+  "decisions": {
+    "n": 1631,
+    "move_count_mismatches": 0,
+    "quality": {
+      "random": {
+        "all": {
+          "n": 1631,
+          "mean": 0.0026831878987577783,
+          "worst": 0.03706671794255573,
+          "errors": 0.9987737584304108
+        },
+        "backward": {
+          "n": 300,
+          "mean": 0.0018967431700891925,
+          "worst": 0.022042900323867798,
+          "errors": 0.9933333333333333
+        },
+        "bear-off": {
+          "n": 332,
+          "mean": 0.005323240235747103,
+          "worst": 0.03706671794255573,
+          "errors": 1.0
+        },
+        "blockade": {
+          "n": 555,
+          "mean": 0.001999570259281823,
+          "worst": 0.030322293440500858,
+          "errors": 1.0
+        },
+        "near-tie": {
+          "n": 838,
+          "mean": 0.0012230667081871201,
+          "worst": 0.035693188508351625,
+          "errors": 0.9976133651551312
+        },
+        "typical": {
+          "n": 303,
+          "mean": 0.0027195972332073144,
+          "worst": 0.025825709104537964,
+          "errors": 1.0
+        },
+        "water": {
+          "n": 301,
+          "mean": 0.003596306635955902,
+          "worst": 0.03706671794255573,
+          "errors": 1.0
+        }
+      },
+      "normal": {
+        "all": {
+          "n": 1631,
+          "mean": 0.002474933113516802,
+          "worst": 0.06973636150360107,
+          "errors": 0.5867565910484366
+        },
+        "backward": {
+          "n": 300,
+          "mean": 0.0010288980603218078,
+          "worst": 0.024695217609405518,
+          "errors": 0.4166666666666667
+        },
+        "bear-off": {
+          "n": 332,
+          "mean": 0.007804212889757501,
+          "worst": 0.06973636150360107,
+          "errors": 0.7650602409638554
+        },
+        "blockade": {
+          "n": 555,
+          "mean": 0.001674602966050844,
+          "worst": 0.03277406096458435,
+          "errors": 0.5423423423423424
+        },
+        "near-tie": {
+          "n": 838,
+          "mean": 0.0013449972313173061,
+          "worst": 0.0455777645111084,
+          "errors": 0.6336515513126492
+        },
+        "typical": {
+          "n": 303,
+          "mean": 0.0019900598148308176,
+          "worst": 0.033023059368133545,
+          "errors": 0.5907590759075908
+        },
+        "water": {
+          "n": 301,
+          "mean": 0.0018516089829099535,
+          "worst": 0.04818210005760193,
+          "errors": 0.6445182724252492
+        }
+      },
+      "hard": {
+        "all": {
+          "n": 1631,
+          "mean": 0.002451578818677321,
+          "worst": 0.06973636150360107,
+          "errors": 0.5855303494788473
+        },
+        "backward": {
+          "n": 300,
+          "mean": 0.0010993824402491252,
+          "worst": 0.024695217609405518,
+          "errors": 0.4533333333333333
+        },
+        "bear-off": {
+          "n": 332,
+          "mean": 0.00777483453233558,
+          "worst": 0.06973636150360107,
+          "errors": 0.7620481927710844
+        },
+        "blockade": {
+          "n": 555,
+          "mean": 0.0016528761601662851,
+          "worst": 0.0373227596282959,
+          "errors": 0.5369369369369369
+        },
+        "near-tie": {
+          "n": 838,
+          "mean": 0.0013181208355045545,
+          "worst": 0.0455777645111084,
+          "errors": 0.6336515513126492
+        },
+        "typical": {
+          "n": 303,
+          "mean": 0.0018732674641184287,
+          "worst": 0.033023059368133545,
+          "errors": 0.5676567656765676
+        },
+        "water": {
+          "n": 301,
+          "mean": 0.0018516089829099535,
+          "worst": 0.04818210005760193,
+          "errors": 0.6445182724252492
+        }
+      },
+      "net": {
+        "all": {
+          "n": 1631,
+          "mean": 9.662581688783273e-05,
+          "worst": 0.009439229965209961,
+          "errors": 0.18700183936235437
+        },
+        "backward": {
+          "n": 300,
+          "mean": 7.517188787460327e-05,
+          "worst": 0.0027292370796203613,
+          "errors": 0.17333333333333334
+        },
+        "bear-off": {
+          "n": 332,
+          "mean": 0.00010497140956212238,
+          "worst": 0.009439229965209961,
+          "errors": 0.12048192771084337
+        },
+        "blockade": {
+          "n": 555,
+          "mean": 8.25217715254775e-05,
+          "worst": 0.0027292370796203613,
+          "errors": 0.1981981981981982
+        },
+        "near-tie": {
+          "n": 838,
+          "mean": 0.00011177769993256271,
+          "worst": 0.0013532042503356934,
+          "errors": 0.32816229116945106
+        },
+        "typical": {
+          "n": 303,
+          "mean": 8.196543545612802e-05,
+          "worst": 0.003610551357269287,
+          "errors": 0.1485148514851485
+        },
+        "water": {
+          "n": 301,
+          "mean": 0.00010712578447158154,
+          "worst": 0.005161941051483154,
+          "errors": 0.15282392026578073
+        }
+      }
+    }
+  },
+  "matches": {
+    "net-net": {
+      "first": "net",
+      "second": "net",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.5,
+      "first_named_ci95": 0.0,
+      "white_win": 0.495,
+      "throws_mean": 197.318,
+      "decisions_mean": 131.909,
+      "forfeits_mean": 3.538
+    },
+    "normal-normal": {
+      "first": "normal",
+      "second": "normal",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.5,
+      "first_named_ci95": 0.0,
+      "white_win": 0.498,
+      "throws_mean": 152.545,
+      "decisions_mean": 102.204,
+      "forfeits_mean": 2.871
+    },
+    "hard-hard": {
+      "first": "hard",
+      "second": "hard",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.5,
+      "first_named_ci95": 0.0,
+      "white_win": 0.507,
+      "throws_mean": 157.488,
+      "decisions_mean": 104.031,
+      "forfeits_mean": 2.654
+    },
+    "net-random": {
+      "first": "net",
+      "second": "random",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.8055,
+      "first_named_ci95": 0.01753074552432493,
+      "white_win": 0.5005,
+      "throws_mean": 166.8225,
+      "decisions_mean": 114.7795,
+      "forfeits_mean": 3.985
+    },
+    "net-normal": {
+      "first": "net",
+      "second": "normal",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.672,
+      "first_named_ci95": 0.020276578736198207,
+      "white_win": 0.513,
+      "throws_mean": 166.067,
+      "decisions_mean": 111.367,
+      "forfeits_mean": 3.675
+    },
+    "net-hard": {
+      "first": "net",
+      "second": "hard",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.648,
+      "first_named_ci95": 0.020669146262175593,
+      "white_win": 0.515,
+      "throws_mean": 170.128,
+      "decisions_mean": 112.7135,
+      "forfeits_mean": 3.488
+    },
+    "hard-normal": {
+      "first": "hard",
+      "second": "normal",
+      "pairs": 1000,
+      "games": 2000,
+      "finished": 1.0,
+      "first_named_win": 0.5235,
+      "first_named_ci95": 0.021853962388365,
+      "white_win": 0.4985,
+      "throws_mean": 154.4065,
+      "decisions_mean": 102.8025,
+      "forfeits_mean": 2.8565
+    }
+  },
+  "seconds": 2251.8
+}

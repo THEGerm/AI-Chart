@@ -102,7 +102,7 @@ The second round settled six points.
 - **Tab, read at source** (Lane 1860, ch XVII pp 346-349). Each stick has one white side and one "black". One white scores 1 ("tab"), 2 white 2, 3 white 3, 4 white 4, 4 black 6; there is no 5. Throws of 1, 4 and 6 throw again; 2 and 3 end the turn. The board (seega) has 4 rows of 7 to 15 squares, and the pieces are called "dogs". Every piece needs a tab (1) for its first move. Capture is by landing, pieces stack, and there is no bearing off. Jéquier's throws are tab exactly. Kendall's (0 = 5, extra throws on 1, 4, 5) are tab modified. Piccione's entry on a 1 is tab. Carter copied Lane's tab rules onto his own cards for box 345.
 - **Ludii self-play metrics**, read on the portal (concepts.php and conceptsUCT.php) on 2026-11-22. The playout count is not stated, and the figures are not peer reviewed. Results are in section 5.
 - **Method.** The Digital Ludeme Project uses self-play measures as plausibility indicators (Browne et al. 2019) and holds that higher-quality rule sets are more likely to have been played (Browne 2019). None of its method papers gives senet results. The Ludii Games Database splits the senet evidence by period into partial rule sets: Simple, Middle Kingdom, Early and Late New Kingdom, Vertical, Double, Cypriot (Crist, Stephenson, Piette and Browne 2024). Crist et al. (2026) apply the method to another board, Ludus Coriovalli (read through press coverage only).
-- **Throw odds.** No physical throwing experiment on ancient-style sticks was found. The common odds (1: 25%, 2: 37.5%, 3: 25%, 4: 6.25%, 0: 6.25%) assume 50/50 sticks, an assumption no one has tested. Nogueira, Rodrigues and Trabucho model a stick as a half cylinder at rest (no experiment): the flat side lands up about 63% of the time, and 50/50 holds only for a rod with no thickness (read 2026-12-13). At 63% the throw with no flat side up falls from 6.25% to about 2%. The trials here have not been re-run with those odds. For astragali, Duggan, Bell and Taylor (2015) found David's odds (4/10 for each wide face, 1/10 for each narrow face) broadly correct on carpet (n = 2,000), with narrow faces rarer on wood (n = 3,000).
+- **Throw odds.** No physical throwing experiment on ancient-style sticks was found. The common odds (1: 25%, 2: 37.5%, 3: 25%, 4: 6.25%, 0: 6.25%) assume 50/50 sticks, an assumption no one has tested. Nogueira, Rodrigues and Trabucho model a stick as a half cylinder at rest (no experiment): the flat side lands up about 63% of the time, and 50/50 holds only for a rod with no thickness (read 2026-12-13). At 63% the throw with no flat side up falls from 6.25% to about 2%. Stage 3 (section 5) re-ran every rule set at those odds: none breaks, and Piccione is the most affected. For astragali, Duggan, Bell and Taylor (2015) found David's odds (4/10 for each wide face, 1/10 for each narrow face) broadly correct on carpet (n = 2,000), with narrow faces rarer on wood (n = 3,000).
 
 Still open, not reached:
 
@@ -265,6 +265,16 @@ Starts and seats alternate. The ± figures are 95% intervals. Results: `sweep/re
 
 **Reading.** Two rules drawn from the evidence remove unfinished games without adding a modern rule. Master is the game of skill. Contest is calmer, close to Kendall in hits and length.
 
+### Stage 3: stick odds, six a side and an outside benchmark
+
+`sweep/stage3.py` runs three further trials without changing the engine. Full tables, checks and limits: `sweep/stage3-results.md`, run 2026-12-13.
+
+- **Biased sticks.** All ten rule sets, 2,000 games each, with the chance of a flat side up at 0.37, 0.50, 0.55, 0.60, 0.63 and 0.69. The 0.50 run reproduces stage 2. Every rule set still finishes every game and stays balanced, and the Germain order (Fate, Contest, Master) holds. At 0.63 Kendall shortens from 195 to 177 throws and Jéquier from 243 to 208. Piccione, where pieces enter only on a 1, drops from 62% to 47% of throws offering a choice. The 0.63 figure is a geometric model, not a measurement.
+- **Six a side.** For Kendall and the two Germain Old Kingdom sets, six a side falls between five and seven on every measure (Kendall: 144, 170 and 195 throws). Jéquier's rules work only at five a side with these players: 539 throws at six, and 56% of games unfinished at seven.
+- **Benchmark.** O'Keefe's solver for a five-piece Kendall variant publishes a near-perfect network and 1,631 test decisions with exact values. Our encoding of its rules gives the same legal moves on all 1,631. The network beats the app's normal player 67.2% ± 2.0 and its hard player 64.8% ± 2.1, close to the published figures for perfect play against a greedy player. The app's players are therefore about greedy-level, and weakest when bearing off.
+
+**Reading.** The skill figures above are lower bounds: they measure the app's own players, which a near-perfect player beats two games in three. Game lengths are likely short for the same reason (152 throws for the app's player against 197 for near-perfect play under the solver's rules).
+
 ### What the depictions add
 
 Every depiction of play we could trace is catalogued in `depictions.md`: 31 entries from Dynasty 3 to Dynasty 26, checked against Porter & Moss. Twenty-two scenes were read image by image; seven reported scenes do not exist where the secondary lists put them, one is a mislabel, and one (Kairer) has no free image. The findings, with confidence:
@@ -337,6 +347,7 @@ The app is at https://thegerm.github.io/AI-Chart/Projects/GERM-DEV-0031/. It off
 - Masters, J.F.R. "Mehen, the Ancient Egyptian Serpent Game". *Interdisciplinary Egyptology* 3(2) (2024).
 - Needler, W. *Journal of Egyptian Archaeology* 39 (1953) 60-75. Not opened.
 - Nogueira, Rodrigues and Trabucho. "On the equilibrium of the Egyptian game Senet". Recreational Mathematics Colloquium. Recreational Mathematics Colloquium VI, pp. 195-212. https://research.unl.pt/ws/files/18180211/2019_On_the_equilibrium_of_the_egyptian_game_Senet.pdf
+- O'Keefe, Devin. *senet* (solver for a five-piece Kendall variant, MIT licence), commit a201e8d. https://github.com/devinokeefe/senet (read 2026-12-13).
 - Penn, T., C. Fenwick and H. Limane. Gaming boards from early Islamic Walila. *Libyan Studies* (2026). doi:10.1017/lis.2025.10033.
 - Piccione, P.A. "In Search of the Meaning of Senet". *Archaeology* 33(4) (1980) 55-58.
 - Piccione, P.A. Review of Pusch 1979. *Journal of Egyptian Archaeology* 70 (1984) 172-180.

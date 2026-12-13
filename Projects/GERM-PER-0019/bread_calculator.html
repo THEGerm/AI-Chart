@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Boulanger's Console v5.0</title>
+<title>Boulanger's Console v5.1</title>
 
 <!--
   ================================================================
-  BOULANGER.EXE v5.0 — Single-file bread calculator
+  BOULANGER.EXE v5.1 — Single-file bread calculator
   ================================================================
 
   ARCHITECTURE OVERVIEW
@@ -55,6 +55,9 @@
      The new palette is muted: dusky purple base, soft teal/lavender
      accents. Less neon, more "midnight study". Easier on the eyes
      for long baking sessions.
+
+     v5.1: text and accents brightened for readability on a phone in
+     the kitchen. The dark background is unchanged.
      ================================================================ */
   :root {
     /* Background layers */
@@ -63,21 +66,21 @@
     --bg-soft: #2f2d42;        /* panel hover / inputs */
 
     /* Text colors, ranked from primary to subtle */
-    --text-primary:   #e8e4f0; /* main body text */
-    --text-secondary: #a8a4c0; /* labels, captions */
-    --text-dim:       #6b6883; /* footnotes, hints */
+    --text-primary:   #f7f5fc; /* main body text */
+    --text-secondary: #d4d0e8; /* labels, captions */
+    --text-dim:       #a9a5c4; /* footnotes, hints */
 
     /* Accent colors, used sparingly for highlights and meaning */
-    --accent-teal:    #7dd3c0; /* primary highlight, hydration */
-    --accent-lavender:#b4a7d6; /* preferments, secondary */
-    --accent-rose:    #d4a5b8; /* salt, warnings */
-    --accent-gold:    #d4c178; /* attention, warnings */
-    --accent-sage:    #a3c9a8; /* nutrition, success */
-    --accent-coral:   #d4928a; /* errors, alerts */
+    --accent-teal:    #5ff5d6; /* primary highlight, hydration */
+    --accent-lavender:#cfc2ff; /* preferments, secondary */
+    --accent-rose:    #ffb8d6; /* salt, warnings */
+    --accent-gold:    #ffe27a; /* attention, warnings */
+    --accent-sage:    #9ef0aa; /* nutrition, success */
+    --accent-coral:   #ff9a8f; /* errors, alerts */
 
     /* Borders and dividers */
-    --border-soft:   rgba(180,167,214,0.18);
-    --border-medium: rgba(180,167,214,0.32);
+    --border-soft:   rgba(207,194,255,0.30);
+    --border-medium: rgba(207,194,255,0.50);
   }
 
   /* Reset and base typography */
@@ -123,8 +126,8 @@
     color: var(--text-primary);
     /* Two-stage glow: tight inner glow + soft outer glow */
     text-shadow:
-      0 0 8px rgba(125,211,192,0.3),
-      0 0 16px rgba(125,211,192,0.15);
+      0 0 8px rgba(95,245,214,0.3),
+      0 0 16px rgba(95,245,214,0.15);
   }
 
   .subtitle {
@@ -210,7 +213,7 @@
   input[type="number"]:focus {
     border-color: var(--accent-teal);
     /* Soft focus ring instead of harsh neon */
-    box-shadow: 0 0 0 2px rgba(125,211,192,0.15);
+    box-shadow: 0 0 0 2px rgba(95,245,214,0.15);
   }
 
   /* Suffix label inside input ("g") */
@@ -229,7 +232,7 @@
     font-size: 10px;
     color: var(--accent-lavender);
     margin-top: 4px;
-    opacity: 0.75;
+    opacity: 1;
   }
 
   /* Two-column input grid */
@@ -265,7 +268,7 @@
   }
 
   button:hover {
-    background: rgba(125,211,192,0.08);
+    background: rgba(95,245,214,0.08);
     box-shadow: 0 0 0 1px var(--accent-teal);
   }
 
@@ -277,13 +280,13 @@
 
   /* Color variants for special buttons */
   button.btn-rose    { color: var(--accent-rose);     border-color: var(--accent-rose); }
-  button.btn-rose:hover { background: rgba(212,165,184,0.08); }
+  button.btn-rose:hover { background: rgba(255,184,214,0.08); }
 
   button.btn-sage    { color: var(--accent-sage);     border-color: var(--accent-sage); }
-  button.btn-sage:hover { background: rgba(163,201,168,0.08); }
+  button.btn-sage:hover { background: rgba(158,240,170,0.08); }
 
   button.btn-gold    { color: var(--accent-gold);     border-color: var(--accent-gold); }
-  button.btn-gold:hover { background: rgba(212,193,120,0.08); }
+  button.btn-gold:hover { background: rgba(255,226,122,0.08); }
 
   /* Button row layout */
   .button-row {
@@ -321,7 +324,7 @@
     box-shadow:
       inset 0 1px 0 rgba(255,255,255,0.03),
       0 4px 16px rgba(0,0,0,0.3),
-      0 0 24px var(--mood-glow, rgba(125,211,192,0.15));
+      0 0 24px var(--mood-glow, rgba(95,245,214,0.15));
   }
 
   .name-label {
@@ -338,7 +341,7 @@
     font-weight: 700;
     letter-spacing: 0.02em;
     color: var(--mood-color, var(--accent-teal));
-    text-shadow: 0 0 10px var(--mood-glow, rgba(125,211,192,0.3));
+    text-shadow: 0 0 10px var(--mood-glow, rgba(95,245,214,0.3));
   }
 
   .name-tag {
@@ -485,7 +488,7 @@
     border-radius: 4px;
     padding: 18px 20px;
     align-self: start;
-    box-shadow: 0 0 16px rgba(163,201,168,0.18);
+    box-shadow: 0 0 16px rgba(158,240,170,0.18);
   }
 
   .nutr-title {
@@ -502,7 +505,7 @@
     line-height: 1.1;
     margin-bottom: 6px;
     color: var(--accent-sage);
-    opacity: 0.85;
+    opacity: 1;
   }
 
   .nutr-serving {
@@ -514,12 +517,12 @@
     height: 4px;
     background: var(--accent-sage);
     margin: 8px 0 4px;
-    box-shadow: 0 0 6px rgba(163,201,168,0.4);
+    box-shadow: 0 0 6px rgba(158,240,170,0.4);
   }
 
   .nutr-bar-thin {
     height: 2px;
-    background: rgba(163,201,168,0.5);
+    background: rgba(158,240,170,0.5);
     margin: 4px 0 0;
   }
 
@@ -551,7 +554,7 @@
 
   .nutr-row.top {
     padding-top: 6px;
-    border-top: 1px solid rgba(163,201,168,0.3);
+    border-top: 1px solid rgba(158,240,170,0.3);
   }
 
   .nutr-row.bold span:first-child { font-weight: 700; }
@@ -588,7 +591,7 @@
        Just plain text. The actual recipe label is updated by JS.
        ============================================================ -->
   <header>
-    <div class="badge">BOULANGER.EXE // v5.0 // PERSISTENT</div>
+    <div class="badge">BOULANGER.EXE // v5.1 // PERSISTENT</div>
     <h1>The Boulanger's Console</h1>
     <p class="subtitle">&gt; <span id="recipe-label">Loading…</span> &lt;</p>
   </header>
@@ -1254,25 +1257,25 @@ function chooseBreadName(s, m) {
 /* Mood-to-color lookup. The "color" is the loud accent and "glow"
    is its translucent shadow halo. */
 const MOOD_COLORS = {
-  void:    { color: "#7a7a8a", glow: "rgba(122,122,138,0.25)" },
-  danger:  { color: "#d4928a", glow: "rgba(212,146,138,0.25)" },
-  warn:    { color: "#d4c178", glow: "rgba(212,193,120,0.25)" },
-  deep:    { color: "#b4a7d6", glow: "rgba(180,167,214,0.3)" },
-  rustic:  { color: "#d4a5b8", glow: "rgba(212,165,184,0.3)" },
-  classic: { color: "#7dd3c0", glow: "rgba(125,211,192,0.3)" },
-  wet:     { color: "#a3c9a8", glow: "rgba(163,201,168,0.3)" },
-  tight:   { color: "#d4c178", glow: "rgba(212,193,120,0.25)" },
+  void:    { color: "#a8a8ba", glow: "rgba(168,168,186,0.25)" },
+  danger:  { color: "#ff9a8f", glow: "rgba(255,154,143,0.25)" },
+  warn:    { color: "#ffe27a", glow: "rgba(255,226,122,0.25)" },
+  deep:    { color: "#cfc2ff", glow: "rgba(207,194,255,0.3)" },
+  rustic:  { color: "#ffb8d6", glow: "rgba(255,184,214,0.3)" },
+  classic: { color: "#5ff5d6", glow: "rgba(95,245,214,0.3)" },
+  wet:     { color: "#9ef0aa", glow: "rgba(158,240,170,0.3)" },
+  tight:   { color: "#ffe27a", glow: "rgba(255,226,122,0.25)" },
 };
 
 /* Profile classifier for the leavening panel. */
 function leaveningProfile(m) {
   const { yeastPct, prefermentedFlourPct } = m;
-  if (yeastPct === 0 && prefermentedFlourPct === 0) return { label: "Unleavened", color: "#7a7a8a" };
-  if (yeastPct === 0) return { label: "Pure sourdough", color: "#b4a7d6" };
-  if (prefermentedFlourPct === 0) return { label: "Straight yeast", color: "#d4c178" };
-  if (prefermentedFlourPct > yeastPct * 15) return { label: "Sourdough-led hybrid", color: "#d4a5b8" };
-  if (yeastPct > 1.5) return { label: "Yeast-led hybrid", color: "#d4c178" };
-  return { label: "Balanced hybrid", color: "#7dd3c0" };
+  if (yeastPct === 0 && prefermentedFlourPct === 0) return { label: "Unleavened", color: "#a8a8ba" };
+  if (yeastPct === 0) return { label: "Pure sourdough", color: "#cfc2ff" };
+  if (prefermentedFlourPct === 0) return { label: "Straight yeast", color: "#ffe27a" };
+  if (prefermentedFlourPct > yeastPct * 15) return { label: "Sourdough-led hybrid", color: "#ffb8d6" };
+  if (yeastPct > 1.5) return { label: "Yeast-led hybrid", color: "#ffe27a" };
+  return { label: "Balanced hybrid", color: "#5ff5d6" };
 }
 
 /* ================================================================

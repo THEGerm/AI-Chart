@@ -1057,17 +1057,18 @@ const RECIPE_PRESETS = {
     levain: 100, salt: 15, yeast: 2.5,
   },
   focaccia: {
-    ...EMPTY_STATE, label: "Olive & Thyme Focaccia (chef)",
-    presetName: { name: "Focaccia Pocus", tag: "Chef's olive & thyme. Yeasted starter, olive oil, 76% hyd. 375 F, 30-35 min.", mood: "wet" },
-    // Converted from cups at 120 g per cup of AP flour. The overnight
-    // starter (160 g flour, 118 g water, 1 tsp yeast) is entered as
-    // 236 g poolish plus 42 g of the AP flour, so the totals match.
-    // Yeast: 1 tsp in the starter + 1 1/2 tsp in the dough, about 7.5 g.
-    // Salt: the book's 2 tsp flaky salt, about 5 g (low; 12 g is 1.7%).
-    // Olives: 3 tbsp chopped, about 27 g. Sun-dried tomato, thyme,
-    // rosemary and pepper have no field and are left out.
-    apFlour: 582, water: 414, poolish: 236, yeast: 7.5,
-    salt: 5, oliveOil: 54, olives: 27,
+    ...EMPTY_STATE, label: "Olive & Thyme Focaccia (chef, 3/4)",
+    presetName: { name: "Focaccia Pocus", tag: "Chef's olive & thyme at 3/4. Yeasted starter, olive oil, 76% hyd. 375 F, 30-35 min.", mood: "wet" },
+    // The chef's recipe at 3/4, converted from cups at 120 g per cup of
+    // AP flour. The overnight starter (120 g flour, 88 g water, 3/4 tsp
+    // yeast) is entered as 176 g poolish plus 32 g of the AP flour, so
+    // the totals match: 525 g flour, 398 g water.
+    // Yeast: 3/4 tsp in the starter + 1 1/8 tsp in the dough, about 5.7 g.
+    // Salt: 9 g fine salt (1.7%), in place of the book's flaky salt.
+    // Olives: about 20 g chopped. Sun-dried tomato, thyme, rosemary and
+    // pepper have no field and are left out.
+    apFlour: 437, water: 310, poolish: 176, yeast: 5.7,
+    salt: 9, oliveOil: 40, olives: 20,
   },
 };
 

@@ -18,8 +18,10 @@ Python 3, standard library only. Run everything from this folder.
 | `chain.sh` | Runs sessions back to back: session, quick sanity, commit, push |
 | `stage2.py` | Stage 2: every rule set in the app at 2,000 games, with an expectimax rung |
 | `stage2-candidates.md` | The Germain Rules: design, versions and test |
+| `stage3.py` | Stage 3: biased sticks, six a side, and a benchmark against an outside exact solution of Kendall's rules |
+| `stage3-results.md` | What stage 3 found |
 | `test_parity.py`, `parity_dump.js` | The Python engine against the JavaScript engine, 3,000 positions |
-| `results/` | `manifest.json`, `session-NNN.csv`, `dryrun.json`, `sanity-latest.json`, `stage2.json` |
+| `results/` | `manifest.json`, `session-NNN.csv`, `dryrun.json`, `sanity-latest.json`, `stage2.json`, `stage3-*.json` |
 
 ## Factors
 

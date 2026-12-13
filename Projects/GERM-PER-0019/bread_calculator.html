@@ -91,7 +91,9 @@
     /* Subtle gradient background, no harsh patterns */
     background:
       radial-gradient(ellipse at top, var(--bg-mid) 0%, var(--bg-deep) 70%);
-    font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
+    /* v5.1: Roboto Mono and the system monospace come before Courier New,
+       which Android draws as a thin serif face. */
+    font-family: 'JetBrains Mono', 'Fira Code', 'Roboto Mono', Menlo, Consolas, monospace, 'Courier New';
     color: var(--text-primary);
     padding: 24px 16px;
     line-height: 1.5;
@@ -154,7 +156,7 @@
 
   .panel h2 {
     margin: 0 0 14px;
-    font-size: 13px;
+    font-size: 16px;
     color: var(--accent-teal);
     letter-spacing: 0.2em;
     text-transform: uppercase;
@@ -165,14 +167,14 @@
 
   /* Section headings inside panels (for grouped inputs) */
   .section-title {
-    font-size: 10px;
+    font-size: 13px;
     color: var(--accent-lavender);
     text-transform: uppercase;
-    letter-spacing: 0.18em;
-    margin: 16px 0 8px;
+    letter-spacing: 0.12em;
+    margin: 20px 0 10px;
     padding-bottom: 4px;
     border-bottom: 1px dashed var(--border-soft);
-    font-weight: 500;
+    font-weight: 700;
   }
 
   /* ============================================================
@@ -186,10 +188,10 @@
   }
 
   .input-group label {
-    font-size: 9.5px;
-    color: var(--text-secondary);
+    font-size: 13px;
+    color: var(--text-primary);
     text-transform: uppercase;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.06em;
     font-weight: 600;
   }
 
@@ -199,12 +201,13 @@
 
   input[type="number"] {
     width: 100%;
-    padding: 8px 28px 8px 10px;
+    padding: 10px 32px 10px 12px;
     background: var(--bg-deep);
     border: 1px solid var(--border-soft);
     border-radius: 3px;
-    color: var(--text-primary);
-    font-size: 13px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
     font-family: inherit;
     outline: none;
     transition: border-color 0.15s, box-shadow 0.15s;
@@ -222,14 +225,14 @@
     right: 10px;
     top: 50%;
     transform: translateY(-50%);
-    font-size: 11px;
-    color: var(--text-dim);
+    font-size: 14px;
+    color: var(--text-secondary);
     pointer-events: none;
   }
 
   /* The auto-split hint that appears under preferment inputs */
   .split-hint {
-    font-size: 10px;
+    font-size: 13px;
     color: var(--accent-lavender);
     margin-top: 4px;
     opacity: 1;

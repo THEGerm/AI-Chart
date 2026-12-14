@@ -1,0 +1,44 @@
+{"event": "new", "set": "bell", "seat": 1, "ai": "hard", "seed": 216}
+{"n": 1, "player": 0, "human": false, "throw": 4, "options": 2, "move": [19, 23, 1], "events": []}
+{"n": 2, "player": 1, "human": true, "throw": 3, "options": 9, "move": [20, 23, 1], "events": ["removed"], "decision": true, "choice": 9, "normal": 9, "hard": 9, "why": "capture their lead runner; landing square is out of reach of any cone"}
+{"n": 3, "player": 0, "human": false, "throw": 3, "options": 9, "move": [9, 12, 1], "events": ["removed"]}
+{"n": 4, "player": 1, "human": true, "throw": 2, "options": 3, "move": [10, 12, 1], "events": ["removed"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "trade back: capture the cone that just hit me"}
+{"n": 5, "player": 0, "human": false, "throw": 2, "options": 2, "move": [7, 9, 1], "events": []}
+{"n": 6, "player": 1, "human": true, "throw": 3, "options": 8, "move": [6, 9, 1], "events": ["removed"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "capture the cone at 9 that threatens my 12; vacate the exposed 6"}
+{"n": 7, "player": 0, "human": false, "throw": 2, "options": 2, "move": [5, 7, 1], "events": []}
+{"n": 8, "player": 1, "human": true, "throw": 4, "options": 5, "move": [9, 13, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "another capture; only one throw (2 from 11) hits me back"}
+{"n": 9, "player": 0, "human": false, "throw": 3, "options": 6, "move": [11, 14, 1], "events": ["removed"]}
+{"n": 10, "player": 1, "human": true, "throw": 4, "options": 5, "move": [13, 17, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 4, "hard": 2, "why": "capture the advanced cone on 17 which threatened my 18"}
+{"n": 11, "player": 0, "human": false, "throw": 2, "options": 4, "move": [14, 16, 1], "events": ["removed"]}
+{"n": 12, "player": 1, "human": true, "throw": 4, "options": 5, "move": [12, 16, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "capture cone 16 that threatens both my 17 and 18"}
+{"n": 13, "player": 0, "human": false, "throw": 2, "options": 3, "move": [15, 17, 1], "events": ["removed"]}
+{"n": 14, "player": 1, "human": true, "throw": 1, "options": 6, "move": [16, 17, 1], "events": ["removed"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "capture cone 17; lands where no cone can reach"}
+{"n": 15, "player": 0, "human": false, "throw": 3, "options": 3, "move": [1, 4, 1], "events": ["removed"]}
+{"n": 16, "player": 1, "human": true, "throw": 4, "options": 5, "move": [8, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "rescue 8 (hit by 1 or 4) to 12, out of reach; my 2 stays behind as a hunter"}
+{"n": 17, "player": 0, "human": false, "throw": 3, "options": 2, "move": [7, 10, 1], "events": []}
+{"n": 18, "player": 1, "human": true, "throw": 3, "options": 5, "move": [12, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "12 was in reach of cone 10; 15 is a safe square"}
+{"n": 19, "player": 0, "human": false, "throw": 2, "options": 3, "move": [3, 5, 1], "events": []}
+{"n": 20, "player": 1, "human": true, "throw": 2, "options": 4, "move": [2, 4, 1], "events": ["removed"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "free capture from behind; no cone can ever reach my rear piece"}
+{"n": 21, "player": 0, "human": false, "throw": 2, "options": 2, "move": [10, 12, 1], "events": []}
+{"n": 22, "player": 1, "human": true, "throw": 3, "options": 4, "move": [18, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 4, "hard": 2, "why": "keep hunter on 4 behind cone 5; move a runner out ahead of cone 12's future reach"}
+{"n": 23, "player": 0, "human": false, "throw": 4, "options": 2, "move": [5, 9, 1], "events": []}
+{"n": 24, "player": 1, "human": true, "throw": 1, "options": 5, "move": [4, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "close the hunter to within 4 of cone 9 at no risk"}
+{"n": 25, "player": 0, "human": false, "throw": 2, "options": 2, "move": [9, 11, 1], "events": []}
+{"n": 26, "player": 1, "human": true, "throw": 1, "options": 5, "move": [17, 18, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "hunter can't strike next turn anyway; edge 17 further from the cones"}
+{"n": 27, "player": 0, "human": false, "throw": 4, "options": 1, "move": [12, 16, 1], "events": []}
+{"n": 28, "player": 1, "human": true, "throw": 4, "options": 5, "move": [18, 22, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "18 is under cone 16's 2; 22 is out of reach"}
+{"n": 29, "player": 0, "human": false, "throw": 3, "options": 2, "move": [16, 19, 1], "events": []}
+{"n": 30, "player": 1, "human": true, "throw": 2, "options": 4, "move": [22, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 4, "why": "cone 19 hits on 2,3,4; pulling 22 out cuts that to 2 or 4"}
+{"n": 31, "player": 0, "human": false, "throw": 3, "options": 2, "move": [11, 14, 1], "events": []}
+{"n": 32, "player": 1, "human": true, "throw": 4, "options": 5, "move": [15, 19, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "capture cone 19 that was menacing my 21 and 23; lands 5 clear of cone 14"}
+{"n": 33, "player": 0, "human": false, "throw": 1, "options": 1, "move": [14, 15, 1], "events": []}
+{"n": 34, "player": 1, "human": true, "throw": 4, "options": 4, "move": [5, 9, 1], "events": [], "decision": true, "choice": 1, "normal": 3, "hard": 2, "why": "bring hunter up behind the last cone to strike when it leaves safe 15"}
+{"n": 35, "player": 0, "human": false, "throw": 4, "options": 1, "move": [15, 19, 1], "events": ["removed"]}
+{"n": 36, "player": 1, "human": true, "throw": 2, "options": 3, "move": [23, 25, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "move 23 out of cone 19's 4-shot, leaving only 21 exposed"}
+{"n": 37, "player": 0, "human": false, "throw": 2, "options": 1, "move": [19, 21, 1], "events": ["removed"]}
+{"n": 38, "player": 1, "human": true, "throw": 2, "options": 3, "move": [25, 27, 1], "events": [], "decision": true, "choice": 3, "normal": 2, "hard": 3, "why": "either safe-square move leaves one 25% shot; 27 can bear off directly on a 4"}
+{"n": 39, "player": 0, "human": false, "throw": 1, "options": 1, "move": [21, 22, 1], "events": []}
+{"n": 40, "player": 1, "human": true, "throw": 3, "options": 2, "move": [9, 12, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "neither option saves 24; 27->30 gains nothing, so advance the hunter"}
+{"n": 41, "player": 0, "human": false, "throw": 3, "options": 1, "move": [22, 25, 1], "events": []}
+{"n": 42, "player": 1, "human": true, "throw": 1, "options": 3, "move": [24, 25, 1], "events": ["removed", "win"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "capture the last cone and end the game"}
+{"event": "end", "winner": 1, "human_won": true, "throws": 42, "decisions": 21, "off": [0, 0]}

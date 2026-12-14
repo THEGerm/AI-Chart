@@ -1,0 +1,28 @@
+{"event": "new", "set": "bell", "seat": 0, "ai": "hard", "seed": 215}
+{"n": 1, "player": 0, "human": true, "throw": 1, "options": 10, "move": [1, 2, 1], "events": ["removed"], "decision": true, "choice": 1, "normal": 5, "hard": 1, "why": "take the rearmost spool; my piece at 2 has no attackers behind it"}
+{"n": 2, "player": 1, "human": false, "throw": 4, "options": 2, "move": [20, 24, 1], "events": []}
+{"n": 3, "player": 0, "human": true, "throw": 1, "options": 9, "move": [3, 4, 1], "events": ["removed"], "decision": true, "choice": 1, "normal": 4, "hard": 1, "why": "again strike the rearmost spool to shrink their attackers"}
+{"n": 4, "player": 1, "human": false, "throw": 2, "options": 2, "move": [24, 26, 1], "events": []}
+{"n": 5, "player": 0, "human": true, "throw": 1, "options": 9, "move": [5, 6, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 4, "hard": 2, "why": "keep peeling spools from the back so my rear group stays unthreatened"}
+{"n": 6, "player": 1, "human": false, "throw": 1, "options": 6, "move": [8, 9, 1], "events": ["removed"]}
+{"n": 7, "player": 0, "human": true, "throw": 2, "options": 3, "move": [7, 9, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "hit back the rearmost spool; nothing behind 9 can reach it"}
+{"n": 8, "player": 1, "human": false, "throw": 3, "options": 5, "move": [14, 17, 1], "events": ["removed"]}
+{"n": 9, "player": 0, "human": true, "throw": 4, "options": 4, "move": [6, 10, 1], "events": ["removed"], "decision": true, "choice": 2, "normal": 2, "hard": 3, "why": "strike rearmost spool at 10, landing where nothing can hit me"}
+{"n": 10, "player": 1, "human": false, "throw": 3, "options": 4, "move": [16, 19, 1], "events": ["removed"]}
+{"n": 11, "player": 0, "human": true, "throw": 4, "options": 5, "move": [13, 17, 1], "events": ["removed"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "strike 17; it's 5 past spool 12 so out of reach, and 13 leaves 12's range"}
+{"n": 12, "player": 1, "human": false, "throw": 2, "options": 4, "move": [12, 14, 1], "events": []}
+{"n": 13, "player": 0, "human": true, "throw": 1, "options": 5, "move": [17, 18, 1], "events": ["removed"], "decision": true, "choice": 5, "normal": 5, "hard": 5, "why": "free capture; 17 was already exposed to spool 14, 18 is no worse"}
+{"n": 14, "player": 1, "human": false, "throw": 4, "options": 3, "move": [14, 18, 1], "events": ["removed"]}
+{"n": 15, "player": 0, "human": true, "throw": 4, "options": 5, "move": [15, 19, 1], "events": ["removed"], "decision": true, "choice": 5, "normal": 5, "hard": 5, "why": "capture worth the 25% risk of a 1 from spool 18"}
+{"n": 16, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 17, "player": 0, "human": true, "throw": 1, "options": 4, "move": [11, 12, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "19 is exposed either way; bring 11 up toward striking range of spool 18"}
+{"n": 18, "player": 1, "human": false, "throw": 2, "options": 2, "move": [28, 30, 1], "events": []}
+{"n": 19, "player": 0, "human": true, "throw": 3, "options": 5, "move": [12, 15, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "safe square 15 aims a 3 at spool 18"}
+{"n": 20, "player": 1, "human": false, "throw": 2, "options": 1, "move": [18, 20, 1], "events": []}
+{"n": 21, "player": 0, "human": true, "throw": 2, "options": 5, "move": [15, 17, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "add a second shot at spool 20 (3 from 17, 1 from 19); no spool behind to punish"}
+{"n": 22, "player": 1, "human": false, "throw": 3, "options": 1, "move": [20, 23, 1], "events": []}
+{"n": 23, "player": 0, "human": true, "throw": 4, "options": 6, "move": [19, 23, 1], "events": ["removed"], "decision": true, "choice": 6, "normal": 6, "hard": 6, "why": "strike their last runner; then only the piece on 30 remains"}
+{"n": 24, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 25, "player": 0, "human": true, "throw": 2, "options": 5, "move": [23, 25, 1], "events": [], "decision": true, "choice": 5, "normal": 1, "hard": 1, "why": "spool on safe 30 can't be hit; just advance toward bearing off"}
+{"n": 26, "player": 1, "human": false, "throw": 1, "options": 1, "move": [30, 31, 1], "events": ["off", "win"]}
+{"event": "end", "winner": 0, "human_won": true, "throws": 26, "decisions": 13, "off": [0, 1]}

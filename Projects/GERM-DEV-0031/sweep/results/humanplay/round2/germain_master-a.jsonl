@@ -1,0 +1,233 @@
+{"event": "new", "set": "germain_master", "seat": 1, "ai": "hard", "seed": 205}
+{"n": 1, "player": 0, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 2, "player": 1, "human": true, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 3, "player": 0, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 4, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop a second piece; struck pieces near start lose little"}
+{"n": 5, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 6, "player": 1, "human": true, "throw": 3, "options": 2, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike the lead cone, sets it back 4"}
+{"n": 7, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": []}
+{"n": 8, "player": 1, "human": true, "throw": 1, "options": 2, "move": [4, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "5 is hit by 3/4/5 only, 4 is hit by the common 2"}
+{"n": 9, "player": 0, "human": false, "throw": 1, "options": 1, "move": [2, 3, 1], "events": []}
+{"n": 10, "player": 1, "human": true, "throw": 3, "options": 2, "move": [0, 3, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "enter while striking; early losses are cheap"}
+{"n": 11, "player": 0, "human": false, "throw": 1, "options": 1, "move": [1, 2, 1], "events": []}
+{"n": 12, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "clear the last cone off the board, all cones must re-enter"}
+{"n": 13, "player": 0, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": ["hit:0"]}
+{"n": 14, "player": 1, "human": true, "throw": 2, "options": 2, "move": [5, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "get the lead piece out of the entry zone, only a 4 from 3 hits 7"}
+{"n": 15, "player": 0, "human": false, "throw": 5, "options": 2, "move": [0, 5, 1], "events": []}
+{"n": 16, "player": 1, "human": true, "throw": 3, "options": 3, "move": [2, 5, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "strike the cone on 5, which threatened my 7 with a 2"}
+{"n": 17, "player": 0, "human": false, "throw": 4, "options": 2, "move": [3, 7, 1], "events": ["hit:0"]}
+{"n": 18, "player": 1, "human": true, "throw": 3, "options": 2, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "stay behind the cone on 7 to hunt it with a 2; moving to 8 is hit by a 1"}
+{"n": 19, "player": 0, "human": false, "throw": 2, "options": 2, "move": [7, 9, 1], "events": []}
+{"n": 20, "player": 1, "human": true, "throw": 1, "options": 3, "move": [5, 6, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "get out of entry range and sit 3 behind the cone"}
+{"n": 21, "player": 0, "human": false, "throw": 3, "options": 2, "move": [0, 3, 1], "events": ["hit:0"]}
+{"n": 22, "player": 1, "human": true, "throw": 1, "options": 2, "move": [6, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "7 is safer from the cone on 3 and threatens 9 with a 2"}
+{"n": 23, "player": 0, "human": false, "throw": 1, "options": 3, "move": [9, 10, 1], "events": []}
+{"n": 24, "player": 1, "human": true, "throw": 2, "options": 2, "move": [7, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "9 is out of reach of every cone and sits right behind the one on 10"}
+{"n": 25, "player": 0, "human": false, "throw": 3, "options": 2, "move": [3, 6, 1], "events": []}
+{"n": 26, "player": 1, "human": true, "throw": 1, "options": 2, "move": [9, 10, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike the lead cone on 10, sending it all the way off"}
+{"n": 27, "player": 0, "human": false, "throw": 2, "options": 2, "move": [6, 8, 1], "events": []}
+{"n": 28, "player": 1, "human": true, "throw": 2, "options": 2, "move": [10, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "10 is hit by the cone's 2; at 12 only a 4 hits"}
+{"n": 29, "player": 0, "human": false, "throw": 2, "options": 2, "move": [8, 10, 1], "events": []}
+{"n": 30, "player": 1, "human": true, "throw": 1, "options": 2, "move": [12, 13, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "3 away from the cone is less likely than 2 away"}
+{"n": 31, "player": 0, "human": false, "throw": 2, "options": 2, "move": [10, 12, 1], "events": []}
+{"n": 32, "player": 1, "human": true, "throw": 3, "options": 2, "move": [13, 16, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "past 15 a strike only sends me to 15, and 16 needs a rare 4"}
+{"n": 33, "player": 0, "human": false, "throw": 3, "options": 2, "move": [12, 15, 1], "events": []}
+{"n": 34, "player": 1, "human": true, "throw": 4, "options": 2, "move": [16, 20, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "use the rare 4 for distance; 20 needs a 5 to hit"}
+{"n": 35, "player": 0, "human": false, "throw": 3, "options": 2, "move": [15, 18, 1], "events": []}
+{"n": 36, "player": 1, "human": true, "throw": 5, "options": 2, "move": [20, 25, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "escape the cone's 2-shot and land next to the good house"}
+{"n": 37, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": []}
+{"n": 38, "player": 1, "human": true, "throw": 4, "options": 1, "move": [0, 4, 1], "events": []}
+{"n": 39, "player": 0, "human": false, "throw": 1, "options": 2, "move": [18, 19, 1], "events": []}
+{"n": 40, "player": 1, "human": true, "throw": 3, "options": 2, "move": [4, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "7 is beyond reach of the cone on 1 and of entries"}
+{"n": 41, "player": 0, "human": false, "throw": 2, "options": 3, "move": [19, 21, 1], "events": []}
+{"n": 42, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "develop another piece; losing a piece on 2 costs only 2 squares"}
+{"n": 43, "player": 0, "human": false, "throw": 1, "options": 2, "move": [21, 22, 1], "events": []}
+{"n": 44, "player": 1, "human": true, "throw": 1, "options": 4, "move": [25, 26, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "the 1 I was waiting for; reach the good house before the cone on 22 hits 25 with a 3"}
+{"n": 45, "player": 0, "human": false, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 46, "player": 1, "human": true, "throw": 3, "options": 3, "move": [26, 29, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "29 bears off on a 2, the commonest throw, and the cone can't reach it yet"}
+{"n": 47, "player": 0, "human": false, "throw": 2, "options": 3, "move": [22, 24, 1], "events": []}
+{"n": 48, "player": 1, "human": true, "throw": 2, "options": 3, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "bank the first piece"}
+{"n": 49, "player": 0, "human": false, "throw": 2, "options": 3, "move": [24, 26, 1], "events": []}
+{"n": 50, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop with a free strike; 7 is already safe"}
+{"n": 51, "player": 0, "human": false, "throw": 1, "options": 2, "move": [1, 2, 1], "events": ["hit:0"]}
+{"n": 52, "player": 1, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "enter behind the cone on 2 where only a cone entering on 1 can hit me"}
+{"n": 53, "player": 0, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 54, "player": 1, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike and develop; leaves cones with nothing on the board but the 28 runner"}
+{"n": 55, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 56, "player": 1, "human": true, "throw": 3, "options": 3, "move": [2, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 3, "why": "move off 2, which the cone on 1 hits with a 1; 5 needs rare throws"}
+{"n": 57, "player": 0, "human": false, "throw": 3, "options": 3, "move": [28, 31, 1], "events": ["off"]}
+{"n": 58, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "clear the board of cones again; they can only hit via entry squares"}
+{"n": 59, "player": 0, "human": false, "throw": 1, "options": 1, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 60, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "entering is cheap even if hit; keeps options open"}
+{"n": 61, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 62, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike the cone on 2 that threatens my 5 with a 3"}
+{"n": 63, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 64, "player": 1, "human": true, "throw": 1, "options": 3, "move": [5, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "step 5 out of the cone's 3-shot; 6 only falls to 4s and 5s"}
+{"n": 65, "player": 0, "human": false, "throw": 5, "options": 3, "move": [1, 6, 1], "events": ["hit:0"]}
+{"n": 66, "player": 1, "human": true, "throw": 4, "options": 2, "move": [7, 11, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "run 7 away from the cone right behind it"}
+{"n": 67, "player": 0, "human": false, "throw": 4, "options": 2, "move": [6, 10, 1], "events": []}
+{"n": 68, "player": 1, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "moving 11 to 12 walks into the cone's 2; enter instead"}
+{"n": 69, "player": 0, "human": false, "throw": 2, "options": 2, "move": [2, 4, 1], "events": []}
+{"n": 70, "player": 1, "human": true, "throw": 3, "options": 3, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike swings 4 squares; the 11 piece faces only a 25% shot"}
+{"n": 71, "player": 0, "human": false, "throw": 1, "options": 2, "move": [10, 11, 1], "events": ["hit:0"]}
+{"n": 72, "player": 1, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop; only cheap pieces are at risk"}
+{"n": 73, "player": 0, "human": false, "throw": 2, "options": 2, "move": [11, 13, 1], "events": []}
+{"n": 74, "player": 1, "human": true, "throw": 2, "options": 3, "move": [4, 6, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "leave the entry zone and start chasing the cone on 13"}
+{"n": 75, "player": 0, "human": false, "throw": 3, "options": 2, "move": [13, 16, 1], "events": []}
+{"n": 76, "player": 1, "human": true, "throw": 1, "options": 2, "move": [6, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "1 to 2 would sit on the commonest entry throw"}
+{"n": 77, "player": 0, "human": false, "throw": 3, "options": 2, "move": [16, 19, 1], "events": []}
+{"n": 78, "player": 1, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "get another piece on; the cone runner is out of reach anyway"}
+{"n": 79, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 80, "player": 1, "human": true, "throw": 1, "options": 2, "move": [1, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike back on 2"}
+{"n": 81, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 82, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "the square-2 brawl continues; striking is free"}
+{"n": 83, "player": 0, "human": false, "throw": 3, "options": 2, "move": [19, 22, 1], "events": []}
+{"n": 84, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "more pieces on board; any loss is only a square or two"}
+{"n": 85, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 86, "player": 1, "human": true, "throw": 3, "options": 3, "move": [7, 10, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "advance the lead piece to a fully safe square; the others would step in front of the cone"}
+{"n": 87, "player": 0, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 88, "player": 1, "human": true, "throw": 4, "options": 2, "move": [10, 14, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "entering on 4 sits right in front of two cones; push the safe runner instead"}
+{"n": 89, "player": 0, "human": false, "throw": 5, "options": 3, "move": [2, 7, 1], "events": []}
+{"n": 90, "player": 1, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "enter with a strike; 14 is safe where it is"}
+{"n": 91, "player": 0, "human": false, "throw": 3, "options": 3, "move": [7, 10, 1], "events": []}
+{"n": 92, "player": 1, "human": true, "throw": 2, "options": 3, "move": [14, 16, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "16 is out of the cone's reach and past 15, so a later strike costs little"}
+{"n": 93, "player": 0, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 94, "player": 1, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "trade blows on square 1 again; 16 is already safe"}
+{"n": 95, "player": 0, "human": false, "throw": 5, "options": 2, "move": [10, 15, 1], "events": []}
+{"n": 96, "player": 1, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "moving 16 to 18 is no safer; a strike past 15 costs little, so develop"}
+{"n": 97, "player": 0, "human": false, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 98, "player": 1, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike back on 2"}
+{"n": 99, "player": 0, "human": false, "throw": 3, "options": 3, "move": [22, 25, 1], "events": []}
+{"n": 100, "player": 1, "human": true, "throw": 3, "options": 4, "move": [16, 19, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 3, "why": "escape the cone's 1-shot and close in on the cone stuck on 25"}
+{"n": 101, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 102, "player": 1, "human": true, "throw": 2, "options": 3, "move": [19, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "set up to hunt the cone stuck on 25; 21 is out of the 15-cone's reach"}
+{"n": 103, "player": 0, "human": false, "throw": 5, "options": 3, "move": [15, 20, 1], "events": []}
+{"n": 104, "player": 1, "human": true, "throw": 2, "options": 3, "move": [21, 23, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 1, "why": "same risk as staying, but 23 hits the stuck cone on 25 with a 2"}
+{"n": 105, "player": 0, "human": false, "throw": 4, "options": 3, "move": [2, 6, 1], "events": []}
+{"n": 106, "player": 1, "human": true, "throw": 1, "options": 2, "move": [23, 24, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "24 drops my risk from the 20-cone to a 4 and still hits 25 with a 1"}
+{"n": 107, "player": 0, "human": false, "throw": 3, "options": 3, "move": [20, 23, 1], "events": []}
+{"n": 108, "player": 1, "human": true, "throw": 1, "options": 2, "move": [24, 25, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike the stuck cone back to 15"}
+{"n": 109, "player": 0, "human": false, "throw": 1, "options": 4, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 110, "player": 1, "human": true, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 111, "player": 0, "human": false, "throw": 2, "options": 4, "move": [23, 25, 1], "events": ["hit:14"]}
+{"n": 112, "player": 1, "human": true, "throw": 3, "options": 3, "move": [2, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "cones have none waiting, so 5 is only hit by a 4 and it eyes the cone on 6; 14 keeps hunting 15"}
+{"n": 113, "player": 0, "human": false, "throw": 3, "options": 3, "move": [15, 18, 1], "events": []}
+{"n": 114, "player": 1, "human": true, "throw": 4, "options": 3, "move": [14, 18, 1], "events": ["hit:15"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "use the 4 to advance and knock the cone back to 15"}
+{"n": 115, "player": 0, "human": false, "throw": 1, "options": 4, "move": [25, 26, 1], "events": []}
+{"n": 116, "player": 1, "human": true, "throw": 1, "options": 3, "move": [5, 6, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike the cone on 6, the bigger setback, and 6 is beyond entry range"}
+{"n": 117, "player": 0, "human": false, "throw": 1, "options": 3, "move": [15, 16, 1], "events": []}
+{"n": 118, "player": 1, "human": true, "throw": 2, "options": 3, "move": [18, 20, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 2, "why": "18 is hit by the cone's 2; 20 only by a 4"}
+{"n": 119, "player": 0, "human": false, "throw": 2, "options": 4, "move": [26, 28, 1], "events": []}
+{"n": 120, "player": 1, "human": true, "throw": 2, "options": 3, "move": [20, 22, 1], "events": [], "decision": true, "choice": 3, "normal": 2, "hard": 3, "why": "22 is beyond the 16-cone's reach entirely"}
+{"n": 121, "player": 0, "human": false, "throw": 1, "options": 3, "move": [28, 29, 1], "events": []}
+{"n": 122, "player": 1, "human": true, "throw": 2, "options": 3, "move": [22, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 2, "why": "from 24 the commonest throw (2) reaches the good house"}
+{"n": 123, "player": 0, "human": false, "throw": 1, "options": 3, "move": [29, 30, 1], "events": []}
+{"n": 124, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "enter with a strike; keep 24 on its 2-to-the-good-house spot"}
+{"n": 125, "player": 0, "human": false, "throw": 3, "options": 2, "move": [16, 19, 1], "events": []}
+{"n": 126, "player": 1, "human": true, "throw": 2, "options": 4, "move": [24, 26, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "reach the good house"}
+{"n": 127, "player": 0, "human": false, "throw": 1, "options": 3, "move": [30, 31, 1], "events": ["off"]}
+{"n": 128, "player": 1, "human": true, "throw": 1, "options": 3, "move": [6, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "harmless step; avoid the water and the busy entry square 2"}
+{"n": 129, "player": 0, "human": false, "throw": 3, "options": 2, "move": [19, 22, 1], "events": []}
+{"n": 130, "player": 1, "human": true, "throw": 3, "options": 4, "move": [26, 29, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "29 exits on a 2 and the cone on 22 must stop at 26 first"}
+{"n": 131, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 132, "player": 1, "human": true, "throw": 5, "options": 2, "move": [7, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "spend the big throw on the board piece, which stays safe at 12"}
+{"n": 133, "player": 0, "human": false, "throw": 2, "options": 3, "move": [22, 24, 1], "events": []}
+{"n": 134, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "enter with a strike; keep 29 waiting on the likely 2"}
+{"n": 135, "player": 0, "human": false, "throw": 2, "options": 2, "move": [24, 26, 1], "events": []}
+{"n": 136, "player": 1, "human": true, "throw": 2, "options": 4, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "bear off before the cone on 26 can hit 29 with a 3"}
+{"n": 137, "player": 0, "human": false, "throw": 3, "options": 2, "move": [26, 29, 1], "events": []}
+{"n": 138, "player": 1, "human": true, "throw": 2, "options": 3, "move": [12, 14, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "safe progress; don't add a target on the busiest entry square"}
+{"n": 139, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 140, "player": 1, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "need both home pieces in; a hit on 2 costs only 2 squares"}
+{"n": 141, "player": 0, "human": false, "throw": 3, "options": 2, "move": [0, 3, 1], "events": []}
+{"n": 142, "player": 1, "human": true, "throw": 2, "options": 2, "move": [14, 16, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "2 to 4 lands in front of two cones; advance the safe piece"}
+{"n": 143, "player": 0, "human": false, "throw": 2, "options": 2, "move": [29, 31, 1], "events": ["off"]}
+{"n": 144, "player": 1, "human": true, "throw": 3, "options": 3, "move": [0, 3, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "I'm behind in the race 3-2, need every strike; gets my last piece in too"}
+{"n": 145, "player": 0, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 146, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike and sit behind the cone on 2 to hunt it"}
+{"n": 147, "player": 0, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 148, "player": 1, "human": true, "throw": 1, "options": 3, "move": [3, 4, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike again; both cones back off the board"}
+{"n": 149, "player": 0, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": []}
+{"n": 150, "player": 1, "human": true, "throw": 2, "options": 3, "move": [1, 3, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike the cone that threatened my 4; cones can only hit back via entry"}
+{"n": 151, "player": 0, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 152, "player": 1, "human": true, "throw": 3, "options": 3, "move": [4, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "pull the 4 out of the 2-shot; if something is hit, let it be the cheaper 3"}
+{"n": 153, "player": 0, "human": false, "throw": 1, "options": 2, "move": [2, 3, 1], "events": ["hit:0"]}
+{"n": 154, "player": 1, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "re-enter right behind the cone on 3 to keep hunting it"}
+{"n": 155, "player": 0, "human": false, "throw": 5, "options": 2, "move": [0, 5, 1], "events": []}
+{"n": 156, "player": 1, "human": true, "throw": 1, "options": 3, "move": [2, 3, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike; moving 7 to 8 barely lowers its risk"}
+{"n": 157, "player": 0, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": []}
+{"n": 158, "player": 1, "human": true, "throw": 2, "options": 3, "move": [3, 5, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike the cone on 5, which also removes the 2-shot at my 7"}
+{"n": 159, "player": 0, "human": false, "throw": 3, "options": 2, "move": [0, 3, 1], "events": []}
+{"n": 160, "player": 1, "human": true, "throw": 4, "options": 3, "move": [5, 9, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "5 is the piece in the cone's 2-shot; 9 is out of reach"}
+{"n": 161, "player": 0, "human": false, "throw": 1, "options": 2, "move": [3, 4, 1], "events": []}
+{"n": 162, "player": 1, "human": true, "throw": 2, "options": 2, "move": [9, 11, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "take 9 out of the cone's 5-shot and free the square for my 7"}
+{"n": 163, "player": 0, "human": false, "throw": 2, "options": 2, "move": [4, 6, 1], "events": []}
+{"n": 164, "player": 1, "human": true, "throw": 3, "options": 3, "move": [7, 10, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "7 sits in the cone's 1-shot; 10 only falls to a 4"}
+{"n": 165, "player": 0, "human": false, "throw": 2, "options": 2, "move": [6, 8, 1], "events": []}
+{"n": 166, "player": 1, "human": true, "throw": 1, "options": 2, "move": [11, 12, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "move 11 from the cone's 3-shot to its rare 4-shot"}
+{"n": 167, "player": 0, "human": false, "throw": 3, "options": 2, "move": [1, 4, 1], "events": []}
+{"n": 168, "player": 1, "human": true, "throw": 2, "options": 2, "move": [12, 14, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "take 12 out of reach; 10 has to stay where it is"}
+{"n": 169, "player": 0, "human": false, "throw": 3, "options": 2, "move": [4, 7, 1], "events": []}
+{"n": 170, "player": 1, "human": true, "throw": 3, "options": 3, "move": [10, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "10 is hit by 2s and 3s from two cones; 13 only by a 5"}
+{"n": 171, "player": 0, "human": false, "throw": 3, "options": 2, "move": [8, 11, 1], "events": []}
+{"n": 172, "player": 1, "human": true, "throw": 2, "options": 2, "move": [13, 15, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "13 sits in the cone's 2-shot; moving it cuts the total risk the most"}
+{"n": 173, "player": 0, "human": false, "throw": 1, "options": 2, "move": [11, 12, 1], "events": []}
+{"n": 174, "player": 1, "human": true, "throw": 3, "options": 3, "move": [14, 17, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "clear the 2-shot square; leaves only 3/4/5 hits"}
+{"n": 175, "player": 0, "human": false, "throw": 3, "options": 2, "move": [12, 15, 1], "events": ["hit:0"]}
+{"n": 176, "player": 1, "human": true, "throw": 2, "options": 3, "move": [17, 19, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 1, "why": "move the piece in the cone's 2-shot; entering can wait since no cone can hit the start"}
+{"n": 177, "player": 0, "human": false, "throw": 2, "options": 2, "move": [7, 9, 1], "events": []}
+{"n": 178, "player": 1, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "free, safe entry; moving 16 to 17 walks into a 2-shot"}
+{"n": 179, "player": 0, "human": false, "throw": 3, "options": 2, "move": [9, 12, 1], "events": []}
+{"n": 180, "player": 1, "human": true, "throw": 3, "options": 2, "move": [19, 22, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "put the 19 piece beyond any cone's reach"}
+{"n": 181, "player": 0, "human": false, "throw": 2, "options": 2, "move": [12, 14, 1], "events": []}
+{"n": 182, "player": 1, "human": true, "throw": 5, "options": 2, "move": [16, 21, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "16 is under 1- and 2-shots; the 5 carries it clear to 21"}
+{"n": 183, "player": 0, "human": false, "throw": 2, "options": 2, "move": [15, 17, 1], "events": []}
+{"n": 184, "player": 1, "human": true, "throw": 2, "options": 3, "move": [22, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "24 is out of reach and a 2 then lands on the good house"}
+{"n": 185, "player": 0, "human": false, "throw": 2, "options": 2, "move": [17, 19, 1], "events": []}
+{"n": 186, "player": 1, "human": true, "throw": 3, "options": 1, "move": [1, 4, 1], "events": []}
+{"n": 187, "player": 0, "human": false, "throw": 1, "options": 2, "move": [14, 15, 1], "events": []}
+{"n": 188, "player": 1, "human": true, "throw": 2, "options": 3, "move": [21, 23, 1], "events": [], "decision": true, "choice": 2, "normal": 3, "hard": 3, "why": "21 is in the 19-cone's 2-shot; moving it leaves only 4/5 hits"}
+{"n": 189, "player": 0, "human": false, "throw": 1, "options": 2, "move": [19, 20, 1], "events": []}
+{"n": 190, "player": 1, "human": true, "throw": 1, "options": 2, "move": [4, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "25 would need a 1 to go on; keep 24 on its 2 and spend the 1 at the back"}
+{"n": 191, "player": 0, "human": false, "throw": 3, "options": 2, "move": [20, 23, 1], "events": ["hit:14"]}
+{"n": 192, "player": 1, "human": true, "throw": 3, "options": 2, "move": [5, 8, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep 14 behind the cone on 15 to hunt it; move the safe back piece"}
+{"n": 193, "player": 0, "human": false, "throw": 1, "options": 2, "move": [15, 16, 1], "events": []}
+{"n": 194, "player": 1, "human": true, "throw": 2, "options": 3, "move": [24, 26, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 2, "why": "reach the good house; the strike on 16 would only cost the cone one square"}
+{"n": 195, "player": 0, "human": false, "throw": 3, "options": 2, "move": [23, 26, 1], "events": ["hit:15"]}
+{"n": 196, "player": 1, "human": true, "throw": 5, "options": 3, "move": [8, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "line up 13/14/15 behind the cone on 16: any 1, 2 or 3 hits it"}
+{"n": 197, "player": 0, "human": false, "throw": 3, "options": 2, "move": [16, 19, 1], "events": []}
+{"n": 198, "player": 1, "human": true, "throw": 3, "options": 3, "move": [14, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 3, "why": "all my pieces are behind the cones so safe; 17 gives a 2-shot at 19 with 15 backing up on a 4"}
+{"n": 199, "player": 0, "human": false, "throw": 1, "options": 2, "move": [19, 20, 1], "events": []}
+{"n": 200, "player": 1, "human": true, "throw": 1, "options": 3, "move": [17, 18, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "keep a hunter 2 behind the cone, the likeliest throw"}
+{"n": 201, "player": 0, "human": false, "throw": 1, "options": 2, "move": [20, 21, 1], "events": []}
+{"n": 202, "player": 1, "human": true, "throw": 2, "options": 2, "move": [15, 17, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "two hunters at 17/18 cover more throws than one at 20"}
+{"n": 203, "player": 0, "human": false, "throw": 3, "options": 2, "move": [21, 24, 1], "events": []}
+{"n": 204, "player": 1, "human": true, "throw": 3, "options": 3, "move": [18, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "21 gets a 3-shot at the cone on 24, which is jammed behind its own piece on 26"}
+{"n": 205, "player": 0, "human": false, "throw": 4, "options": 1, "move": [26, 30, 1], "events": []}
+{"n": 206, "player": 1, "human": true, "throw": 1, "options": 3, "move": [21, 22, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "22 turns my shot at the cone on 24 into a 2, the likeliest throw"}
+{"n": 207, "player": 0, "human": false, "throw": 5, "options": 0}
+{"n": 208, "player": 1, "human": true, "throw": 3, "options": 3, "move": [17, 20, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "add a second hunter (4-shot) on the cone at 24; keep 22's 2-shot"}
+{"n": 209, "player": 0, "human": false, "throw": 3, "options": 0}
+{"n": 210, "player": 1, "human": true, "throw": 3, "options": 3, "move": [20, 23, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "hunters on 22 and 23: a 1 or 2 now hits the cone on 24"}
+{"n": 211, "player": 0, "human": false, "throw": 1, "options": 2, "move": [30, 31, 1], "events": ["off"]}
+{"n": 212, "player": 1, "human": true, "throw": 1, "options": 2, "move": [23, 24, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "must hit the cone's last piece back to 15"}
+{"n": 213, "player": 0, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 214, "player": 1, "human": true, "throw": 2, "options": 2, "move": [24, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "hitting a cone on 17 only sends it to 15; better to race my lead piece to the good house"}
+{"n": 215, "player": 0, "human": false, "throw": 1, "options": 1, "move": [17, 18, 1], "events": []}
+{"n": 216, "player": 1, "human": true, "throw": 3, "options": 3, "move": [26, 29, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 2, "why": "29 exits on the common 2 and frees 26 for my next piece"}
+{"n": 217, "player": 0, "human": false, "throw": 3, "options": 1, "move": [18, 21, 1], "events": []}
+{"n": 218, "player": 1, "human": true, "throw": 3, "options": 2, "move": [22, 25, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 1, "why": "22 is in the cone's 1-shot; 25 only falls to a 4"}
+{"n": 219, "player": 0, "human": false, "throw": 3, "options": 1, "move": [21, 24, 1], "events": []}
+{"n": 220, "player": 1, "human": true, "throw": 2, "options": 2, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "bear off; nothing else matters as much"}
+{"n": 221, "player": 0, "human": false, "throw": 2, "options": 1, "move": [24, 26, 1], "events": []}
+{"n": 222, "player": 1, "human": true, "throw": 2, "options": 1, "move": [13, 15, 1], "events": []}
+{"n": 223, "player": 0, "human": false, "throw": 3, "options": 1, "move": [26, 29, 1], "events": []}
+{"n": 224, "player": 1, "human": true, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 225, "player": 0, "human": false, "throw": 3, "options": 0}
+{"n": 226, "player": 1, "human": true, "throw": 3, "options": 1, "move": [17, 20, 1], "events": []}
+{"n": 227, "player": 0, "human": false, "throw": 3, "options": 0}
+{"n": 228, "player": 1, "human": true, "throw": 2, "options": 1, "move": [20, 22, 1], "events": []}
+{"n": 229, "player": 0, "human": false, "throw": 3, "options": 0}
+{"n": 230, "player": 1, "human": true, "throw": 1, "options": 2, "move": [25, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "from 26 a 3 strikes the last cone on 29"}
+{"n": 231, "player": 0, "human": false, "throw": 2, "options": 1, "move": [29, 31, 1], "events": ["off", "win"]}
+{"event": "end", "winner": 0, "human_won": false, "throws": 231, "decisions": 107, "off": [5, 3]}

@@ -1,0 +1,188 @@
+{"event": "new", "set": "germain_master", "seat": 0, "ai": "hard", "seed": 103}
+{"n": 1, "player": 0, "human": true, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 2, "player": 1, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": []}
+{"n": 3, "player": 0, "human": true, "throw": 2, "options": 2, "move": [1, 3, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike the spool"}
+{"n": 4, "player": 1, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": ["hit:0"]}
+{"n": 5, "player": 0, "human": true, "throw": 3, "options": 1, "move": [0, 3, 1], "events": ["hit:0"]}
+{"n": 6, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 7, "player": 0, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop a second piece; early hits cost little"}
+{"n": 8, "player": 1, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 9, "player": 0, "human": true, "throw": 3, "options": 2, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike"}
+{"n": 10, "player": 1, "human": false, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 11, "player": 0, "human": true, "throw": 2, "options": 3, "move": [3, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 3, "why": "pieces on 4,5 only hit by 3/4/5 throws, less exposure"}
+{"n": 12, "player": 1, "human": false, "throw": 4, "options": 2, "move": [0, 4, 1], "events": ["hit:0"]}
+{"n": 13, "player": 0, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike while entering"}
+{"n": 14, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 15, "player": 0, "human": true, "throw": 1, "options": 2, "move": [1, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike"}
+{"n": 16, "player": 1, "human": false, "throw": 1, "options": 2, "move": [4, 5, 1], "events": ["hit:0"]}
+{"n": 17, "player": 0, "human": true, "throw": 3, "options": 2, "move": [2, 5, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike, clears board"}
+{"n": 18, "player": 1, "human": false, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 19, "player": 0, "human": true, "throw": 2, "options": 2, "move": [5, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "7 is out of reach of spool on 1 and of entries"}
+{"n": 20, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 21, "player": 0, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike cheaply; my risk is low on square 2"}
+{"n": 22, "player": 1, "human": false, "throw": 5, "options": 2, "move": [1, 6, 1], "events": []}
+{"n": 23, "player": 0, "human": true, "throw": 3, "options": 3, "move": [7, 10, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "get the advanced piece out of 1-throw range"}
+{"n": 24, "player": 1, "human": false, "throw": 1, "options": 2, "move": [6, 7, 1], "events": []}
+{"n": 25, "player": 0, "human": true, "throw": 2, "options": 2, "move": [10, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "lead piece out of 3-throw range"}
+{"n": 26, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 27, "player": 0, "human": true, "throw": 3, "options": 2, "move": [12, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "15 is unreachable for spools"}
+{"n": 28, "player": 1, "human": false, "throw": 1, "options": 3, "move": [7, 8, 1], "events": []}
+{"n": 29, "player": 0, "human": true, "throw": 3, "options": 2, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "develop; lead piece is safe anyway"}
+{"n": 30, "player": 1, "human": false, "throw": 2, "options": 2, "move": [8, 10, 1], "events": []}
+{"n": 31, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 3, "hard": 3, "why": "enter behind the spool to threaten it"}
+{"n": 32, "player": 1, "human": false, "throw": 1, "options": 3, "move": [2, 3, 1], "events": ["hit:0"]}
+{"n": 33, "player": 0, "human": true, "throw": 4, "options": 3, "move": [15, 19, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "lead piece fully safe, keep 1 behind spool to strike"}
+{"n": 34, "player": 1, "human": false, "throw": 2, "options": 3, "move": [3, 5, 1], "events": []}
+{"n": 35, "player": 0, "human": true, "throw": 1, "options": 2, "move": [19, 20, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "square 1 less exposed than 2"}
+{"n": 36, "player": 1, "human": false, "throw": 2, "options": 3, "move": [5, 7, 1], "events": []}
+{"n": 37, "player": 0, "human": true, "throw": 5, "options": 3, "move": [1, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "6 is unreachable and sits right behind two spools"}
+{"n": 38, "player": 1, "human": false, "throw": 3, "options": 2, "move": [10, 13, 1], "events": []}
+{"n": 39, "player": 0, "human": true, "throw": 1, "options": 3, "move": [6, 7, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike, and 7 is out of entry range"}
+{"n": 40, "player": 1, "human": false, "throw": 1, "options": 2, "move": [13, 14, 1], "events": []}
+{"n": 41, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "develop cheaply"}
+{"n": 42, "player": 1, "human": false, "throw": 2, "options": 2, "move": [14, 16, 1], "events": []}
+{"n": 43, "player": 0, "human": true, "throw": 2, "options": 4, "move": [20, 22, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "lead piece out of reach, toward 26"}
+{"n": 44, "player": 1, "human": false, "throw": 2, "options": 2, "move": [16, 18, 1], "events": []}
+{"n": 45, "player": 0, "human": true, "throw": 2, "options": 4, "move": [22, 24, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "24 out of reach and 2 away from 26 (most likely throw)"}
+{"n": 46, "player": 1, "human": false, "throw": 3, "options": 2, "move": [18, 21, 1], "events": []}
+{"n": 47, "player": 0, "human": true, "throw": 3, "options": 3, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "get another piece on; low cost if hit"}
+{"n": 48, "player": 1, "human": false, "throw": 3, "options": 2, "move": [21, 24, 1], "events": ["hit:15"]}
+{"n": 49, "player": 0, "human": true, "throw": 3, "options": 4, "move": [3, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 3, "why": "move out of entry range"}
+{"n": 50, "player": 1, "human": false, "throw": 2, "options": 2, "move": [24, 26, 1], "events": []}
+{"n": 51, "player": 0, "human": true, "throw": 5, "options": 4, "move": [15, 20, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 2, "why": "big safe advance of lead piece"}
+{"n": 52, "player": 1, "human": false, "throw": 3, "options": 2, "move": [26, 29, 1], "events": []}
+{"n": 53, "player": 0, "human": true, "throw": 5, "options": 4, "move": [20, 25, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 2, "why": "approach 26; nothing behind can hit it"}
+{"n": 54, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 55, "player": 0, "human": true, "throw": 3, "options": 3, "move": [6, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe square, away from spool on 1"}
+{"n": 56, "player": 1, "human": false, "throw": 3, "options": 2, "move": [1, 4, 1], "events": []}
+{"n": 57, "player": 0, "human": true, "throw": 3, "options": 3, "move": [7, 10, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "escape the 3-throw from spool on 4"}
+{"n": 58, "player": 1, "human": false, "throw": 1, "options": 3, "move": [29, 30, 1], "events": []}
+{"n": 59, "player": 0, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "enter behind spool on 4 to threaten it with a 2"}
+{"n": 60, "player": 1, "human": false, "throw": 3, "options": 2, "move": [4, 7, 1], "events": []}
+{"n": 61, "player": 0, "human": true, "throw": 1, "options": 4, "move": [25, 26, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "reach the good house; then 4 strikes spool on 30"}
+{"n": 62, "player": 1, "human": false, "throw": 2, "options": 2, "move": [7, 9, 1], "events": ["hit:0"]}
+{"n": 63, "player": 0, "human": true, "throw": 1, "options": 4, "move": [2, 3, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "3 is less likely entry than 2; keep 10 where only a 1 hits"}
+{"n": 64, "player": 1, "human": false, "throw": 1, "options": 3, "move": [9, 10, 1], "events": ["hit:0"]}
+{"n": 65, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop; avoid water"}
+{"n": 66, "player": 1, "human": false, "throw": 2, "options": 2, "move": [10, 12, 1], "events": []}
+{"n": 67, "player": 0, "human": true, "throw": 3, "options": 3, "move": [26, 29, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "29 bears off on a 2, the commonest throw"}
+{"n": 68, "player": 1, "human": false, "throw": 4, "options": 2, "move": [12, 16, 1], "events": []}
+{"n": 69, "player": 0, "human": true, "throw": 2, "options": 3, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "bear off first piece"}
+{"n": 70, "player": 1, "human": false, "throw": 2, "options": 2, "move": [16, 18, 1], "events": []}
+{"n": 71, "player": 0, "human": true, "throw": 1, "options": 2, "move": [3, 4, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "4 is a rare entry throw"}
+{"n": 72, "player": 1, "human": false, "throw": 3, "options": 2, "move": [18, 21, 1], "events": []}
+{"n": 73, "player": 0, "human": true, "throw": 4, "options": 2, "move": [4, 8, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "8 is beyond entry range"}
+{"n": 74, "player": 1, "human": false, "throw": 1, "options": 3, "move": [30, 31, 1], "events": ["off"]}
+{"n": 75, "player": 0, "human": true, "throw": 3, "options": 3, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "keep developing pieces"}
+{"n": 76, "player": 1, "human": false, "throw": 2, "options": 2, "move": [21, 23, 1], "events": []}
+{"n": 77, "player": 0, "human": true, "throw": 2, "options": 3, "move": [3, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 3, "why": "5 rarely hit by entry"}
+{"n": 78, "player": 1, "human": false, "throw": 2, "options": 2, "move": [23, 25, 1], "events": []}
+{"n": 79, "player": 0, "human": true, "throw": 1, "options": 3, "move": [5, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "5 -> 6 escapes entry range"}
+{"n": 80, "player": 1, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": []}
+{"n": 81, "player": 0, "human": true, "throw": 1, "options": 3, "move": [6, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 3, "why": "dodge the 3-throw from spool on 3"}
+{"n": 82, "player": 1, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 83, "player": 0, "human": true, "throw": 2, "options": 3, "move": [7, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 3, "hard": 3, "why": "lower exposure"}
+{"n": 84, "player": 1, "human": false, "throw": 2, "options": 2, "move": [3, 5, 1], "events": []}
+{"n": 85, "player": 0, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike on entry"}
+{"n": 86, "player": 1, "human": false, "throw": 5, "options": 1, "move": [5, 10, 1], "events": []}
+{"n": 87, "player": 0, "human": true, "throw": 2, "options": 4, "move": [8, 10, 1], "events": ["hit:0"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "strike the spool on 10"}
+{"n": 88, "player": 1, "human": false, "throw": 1, "options": 2, "move": [25, 26, 1], "events": []}
+{"n": 89, "player": 0, "human": true, "throw": 2, "options": 4, "move": [10, 12, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 3, "why": "safe progress; avoid adding exposed pieces"}
+{"n": 90, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 91, "player": 0, "human": true, "throw": 3, "options": 3, "move": [12, 15, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "reach 15, nothing behind can catch it"}
+{"n": 92, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 93, "player": 0, "human": true, "throw": 2, "options": 3, "move": [9, 11, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe progress, wait to enter until spool moves past"}
+{"n": 94, "player": 1, "human": false, "throw": 2, "options": 3, "move": [28, 30, 1], "events": []}
+{"n": 95, "player": 0, "human": true, "throw": 3, "options": 3, "move": [15, 18, 1], "events": [], "decision": true, "choice": 3, "normal": 2, "hard": 2, "why": "safe advance toward 26"}
+{"n": 96, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 97, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike while entering, sit behind spool on 2"}
+{"n": 98, "player": 1, "human": false, "throw": 5, "options": 2, "move": [2, 7, 1], "events": []}
+{"n": 99, "player": 0, "human": true, "throw": 2, "options": 4, "move": [11, 13, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "out of reach of spool on 7"}
+{"n": 100, "player": 1, "human": false, "throw": 3, "options": 2, "move": [7, 10, 1], "events": []}
+{"n": 101, "player": 0, "human": true, "throw": 2, "options": 4, "move": [13, 15, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "reduce threat from spool on 10 to a 5"}
+{"n": 102, "player": 1, "human": false, "throw": 5, "options": 2, "move": [10, 15, 1], "events": ["hit:0"]}
+{"n": 103, "player": 0, "human": true, "throw": 1, "options": 2, "move": [18, 19, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "spool on 15 now needs a 4"}
+{"n": 104, "player": 1, "human": false, "throw": 2, "options": 2, "move": [15, 17, 1], "events": []}
+{"n": 105, "player": 0, "human": true, "throw": 1, "options": 2, "move": [19, 20, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 1, "why": "3 is less likely than 2"}
+{"n": 106, "player": 1, "human": false, "throw": 1, "options": 3, "move": [30, 31, 1], "events": ["off"]}
+{"n": 107, "player": 0, "human": true, "throw": 1, "options": 2, "move": [20, 21, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep stepping out of likely range"}
+{"n": 108, "player": 1, "human": false, "throw": 2, "options": 2, "move": [17, 19, 1], "events": []}
+{"n": 109, "player": 0, "human": true, "throw": 3, "options": 3, "move": [21, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "escape the 2-throw; 24 needs only 2 to reach 26"}
+{"n": 110, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 111, "player": 0, "human": true, "throw": 2, "options": 2, "move": [24, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "reach good house"}
+{"n": 112, "player": 1, "human": false, "throw": 3, "options": 3, "move": [19, 22, 1], "events": []}
+{"n": 113, "player": 0, "human": true, "throw": 3, "options": 2, "move": [26, 29, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "29 is safe past 26 and leaves on a 2"}
+{"n": 114, "player": 1, "human": false, "throw": 1, "options": 2, "move": [1, 2, 1], "events": []}
+{"n": 115, "player": 0, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "enter behind the spool; keep 29 for the likelier 2"}
+{"n": 116, "player": 1, "human": false, "throw": 2, "options": 2, "move": [22, 24, 1], "events": []}
+{"n": 117, "player": 0, "human": true, "throw": 2, "options": 3, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "bearing off beats a cheap strike"}
+{"n": 118, "player": 1, "human": false, "throw": 2, "options": 2, "move": [24, 26, 1], "events": []}
+{"n": 119, "player": 0, "human": true, "throw": 1, "options": 1, "move": [1, 2, 1], "events": ["hit:0"]}
+{"n": 120, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 121, "player": 0, "human": true, "throw": 2, "options": 1, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 122, "player": 1, "human": false, "throw": 3, "options": 2, "move": [26, 29, 1], "events": []}
+{"n": 123, "player": 0, "human": true, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 124, "player": 1, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": []}
+{"n": 125, "player": 0, "human": true, "throw": 2, "options": 2, "move": [4, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "out of entry range, same hit odds from spool"}
+{"n": 126, "player": 1, "human": false, "throw": 3, "options": 1, "move": [3, 6, 1], "events": ["hit:0"]}
+{"n": 127, "player": 0, "human": true, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 128, "player": 1, "human": false, "throw": 3, "options": 2, "move": [6, 9, 1], "events": []}
+{"n": 129, "player": 0, "human": true, "throw": 1, "options": 1, "move": [1, 2, 1], "events": []}
+{"n": 130, "player": 1, "human": false, "throw": 3, "options": 2, "move": [9, 12, 1], "events": []}
+{"n": 131, "player": 0, "human": true, "throw": 3, "options": 2, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "I'm behind; need pieces on board, hits on low squares are cheap"}
+{"n": 132, "player": 1, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": []}
+{"n": 133, "player": 0, "human": true, "throw": 2, "options": 2, "move": [3, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "leave spool only 1 or 4 to hit"}
+{"n": 134, "player": 1, "human": false, "throw": 5, "options": 2, "move": [12, 17, 1], "events": []}
+{"n": 135, "player": 0, "human": true, "throw": 3, "options": 2, "move": [5, 8, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "8 out of reach"}
+{"n": 136, "player": 1, "human": false, "throw": 2, "options": 3, "move": [29, 31, 1], "events": ["off"]}
+{"n": 137, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike and enter last piece"}
+{"n": 138, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 139, "player": 0, "human": true, "throw": 4, "options": 3, "move": [8, 12, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "everything stays safe; 1 sits behind spool"}
+{"n": 140, "player": 1, "human": false, "throw": 3, "options": 2, "move": [17, 20, 1], "events": []}
+{"n": 141, "player": 0, "human": true, "throw": 3, "options": 3, "move": [12, 15, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "safe advance"}
+{"n": 142, "player": 1, "human": false, "throw": 2, "options": 2, "move": [20, 22, 1], "events": []}
+{"n": 143, "player": 0, "human": true, "throw": 1, "options": 2, "move": [1, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike; I'm behind in the race"}
+{"n": 144, "player": 1, "human": false, "throw": 1, "options": 2, "move": [22, 23, 1], "events": []}
+{"n": 145, "player": 0, "human": true, "throw": 2, "options": 2, "move": [2, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "4 rarely hit by entry"}
+{"n": 146, "player": 1, "human": false, "throw": 3, "options": 2, "move": [23, 26, 1], "events": []}
+{"n": 147, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "get last piece on"}
+{"n": 148, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 149, "player": 0, "human": true, "throw": 3, "options": 3, "move": [4, 7, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "7 out of spool's reach"}
+{"n": 150, "player": 1, "human": false, "throw": 1, "options": 2, "move": [1, 2, 1], "events": []}
+{"n": 151, "player": 0, "human": true, "throw": 1, "options": 3, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "no spools waiting so square 1 is safe; threatens spool on 2"}
+{"n": 152, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 153, "player": 0, "human": true, "throw": 2, "options": 3, "move": [7, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "remove the 5-throw threat"}
+{"n": 154, "player": 1, "human": false, "throw": 1, "options": 2, "move": [28, 29, 1], "events": []}
+{"n": 155, "player": 0, "human": true, "throw": 4, "options": 3, "move": [15, 19, 1], "events": [], "decision": true, "choice": 3, "normal": 2, "hard": 2, "why": "advance leader, keep 1 as hunter"}
+{"n": 156, "player": 1, "human": false, "throw": 3, "options": 1, "move": [2, 5, 1], "events": []}
+{"n": 157, "player": 0, "human": true, "throw": 3, "options": 3, "move": [1, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "close in behind spool to hit with a 1"}
+{"n": 158, "player": 1, "human": false, "throw": 3, "options": 1, "move": [5, 8, 1], "events": []}
+{"n": 159, "player": 0, "human": true, "throw": 3, "options": 3, "move": [9, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "9 was a 1 away from the spool"}
+{"n": 160, "player": 1, "human": false, "throw": 3, "options": 1, "move": [8, 11, 1], "events": []}
+{"n": 161, "player": 0, "human": true, "throw": 1, "options": 3, "move": [4, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "keep 12 where only a 1 hits; edge hunter closer"}
+{"n": 162, "player": 1, "human": false, "throw": 2, "options": 2, "move": [29, 31, 1], "events": ["off"]}
+{"n": 163, "player": 0, "human": true, "throw": 3, "options": 3, "move": [5, 8, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "computer has one piece left; must hunt it from behind"}
+{"n": 164, "player": 1, "human": false, "throw": 5, "options": 1, "move": [11, 16, 1], "events": []}
+{"n": 165, "player": 0, "human": true, "throw": 3, "options": 3, "move": [12, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 3, "hard": 3, "why": "net of hunters at 15 and 19 covering where the spool lands"}
+{"n": 166, "player": 1, "human": false, "throw": 1, "options": 1, "move": [16, 17, 1], "events": []}
+{"n": 167, "player": 0, "human": true, "throw": 2, "options": 3, "move": [15, 17, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "every setback for their last piece counts"}
+{"n": 168, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": ["hit:15"]}
+{"n": 169, "player": 0, "human": true, "throw": 1, "options": 3, "move": [19, 20, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 2, "why": "spool needs a 3 instead of a 2; 15 and 20 cover its landing squares"}
+{"n": 170, "player": 1, "human": false, "throw": 3, "options": 1, "move": [17, 20, 1], "events": ["hit:14"]}
+{"n": 171, "player": 0, "human": true, "throw": 1, "options": 2, "move": [15, 16, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "keep hunters as close behind as possible"}
+{"n": 172, "player": 1, "human": false, "throw": 1, "options": 1, "move": [20, 21, 1], "events": []}
+{"n": 173, "player": 0, "human": true, "throw": 1, "options": 3, "move": [16, 17, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "chase the spool"}
+{"n": 174, "player": 1, "human": false, "throw": 2, "options": 1, "move": [21, 23, 1], "events": []}
+{"n": 175, "player": 0, "human": true, "throw": 3, "options": 2, "move": [17, 20, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "chase"}
+{"n": 176, "player": 1, "human": false, "throw": 2, "options": 1, "move": [23, 25, 1], "events": []}
+{"n": 177, "player": 0, "human": true, "throw": 1, "options": 3, "move": [20, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "creep up behind spool stuck on 25"}
+{"n": 178, "player": 1, "human": false, "throw": 1, "options": 1, "move": [25, 26, 1], "events": []}
+{"n": 179, "player": 0, "human": true, "throw": 2, "options": 3, "move": [21, 23, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "get close to 26 to hit it there or chase beyond"}
+{"n": 180, "player": 1, "human": false, "throw": 4, "options": 1, "move": [26, 30, 1], "events": []}
+{"n": 181, "player": 0, "human": true, "throw": 1, "options": 3, "move": [23, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "2 away from 26, the likeliest throw"}
+{"n": 182, "player": 1, "human": false, "throw": 3, "options": 0}
+{"n": 183, "player": 0, "human": true, "throw": 3, "options": 2, "move": [14, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "advance in case the game goes long"}
+{"n": 184, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 185, "player": 0, "human": true, "throw": 5, "options": 2, "move": [17, 22, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "second piece near 26"}
+{"n": 186, "player": 1, "human": false, "throw": 1, "options": 1, "move": [30, 31, 1], "events": ["off", "win"]}
+{"event": "end", "winner": 1, "human_won": false, "throws": 186, "decisions": 86, "off": [2, 5]}

@@ -132,7 +132,8 @@
     ] : [
       { s: 'E', rule: '5 pieces each.', note: 'Tutankhamun\'s box 585r, drawer unopened since burial: 5 red and 5 white pieces.' },
       { s: 'I', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. No extra throws.', note: 'The caption "playing five" (Old Kingdom). The sweep shows throw scoring and extra throws barely change the game.' },
-      { s: 'I', rule: 'Pieces start off the board and enter on the square equal to the throw.', note: 'An Old Kingdom caption has zbi, "send out (the piece)".' },
+      { s: 'I', rule: 'Pieces start off the board and enter on the square equal to the throw.', note: 'An Old Kingdom caption has zbi, "send out (the piece)".' }
+    ]).concat([
       { s: 'I', rule: 'Landing on a lone enemy piece strikes it. A struck piece that had passed 15 goes back to 15, or the nearest free square below; otherwise it goes off the board and enters again.', note: 'Captions: "I shall cause you to see it taken away" and "capturing (pieces) in senet". The Turin game text calls 15 the house of repeating life.' },
       { s: 'I', rule: 'Every piece must stop on 26, the good house, before going on.', note: '"I shall hold him back from the per-nefer" (Turin 1775).' },
       { s: 'I', rule: 'Landing on 27 (water) sends the piece back to 15, or the nearest free square below it.', note: 'The water mark and the drowning text.' },

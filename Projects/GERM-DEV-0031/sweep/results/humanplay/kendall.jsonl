@@ -1,0 +1,184 @@
+{"event": "new", "set": "kendall", "seat": 0, "ai": "hard", "seed": 105}
+{"n": 1, "player": 0, "human": true, "throw": 1, "options": 7, "move": [13, 14, 1], "events": ["swap"], "decision": true, "choice": 7, "normal": 1, "hard": 1, "why": "lead piece passes all spools, pushes their front piece back"}
+{"n": 2, "player": 0, "human": true, "throw": 3, "options": 5, "move": [7, 10, 1], "events": ["swap"], "decision": true, "choice": 4, "normal": 1, "hard": 3, "why": "form pair 10-11 and push spool back to 7"}
+{"n": 3, "player": 1, "human": false, "throw": 2, "options": 2, "move": [12, 14, 1], "events": ["swap"]}
+{"n": 4, "player": 0, "human": true, "throw": 4, "options": 2, "move": [12, 16, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep 9-10-11 block that traps spools behind"}
+{"n": 5, "player": 0, "human": true, "throw": 2, "options": 2, "move": [16, 18, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep the 9-10-11 block"}
+{"n": 6, "player": 1, "human": false, "throw": 5, "options": 2, "move": [13, 18, 1], "events": ["swap"]}
+{"n": 7, "player": 1, "human": false, "throw": 1, "options": 4, "move": [2, 3, 1], "events": ["swap"]}
+{"n": 8, "player": 1, "human": false, "throw": 1, "options": 3, "move": [14, 15, 1], "events": []}
+{"n": 9, "player": 1, "human": false, "throw": 5, "options": 2, "move": [15, 20, 1], "events": []}
+{"n": 10, "player": 1, "human": false, "throw": 1, "options": 3, "move": [18, 19, 1], "events": []}
+{"n": 11, "player": 1, "human": false, "throw": 5, "options": 2, "move": [19, 24, 1], "events": []}
+{"n": 12, "player": 1, "human": false, "throw": 5, "options": 1, "move": [20, 25, 1], "events": []}
+{"n": 13, "player": 1, "human": false, "throw": 4, "options": 2, "move": [24, 20, -1], "events": []}
+{"n": 14, "player": 1, "human": false, "throw": 3, "options": 1, "move": [20, 23, 1], "events": []}
+{"n": 15, "player": 0, "human": true, "throw": 1, "options": 2, "move": [13, 14, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "keep block intact, advance runner"}
+{"n": 16, "player": 0, "human": true, "throw": 3, "options": 3, "move": [14, 17, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "keep block, runner forward"}
+{"n": 17, "player": 1, "human": false, "throw": 1, "options": 3, "move": [23, 24, 1], "events": []}
+{"n": 18, "player": 1, "human": false, "throw": 2, "options": 2, "move": [24, 26, 1], "events": []}
+{"n": 19, "player": 0, "human": true, "throw": 2, "options": 3, "move": [17, 19, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "keep block, runner forward"}
+{"n": 20, "player": 1, "human": false, "throw": 2, "options": 2, "move": [3, 5, 1], "events": ["swap"]}
+{"n": 21, "player": 0, "human": true, "throw": 3, "options": 4, "move": [19, 22, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 4, "why": "keep block, runner toward 26"}
+{"n": 22, "player": 1, "human": false, "throw": 3, "options": 1, "move": [26, 29, 1], "events": []}
+{"n": 23, "player": 0, "human": true, "throw": 2, "options": 3, "move": [22, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "keep block, set up a 2 (most likely throw) to 26"}
+{"n": 24, "player": 1, "human": false, "throw": 2, "options": 1, "move": [29, 31, 1], "events": ["off"]}
+{"n": 25, "player": 0, "human": true, "throw": 1, "options": 2, "move": [24, 25, 1], "events": ["swap"], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "get ahead of spool, keep block"}
+{"n": 26, "player": 0, "human": true, "throw": 3, "options": 3, "move": [9, 12, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "rear piece jumps forward, 10-11-12 stays a block"}
+{"n": 27, "player": 1, "human": false, "throw": 1, "options": 2, "move": [8, 9, 1], "events": []}
+{"n": 28, "player": 1, "human": false, "throw": 5, "options": 1, "move": [24, 19, -1], "events": []}
+{"n": 29, "player": 1, "human": false, "throw": 3, "options": 2, "move": [19, 22, 1], "events": []}
+{"n": 30, "player": 0, "human": true, "throw": 3, "options": 3, "move": [10, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "leapfrog: 11-12-13 stays a block"}
+{"n": 31, "player": 1, "human": false, "throw": 2, "options": 2, "move": [6, 8, 1], "events": []}
+{"n": 32, "player": 0, "human": true, "throw": 1, "options": 2, "move": [25, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "reach 26 exactly"}
+{"n": 33, "player": 0, "human": true, "throw": 2, "options": 3, "move": [26, 28, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "28 exits on a 3, far likelier than 5 from 26; keep block"}
+{"n": 34, "player": 1, "human": false, "throw": 3, "options": 2, "move": [22, 25, 1], "events": []}
+{"n": 35, "player": 0, "human": true, "throw": 3, "options": 5, "move": [28, 31, 1], "events": ["off"], "decision": true, "choice": 5, "normal": 5, "hard": 5, "why": "bear off"}
+{"n": 36, "player": 1, "human": false, "throw": 3, "options": 1, "move": [7, 10, 1], "events": []}
+{"n": 37, "player": 0, "human": true, "throw": 2, "options": 2, "move": [13, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep 11-12 as a safe pair; 15 only hittable by a 5"}
+{"n": 38, "player": 1, "human": false, "throw": 2, "options": 2, "move": [4, 6, 1], "events": []}
+{"n": 39, "player": 0, "human": true, "throw": 3, "options": 3, "move": [15, 18, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "runner out of reach of spool block"}
+{"n": 40, "player": 1, "human": false, "throw": 1, "options": 2, "move": [25, 26, 1], "events": []}
+{"n": 41, "player": 1, "human": false, "throw": 1, "options": 2, "move": [6, 7, 1], "events": []}
+{"n": 42, "player": 1, "human": false, "throw": 1, "options": 2, "move": [5, 6, 1], "events": []}
+{"n": 43, "player": 1, "human": false, "throw": 1, "options": 1, "move": [26, 27, 1], "events": ["water:15"]}
+{"n": 44, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 45, "player": 0, "human": true, "throw": 3, "options": 5, "move": [18, 21, 1], "events": [], "decision": true, "choice": 5, "normal": 5, "hard": 1, "why": "escape spool at 17 (needs a 4 now instead of a 1)"}
+{"n": 46, "player": 1, "human": false, "throw": 1, "options": 1, "move": [17, 18, 1], "events": []}
+{"n": 47, "player": 1, "human": false, "throw": 3, "options": 2, "move": [18, 21, 1], "events": ["swap"]}
+{"n": 48, "player": 0, "human": true, "throw": 3, "options": 5, "move": [18, 21, 1], "events": ["swap"], "decision": true, "choice": 5, "normal": 1, "hard": 5, "why": "swap back ahead of spool"}
+{"n": 49, "player": 1, "human": false, "throw": 4, "options": 3, "move": [18, 22, 1], "events": []}
+{"n": 50, "player": 1, "human": false, "throw": 2, "options": 1, "move": [22, 24, 1], "events": []}
+{"n": 51, "player": 0, "human": true, "throw": 3, "options": 5, "move": [21, 24, 1], "events": ["swap"], "decision": true, "choice": 5, "normal": 1, "hard": 1, "why": "leapfrog spool again, 2 from 26"}
+{"n": 52, "player": 1, "human": false, "throw": 3, "options": 2, "move": [21, 24, 1], "events": ["swap"]}
+{"n": 53, "player": 0, "human": true, "throw": 2, "options": 5, "move": [21, 23, 1], "events": [], "decision": true, "choice": 5, "normal": 3, "hard": 5, "why": "close in on 26, 1 would swap past spool"}
+{"n": 54, "player": 1, "human": false, "throw": 4, "options": 2, "move": [10, 14, 1], "events": []}
+{"n": 55, "player": 1, "human": false, "throw": 3, "options": 2, "move": [14, 17, 1], "events": []}
+{"n": 56, "player": 0, "human": true, "throw": 1, "options": 3, "move": [23, 24, 1], "events": ["swap"], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "get ahead of spool, 2 from 26"}
+{"n": 57, "player": 0, "human": true, "throw": 1, "options": 3, "move": [3, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "tempo move; 24 is safer than 25 vs spool on 23"}
+{"n": 58, "player": 0, "human": true, "throw": 3, "options": 3, "move": [2, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep 11-12 pair; rear 4-5 pair"}
+{"n": 59, "player": 1, "human": false, "throw": 4, "options": 3, "move": [17, 21, 1], "events": []}
+{"n": 60, "player": 1, "human": false, "throw": 2, "options": 2, "move": [8, 10, 1], "events": []}
+{"n": 61, "player": 0, "human": true, "throw": 3, "options": 3, "move": [5, 8, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "advance rear, keep front pair"}
+{"n": 62, "player": 1, "human": false, "throw": 1, "options": 3, "move": [21, 22, 1], "events": []}
+{"n": 63, "player": 1, "human": false, "throw": 3, "options": 3, "move": [23, 26, 1], "events": []}
+{"n": 64, "player": 0, "human": true, "throw": 1, "options": 4, "move": [24, 25, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 1, "why": "less exposed to spool on 22; threatens 26"}
+{"n": 65, "player": 0, "human": true, "throw": 2, "options": 3, "move": [1, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep pair; 3-4 pair at rear"}
+{"n": 66, "player": 1, "human": false, "throw": 4, "options": 3, "move": [26, 30, 1], "events": []}
+{"n": 67, "player": 1, "human": false, "throw": 3, "options": 3, "move": [30, 31, 1], "events": ["off"]}
+{"n": 68, "player": 0, "human": true, "throw": 2, "options": 3, "move": [3, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep pair 11-12, rear pair 4-5"}
+{"n": 69, "player": 1, "human": false, "throw": 2, "options": 2, "move": [22, 24, 1], "events": []}
+{"n": 70, "player": 0, "human": true, "throw": 1, "options": 2, "move": [25, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "reach 26"}
+{"n": 71, "player": 0, "human": true, "throw": 2, "options": 3, "move": [26, 28, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "safe on 28, exits on 3; spool on 24 could hit 26 with a 2"}
+{"n": 72, "player": 1, "human": false, "throw": 3, "options": 1, "move": [10, 13, 1], "events": []}
+{"n": 73, "player": 0, "human": true, "throw": 5, "options": 5, "move": [8, 13, 1], "events": ["swap"], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "swap to 13, builds 11-12-13 block and sends spool back"}
+{"n": 74, "player": 0, "human": true, "throw": 4, "options": 3, "move": [11, 15, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep 12-13 pair, 15 out of spool reach, can refill block with 14"}
+{"n": 75, "player": 0, "human": true, "throw": 5, "options": 3, "move": [15, 20, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "keep pair, runner forward"}
+{"n": 76, "player": 0, "human": true, "throw": 1, "options": 3, "move": [28, 29, 1], "events": [], "decision": true, "choice": 3, "normal": 2, "hard": 2, "why": "29 exits on a 2, the commonest throw"}
+{"n": 77, "player": 0, "human": true, "throw": 2, "options": 4, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "bear off"}
+{"n": 78, "player": 1, "human": false, "throw": 4, "options": 2, "move": [6, 10, 1], "events": []}
+{"n": 79, "player": 1, "human": false, "throw": 1, "options": 2, "move": [24, 25, 1], "events": []}
+{"n": 80, "player": 1, "human": false, "throw": 1, "options": 2, "move": [25, 26, 1], "events": []}
+{"n": 81, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 82, "player": 0, "human": true, "throw": 1, "options": 3, "move": [20, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "runner forward"}
+{"n": 83, "player": 0, "human": true, "throw": 1, "options": 3, "move": [21, 22, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "runner forward, keep pair"}
+{"n": 84, "player": 0, "human": true, "throw": 2, "options": 4, "move": [22, 24, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "24 then 2 to 26"}
+{"n": 85, "player": 1, "human": false, "throw": 5, "options": 2, "move": [10, 15, 1], "events": []}
+{"n": 86, "player": 1, "human": false, "throw": 3, "options": 4, "move": [28, 31, 1], "events": ["off"]}
+{"n": 87, "player": 0, "human": true, "throw": 1, "options": 3, "move": [5, 6, 1], "events": [], "decision": true, "choice": 1, "normal": 3, "hard": 3, "why": "tempo; keep 24 on a 2 to 26 and pair intact"}
+{"n": 88, "player": 0, "human": true, "throw": 2, "options": 3, "move": [24, 26, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "reach 26"}
+{"n": 89, "player": 1, "human": false, "throw": 2, "options": 3, "move": [15, 17, 1], "events": []}
+{"n": 90, "player": 0, "human": true, "throw": 2, "options": 3, "move": [26, 28, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 1, "why": "toward exit, keep pair"}
+{"n": 91, "player": 1, "human": false, "throw": 4, "options": 2, "move": [17, 21, 1], "events": []}
+{"n": 92, "player": 1, "human": false, "throw": 1, "options": 2, "move": [21, 22, 1], "events": []}
+{"n": 93, "player": 1, "human": false, "throw": 4, "options": 2, "move": [22, 26, 1], "events": []}
+{"n": 94, "player": 1, "human": false, "throw": 1, "options": 2, "move": [9, 10, 1], "events": []}
+{"n": 95, "player": 1, "human": false, "throw": 1, "options": 3, "move": [10, 11, 1], "events": []}
+{"n": 96, "player": 1, "human": false, "throw": 1, "options": 2, "move": [8, 9, 1], "events": []}
+{"n": 97, "player": 1, "human": false, "throw": 1, "options": 3, "move": [7, 8, 1], "events": []}
+{"n": 98, "player": 1, "human": false, "throw": 2, "options": 2, "move": [8, 10, 1], "events": []}
+{"n": 99, "player": 0, "human": true, "throw": 1, "options": 4, "move": [28, 29, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 1, "why": "29 exits on a 2"}
+{"n": 100, "player": 0, "human": true, "throw": 1, "options": 4, "move": [29, 30, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 1, "why": "30 leaves on any throw"}
+{"n": 101, "player": 0, "human": true, "throw": 3, "options": 4, "move": [4, 7, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 4, "why": "30 can leave on any later throw; use the 3 to advance the back piece"}
+{"n": 102, "player": 1, "human": false, "throw": 2, "options": 1, "move": [26, 28, 1], "events": []}
+{"n": 103, "player": 0, "human": true, "throw": 2, "options": 4, "move": [30, 31, 1], "events": ["off"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "spool on 28 could strike 30 with a 2; bank it"}
+{"n": 104, "player": 1, "human": false, "throw": 3, "options": 2, "move": [28, 31, 1], "events": ["off"]}
+{"n": 105, "player": 0, "human": true, "throw": 4, "options": 2, "move": [12, 16, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "leave 13 exposed to 2/3/4 rather than 12 to 1/2/3"}
+{"n": 106, "player": 0, "human": true, "throw": 2, "options": 3, "move": [13, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "make safe pair 15-16"}
+{"n": 107, "player": 1, "human": false, "throw": 3, "options": 3, "move": [9, 12, 1], "events": []}
+{"n": 108, "player": 0, "human": true, "throw": 2, "options": 4, "move": [7, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "keep front pair; rear pieces safe since no spool behind"}
+{"n": 109, "player": 1, "human": false, "throw": 5, "options": 1, "move": [12, 17, 1], "events": []}
+{"n": 110, "player": 1, "human": false, "throw": 2, "options": 3, "move": [17, 19, 1], "events": []}
+{"n": 111, "player": 0, "human": true, "throw": 2, "options": 3, "move": [6, 8, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep 15-16 pair safe"}
+{"n": 112, "player": 1, "human": false, "throw": 4, "options": 2, "move": [19, 23, 1], "events": []}
+{"n": 113, "player": 1, "human": false, "throw": 3, "options": 3, "move": [23, 26, 1], "events": []}
+{"n": 114, "player": 0, "human": true, "throw": 1, "options": 1, "move": [16, 17, 1], "events": []}
+{"n": 115, "player": 0, "human": true, "throw": 2, "options": 1, "move": [17, 19, 1], "events": []}
+{"n": 116, "player": 1, "human": false, "throw": 2, "options": 3, "move": [10, 12, 1], "events": []}
+{"n": 117, "player": 0, "human": true, "throw": 2, "options": 3, "move": [15, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "move 15 out of reach of spools' 3 and 4"}
+{"n": 118, "player": 1, "human": false, "throw": 2, "options": 3, "move": [26, 28, 1], "events": []}
+{"n": 119, "player": 0, "human": true, "throw": 1, "options": 3, "move": [17, 18, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "pair 18-19"}
+{"n": 120, "player": 0, "human": true, "throw": 2, "options": 3, "move": [8, 10, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep front pair; rear catches up"}
+{"n": 121, "player": 1, "human": false, "throw": 3, "options": 3, "move": [28, 31, 1], "events": ["off"]}
+{"n": 122, "player": 0, "human": true, "throw": 3, "options": 3, "move": [10, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "behind in race; try to build a block in front of their last two"}
+{"n": 123, "player": 1, "human": false, "throw": 3, "options": 2, "move": [12, 15, 1], "events": []}
+{"n": 124, "player": 0, "human": true, "throw": 2, "options": 4, "move": [13, 15, 1], "events": ["swap"], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "knock their leader back behind my pieces"}
+{"n": 125, "player": 1, "human": false, "throw": 2, "options": 1, "move": [13, 15, 1], "events": ["swap"]}
+{"n": 126, "player": 0, "human": true, "throw": 2, "options": 4, "move": [13, 15, 1], "events": ["swap"], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "keep both spools behind my front group"}
+{"n": 127, "player": 1, "human": false, "throw": 1, "options": 2, "move": [11, 12, 1], "events": []}
+{"n": 128, "player": 1, "human": false, "throw": 2, "options": 2, "move": [12, 14, 1], "events": []}
+{"n": 129, "player": 0, "human": true, "throw": 3, "options": 3, "move": [9, 12, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "keep 18-19 pair, rear piece shadows spools for hits"}
+{"n": 130, "player": 1, "human": false, "throw": 1, "options": 1, "move": [14, 15, 1], "events": ["swap"]}
+{"n": 131, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 132, "player": 0, "human": true, "throw": 2, "options": 3, "move": [14, 16, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "threaten to swap onto 17 and form 17-18-19 block"}
+{"n": 133, "player": 1, "human": false, "throw": 1, "options": 1, "move": [13, 14, 1], "events": []}
+{"n": 134, "player": 1, "human": false, "throw": 3, "options": 1, "move": [17, 20, 1], "events": []}
+{"n": 135, "player": 0, "human": true, "throw": 2, "options": 3, "move": [18, 20, 1], "events": ["swap"], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "swap their leader back, keep pair 19-20"}
+{"n": 136, "player": 1, "human": false, "throw": 1, "options": 1, "move": [14, 15, 1], "events": []}
+{"n": 137, "player": 1, "human": false, "throw": 3, "options": 1, "move": [18, 21, 1], "events": []}
+{"n": 138, "player": 0, "human": true, "throw": 3, "options": 3, "move": [12, 15, 1], "events": ["swap"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "swap spool back to 12 and form 15-16 pair"}
+{"n": 139, "player": 1, "human": false, "throw": 2, "options": 2, "move": [21, 23, 1], "events": []}
+{"n": 140, "player": 0, "human": true, "throw": 2, "options": 4, "move": [16, 18, 1], "events": [], "decision": true, "choice": 2, "normal": 3, "hard": 3, "why": "form 18-19-20 block to trap spool on 12"}
+{"n": 141, "player": 1, "human": false, "throw": 1, "options": 2, "move": [23, 24, 1], "events": []}
+{"n": 142, "player": 1, "human": false, "throw": 3, "options": 1, "move": [12, 15, 1], "events": ["swap"]}
+{"n": 143, "player": 0, "human": true, "throw": 1, "options": 2, "move": [12, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "hold the block"}
+{"n": 144, "player": 0, "human": true, "throw": 4, "options": 4, "move": [13, 17, 1], "events": [], "decision": true, "choice": 1, "normal": 4, "hard": 4, "why": "four-block 17-20, spool on 15 trapped"}
+{"n": 145, "player": 0, "human": true, "throw": 3, "options": 3, "move": [20, 23, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "keep 17-18-19 block, threaten spool on 24"}
+{"n": 146, "player": 1, "human": false, "throw": 3, "options": 2, "move": [15, 12, -1], "events": []}
+{"n": 147, "player": 0, "human": true, "throw": 1, "options": 2, "move": [23, 24, 1], "events": ["swap"], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "swap past their leader, keep block"}
+{"n": 148, "player": 0, "human": true, "throw": 1, "options": 2, "move": [24, 25, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "keep the block; a swap here costs little"}
+{"n": 149, "player": 0, "human": true, "throw": 1, "options": 2, "move": [25, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "reach 26, keep block"}
+{"n": 150, "player": 0, "human": true, "throw": 3, "options": 4, "move": [26, 29, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "to 29 (exit on 2), out of reach, block stays"}
+{"n": 151, "player": 1, "human": false, "throw": 3, "options": 2, "move": [23, 26, 1], "events": []}
+{"n": 152, "player": 0, "human": true, "throw": 2, "options": 3, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "bear off, block stays"}
+{"n": 153, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 154, "player": 0, "human": true, "throw": 2, "options": 2, "move": [19, 21, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "17-18 pair stays safe; spool on 12 can't reach 21"}
+{"n": 155, "player": 1, "human": false, "throw": 3, "options": 2, "move": [28, 31, 1], "events": ["off"]}
+{"n": 156, "player": 0, "human": true, "throw": 4, "options": 2, "move": [21, 25, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep pair, runner to 25"}
+{"n": 157, "player": 0, "human": true, "throw": 1, "options": 2, "move": [25, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "reach 26"}
+{"n": 158, "player": 0, "human": true, "throw": 3, "options": 3, "move": [26, 29, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "29, exits on 2; keep pair"}
+{"n": 159, "player": 1, "human": false, "throw": 3, "options": 1, "move": [12, 15, 1], "events": []}
+{"n": 160, "player": 0, "human": true, "throw": 1, "options": 2, "move": [29, 30, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "30 leaves on anything; keep pair vs spool on 15"}
+{"n": 161, "player": 0, "human": true, "throw": 3, "options": 3, "move": [30, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "bank a piece, keep pair unhittable"}
+{"n": 162, "player": 1, "human": false, "throw": 3, "options": 1, "move": [15, 12, -1], "events": []}
+{"n": 163, "player": 0, "human": true, "throw": 5, "options": 2, "move": [17, 22, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "18 is 6 away from spool, out of reach"}
+{"n": 164, "player": 0, "human": true, "throw": 2, "options": 2, "move": [22, 24, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "24 enters 26 on a 2"}
+{"n": 165, "player": 1, "human": false, "throw": 3, "options": 1, "move": [12, 15, 1], "events": []}
+{"n": 166, "player": 0, "human": true, "throw": 4, "options": 1, "move": [18, 22, 1], "events": []}
+{"n": 167, "player": 0, "human": true, "throw": 2, "options": 1, "move": [24, 26, 1], "events": []}
+{"n": 168, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 169, "player": 0, "human": true, "throw": 5, "options": 1, "move": [26, 31, 1], "events": ["off"]}
+{"n": 170, "player": 0, "human": true, "throw": 3, "options": 1, "move": [22, 25, 1], "events": []}
+{"n": 171, "player": 1, "human": false, "throw": 3, "options": 1, "move": [17, 20, 1], "events": []}
+{"n": 172, "player": 0, "human": true, "throw": 3, "options": 1, "move": [25, 22, -1], "events": []}
+{"n": 173, "player": 1, "human": false, "throw": 1, "options": 1, "move": [20, 21, 1], "events": []}
+{"n": 174, "player": 1, "human": false, "throw": 3, "options": 1, "move": [21, 24, 1], "events": []}
+{"n": 175, "player": 0, "human": true, "throw": 2, "options": 1, "move": [22, 24, 1], "events": ["swap"]}
+{"n": 176, "player": 1, "human": false, "throw": 3, "options": 1, "move": [22, 25, 1], "events": []}
+{"n": 177, "player": 0, "human": true, "throw": 2, "options": 1, "move": [24, 26, 1], "events": []}
+{"n": 178, "player": 1, "human": false, "throw": 1, "options": 1, "move": [25, 26, 1], "events": ["swap"]}
+{"n": 179, "player": 1, "human": false, "throw": 3, "options": 1, "move": [26, 29, 1], "events": []}
+{"n": 180, "player": 0, "human": true, "throw": 1, "options": 1, "move": [25, 26, 1], "events": []}
+{"n": 181, "player": 0, "human": true, "throw": 2, "options": 1, "move": [26, 28, 1], "events": []}
+{"n": 182, "player": 1, "human": false, "throw": 2, "options": 1, "move": [29, 31, 1], "events": ["off", "win"]}
+{"event": "end", "winner": 1, "human_won": false, "throws": 182, "decisions": 76, "off": [6, 7]}

@@ -20,6 +20,8 @@ Python 3, standard library only. Run everything from this folder.
 | `stage2-candidates.md` | The Germain Rules: design, versions and test |
 | `stage3.py` | Stage 3: biased sticks, six a side, and a benchmark against an outside exact solution of Kendall's rules |
 | `stage3-results.md` | What stage 3 found |
+| `humanplay.py` | One game against the app's computer player, turn by turn, for an outside player (a person or an AI agent) |
+| `humanplay-results.md` | Agent play sessions, round 1: results, findings and rule text problems |
 | `test_parity.py`, `parity_dump.js` | The Python engine against the JavaScript engine, 3,000 positions |
 | `results/` | `manifest.json`, `session-NNN.csv`, `dryrun.json`, `sanity-latest.json`, `stage2.json`, `stage3-*.json` |
 

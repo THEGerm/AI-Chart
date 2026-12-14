@@ -275,6 +275,15 @@ Starts and seats alternate. The ± figures are 95% intervals. Results: `sweep/re
 
 **Reading.** The skill figures above are lower bounds: they measure the app's own players, which a near-perfect player beats two games in three. Game lengths are likely short for the same reason (152 throws for the app's player against 197 for near-perfect play under the solver's rules).
 
+### Stage 4: agent games, rule variants and a rollout player
+
+Three follow-ups to stage 3, none of which changes the engine or the rule sets in the app. Full tables and limits: `sweep/humanplay-results.md` and `sweep/stage4-results.md`, run 2026-12-13 and 2026-12-14.
+
+- **Agent games.** AI agents played 27 games against the hard player, three per two-player rule set, from the rule text alone, and won 14. They rated 23 of the 27 too long. They found a tactic the app's players never use on purpose: holding a square the opponent must use (square 1 in Piccione, the entry squares, square 26). Rule wordings they misread were corrected in the app. No human has played in any trial.
+- **Rule variants.** In the Germain Master versions most of the length, and most of the measured skill, comes from pieces being struck as they enter: with squares 1 to 5 safe, Master falls from 269 to 201 throws and hard's edge over normal from 66.8% to 54.5%. Contest shortens by 13% to 17% with no forced stop on 26 and no exact throw to bear off, at no cost in skill. Safe squares at the end make Master longer. Whether to adopt any of this is undecided.
+- **Rollout player.** A player that scores moves by short simulated continuations was not stronger than the hard player (24% to 59% against it by rule set; 48.5% under the benchmark's rules), so the lower-bound reading above stands.
+- **Six a side.** The 45.9% cones result for Old Kingdom Master did not repeat: five further seeds average about 49.3%.
+
 ### What the depictions add
 
 Every depiction of play we could trace is catalogued in `depictions.md`: 31 entries from Dynasty 3 to Dynasty 26, checked against Porter & Moss. Twenty-two scenes were read image by image; seven reported scenes do not exist where the secondary lists put them, one is a mislabel, and one (Kairer) has no free image. The findings, with confidence:

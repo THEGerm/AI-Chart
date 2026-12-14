@@ -1,0 +1,306 @@
+{
+  "project": "GERM-DEV-0031",
+  "stage": 4,
+  "finished_utc": "2026-12-14T05:04:25Z",
+  "max_throws": 3000,
+  "code_hash": "8e2908b12e1d",
+  "trial": "expert",
+  "seed": 52,
+  "rollouts": 24,
+  "depth": 40,
+  "results": {
+    "minimal|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 204,
+      "x_win": 0.51,
+      "ci95": 0.048990199019803955,
+      "throws_mean": 161.66
+    },
+    "minimal|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 160.36
+    },
+    "minimal|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 168.905
+    },
+    "kendall|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 214,
+      "x_win": 0.535,
+      "ci95": 0.04887980257734272,
+      "throws_mean": 210.675
+    },
+    "kendall|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 225.1
+    },
+    "kendall|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 203.515
+    },
+    "jequier|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 235,
+      "x_win": 0.5875,
+      "ci95": 0.048243853235412276,
+      "throws_mean": 267.265
+    },
+    "jequier|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 314.38
+    },
+    "jequier|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 244.995
+    },
+    "bell|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 174,
+      "x_win": 0.435,
+      "ci95": 0.04858418569864066,
+      "throws_mean": 47.47
+    },
+    "bell|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 53.08
+    },
+    "bell|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 45.095
+    },
+    "piccione|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 214,
+      "x_win": 0.535,
+      "ci95": 0.04887980257734272,
+      "throws_mean": 181.2825
+    },
+    "piccione|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 176.4
+    },
+    "piccione|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 182.27
+    },
+    "germain_contest|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 168,
+      "x_win": 0.42,
+      "ci95": 0.04836873370267202,
+      "throws_mean": 218.735
+    },
+    "germain_contest|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 248.94
+    },
+    "germain_contest|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 209.89
+    },
+    "germain_master|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 108,
+      "x_win": 0.27,
+      "ci95": 0.0435080268456293,
+      "throws_mean": 226.66
+    },
+    "germain_master|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 209.78
+    },
+    "germain_master|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 212.735
+    },
+    "germain_ok_contest|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 152,
+      "x_win": 0.38,
+      "ci95": 0.04756787151008546,
+      "throws_mean": 286.48
+    },
+    "germain_ok_contest|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 310.68
+    },
+    "germain_ok_contest|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 265.735
+    },
+    "germain_ok_master|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 96,
+      "x_win": 0.24,
+      "ci95": 0.04185414674796274,
+      "throws_mean": 323.115
+    },
+    "germain_ok_master|expert-expert": {
+      "x": "expert",
+      "y": "expert",
+      "pairs": 50,
+      "finished": 100,
+      "x_wins": 50,
+      "x_win": 0.5,
+      "ci95": 0.098,
+      "throws_mean": 303.74
+    },
+    "germain_ok_master|hard-hard": {
+      "x": "hard",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 200,
+      "x_win": 0.5,
+      "ci95": 0.049,
+      "throws_mean": 300.15
+    },
+    "k5|net-expert": {
+      "x": "net",
+      "y": "expert",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 264,
+      "x_win": 0.66,
+      "ci95": 0.04642345958672188,
+      "throws_mean": 175.885
+    },
+    "k5|expert-hard": {
+      "x": "expert",
+      "y": "hard",
+      "pairs": 200,
+      "finished": 400,
+      "x_wins": 194,
+      "x_win": 0.485,
+      "ci95": 0.04897794503651618,
+      "throws_mean": 167.3525
+    }
+  },
+  "okeefe": {
+    "commit": "a201e8dcb30be75f781cf188a6e14f23646312d7"
+  }
+}

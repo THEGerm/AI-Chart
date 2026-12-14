@@ -1,0 +1,49 @@
+{
+  "project": "GERM-DEV-0031",
+  "stage": 4,
+  "finished_utc": "2026-12-14T03:11:04Z",
+  "max_throws": 3000,
+  "code_hash": "8e2908b12e1d",
+  "trial": "six2",
+  "games": 2000,
+  "rule_set": "germain_ok_master",
+  "pieces": 6,
+  "by_seed": {
+    "52": {
+      "finished": 2000,
+      "cones": 917,
+      "first": 1023
+    },
+    "53": {
+      "finished": 2000,
+      "cones": 932,
+      "first": 970
+    },
+    "54": {
+      "finished": 2000,
+      "cones": 998,
+      "first": 1030
+    },
+    "55": {
+      "finished": 2000,
+      "cones": 988,
+      "first": 1006
+    },
+    "56": {
+      "finished": 2000,
+      "cones": 1008,
+      "first": 1020
+    },
+    "57": {
+      "finished": 2000,
+      "cones": 1001,
+      "first": 1007
+    }
+  },
+  "pooled": {
+    "finished": 12000,
+    "cones": 5844,
+    "cones_win": 0.487,
+    "ci95": 0.008943110801057984
+  }
+}

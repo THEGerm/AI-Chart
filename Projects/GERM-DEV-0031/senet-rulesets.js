@@ -15,6 +15,7 @@
     { s: 'E', rule: 'Marked squares near the end: 26 nfr (good), 27 water or X, 28 three, 29 two. Square 15 is often marked, and 30 from Dynasty 19.', note: 'Tutankhamun\'s ebony box (Carter 345) shows 15 and 26 to 29 marked and 30 plain. The Turin game text calls 15 the house of repeating life.' },
     { s: 'E', rule: 'Two players, cones against spools.', note: 'Tomb scenes show two players; Book of the Dead 17 shows the dead playing an unseen opponent.' },
     { s: 'E', rule: 'The lot is four two-sided throwsticks.', note: 'Hesy-Re shows 4 sticks with the board. Tutankhamun\'s boxes held pairs of sticks and pairs of knucklebones.' },
+    { s: 'I', rule: 'One piece to a square. A piece may never land on a square held by its own side.', note: 'Boards and tomb scenes show one piece on a square.' },
     { s: 'I', rule: 'The aim is to pass the opponent and take your pieces off the end.', note: 'Captions: "passing is mine" (Pepiankh, Dynasty 6); "I shall take my draughtsmen so that I may find my house" (Turin 1775).' }
   ];
 
@@ -28,11 +29,11 @@
     evidence: BOARD.concat([
       { s: 'E', rule: '5 pieces each.', note: 'Tutankhamun\'s box 585r, drawer unopened since burial: 5 red and 5 white pieces, "undoubtedly a complete set" (Carter\'s card).' },
       { s: 'X', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. No extra throws.', note: 'No text gives throw values.' },
-      { s: 'X', rule: 'Pieces start off the board and enter on the square equal to the throw.' },
+      { s: 'X', rule: 'Pieces start off the board and enter on the square equal to the throw. If that square is occupied, no piece can enter on that throw.' },
       { s: 'X', rule: 'A piece may not land on any occupied square, and nothing is captured.', note: 'The simplest rule. Captions cut against it: "I shall cause you to see it taken away" (Pepiankh) and "capturing (pieces) in senet".' },
       { s: 'I', rule: 'Every piece must stop on 26, the good house, before going on.', note: 'From the nfr mark and "I shall hold him back from the per-nefer" (Turin 1775).' },
       { s: 'I', rule: 'Landing on 27 (water) sends the piece back to 15, the ankh square, or the nearest free square below it.' },
-      { s: 'I', rule: 'From 28 a piece leaves on an exact 3, from 29 on a 2, from 30 on a 1, and from 26 on a 5.', note: 'Reads the "three" and "two" marks as the throw still needed.' },
+      { s: 'I', rule: 'A piece leaves the board from 26 on a 5, from 28 on a 3, from 29 on a 2 and from 30 on a 1, by the exact throw only. A smaller throw moves it on within 26 to 30 as usual: from 26, a 1 lands on the water, and a 2, 3 or 4 lands on 28, 29 or 30.', note: 'Reads the "three" and "two" marks as the throw still needed.' },
       { s: 'X', rule: 'First to bear off all 5 pieces wins.' }
     ])
   };
@@ -48,11 +49,11 @@
       { s: 'I', rule: '7 pieces each, alternating on squares 1 to 14.', note: '7 a side is the Old Kingdom count (Hesy-Re) and "my seven" in Turin 1775; New Kingdom sets have 5. Old Kingdom scenes alternate (Kaemankh shows all 14); at Beni Hasan (Dynasty 11) the alternating board in Khety\'s tomb has 6 a side.' },
       { s: 'X', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. A 1, 4 or 5 throws again.', note: 'Adapted from tab, a stick game first recorded in 1310 CE, long after senet. No tab source scores zero as 5.' },
       { s: 'X', rule: 'Landing on an enemy piece swaps the two.', note: 'Captions show pieces taken: "capturing (pieces) in senet" (Old Kingdom, after Masters 2024). The swap itself is modern.' },
-      { s: 'X', rule: 'Two pieces in a row cannot be struck; three in a row cannot be passed.' },
+      { s: 'X', rule: 'Two pieces in a row cannot be struck, so the enemy cannot land on either; three in a row cannot be passed.' },
       { s: 'X', rule: 'With no forward move, a piece must move backward. Pieces on 28 to 30 never move backward.' },
       { s: 'I', rule: 'Every piece must land exactly on 26.' },
       { s: 'I', rule: 'Landing on 27 sends the piece back to 15.', note: 'Kendall also has the piece lose a turn or wait for a 4; this app only sends it back.' },
-      { s: 'I', rule: 'A piece leaves from 26 on a 5, from 28 on a 3, from 29 on a 2, and from 30 on any throw.' },
+      { s: 'I', rule: 'A piece leaves the board from 26 on a 5, from 28 on a 3, from 29 on a 2, and from 30 on any throw. A smaller throw moves it on within 26 to 30: from 26, a 1 lands on the water, and a 2, 3 or 4 lands on 28, 29 or 30.' },
       { s: 'X', rule: 'First to bear off all pieces wins. Cones throw first.', note: 'Kendall has the first player to throw a 1 start; the app gives cones the first throw.' }
     ])
   };
@@ -68,11 +69,11 @@
       { s: 'I', rule: '5 pieces each, alternating on the first row.', note: 'The count is evidenced (Tutankhamun 585r). Alternating rows of pieces appear in tomb scenes.' },
       { s: 'X', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 6. A 1, 4 or 6 throws again.', note: 'Exactly the scoring of tab as Lane recorded it in Cairo (1836). Tab is first named in 1310 CE and has no documented link to senet; Hyde (1694) swaps its 4 and 6.' },
       { s: 'I', rule: 'A struck piece goes to the rearmost empty square.', note: 'Captions show pieces taken: "capturing (pieces) in senet" (Old Kingdom, after Masters 2024). Where they go is modern.' },
-      { s: 'X', rule: 'Two pieces in a row cannot be struck; three in a row cannot be passed.' },
+      { s: 'X', rule: 'Two pieces in a row cannot be struck, so the enemy cannot land on either; three in a row cannot be passed.' },
       { s: 'I', rule: 'Squares 26, 28, 29 and 30 are safe.' },
       { s: 'I', rule: 'Landing on 27 sends the piece to the rearmost empty square.' },
-      { s: 'X', rule: 'A piece may bear off only when all of its side is on the third row.' },
-      { s: 'X', rule: 'With no forward move, a piece must move backward.' },
+      { s: 'X', rule: 'A piece may bear off only when all of its side is on the third row. Any throw that carries it past 30 bears it off; no exact throw is needed.' },
+      { s: 'X', rule: 'With no forward move, a piece must move backward. A backward move can strike. A move onto the water counts as a forward move.' },
       { s: 'X', rule: 'First to bear off all pieces wins.', note: 'Jéquier also scores the pieces left on the board; the app does not.' }
     ])
   };
@@ -89,7 +90,7 @@
       { s: 'X', rule: 'A four-sided die, 1 to 4, no extra throws.', note: 'Departs from the evidenced throwsticks.' },
       { s: 'X', rule: 'A struck piece leaves the game. No backward moves.' },
       { s: 'I', rule: 'The marked squares 15 and 26 to 30 are safe.' },
-      { s: 'X', rule: 'A piece bears off from 26 to 30 by the exact throw.' },
+      { s: 'X', rule: 'A piece bears off by the exact throw: from 27 on a 4, 28 on a 3, 29 on a 2 and 30 on a 1. A piece on 26 would need a 5, which the die lacks, so it must move on first.' },
       { s: 'X', rule: 'The game ends when one side has nothing left in play. Most pieces wins, counting the other side\'s survivors as borne off.', note: 'Bell gives "most pieces borne off"; the count for survivors is this app\'s.' }
     ])
   };
@@ -128,16 +129,16 @@
     rs.evidence = BOARD.concat(old ? [
       { s: 'E', rule: '7 pieces each.', note: 'Hesy-Re (Dynasty 3) paints 7 and 7 pieces in a tray beside the board. Mereruka (Dynasty 6) shows 6 and 6 on the board and one more in each player\'s hand. See depictions.md.' },
       { s: 'I', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. No extra throws.', note: 'The caption "playing five" (Old Kingdom). The sweep shows throw scoring and extra throws barely change the game.' },
-      { s: 'I', rule: 'Pieces start alternating on squares 1 to 14, cones on the odd squares. A struck piece that goes off the board enters on the square equal to the throw.', note: 'Mereruka\'s row alternates across 12 pieces without a break; the first five at Meir alternate. Profile views show the order along the path, not the squares.' }
+      { s: 'I', rule: 'Pieces start alternating on squares 1 to 14, cones on the odd squares. A struck piece that goes off the board enters on the square equal to the throw. If that square holds your own piece, or an enemy piece that cannot be struck, it cannot enter on that throw.', note: 'Mereruka\'s row alternates across 12 pieces without a break; the first five at Meir alternate. Profile views show the order along the path, not the squares.' }
     ] : [
       { s: 'E', rule: '5 pieces each.', note: 'Tutankhamun\'s box 585r, drawer unopened since burial: 5 red and 5 white pieces.' },
       { s: 'I', rule: 'Count the light faces: 1 to 4 move that many; no light face moves 5. No extra throws.', note: 'The caption "playing five" (Old Kingdom). The sweep shows throw scoring and extra throws barely change the game.' },
-      { s: 'I', rule: 'Pieces start off the board and enter on the square equal to the throw.', note: 'An Old Kingdom caption has zbi, "send out (the piece)".' }
+      { s: 'I', rule: 'Pieces start off the board and enter on the square equal to the throw. If that square holds your own piece, or an enemy piece that cannot be struck, no piece can enter on that throw.', note: 'An Old Kingdom caption has zbi, "send out (the piece)".' }
     ]).concat([
-      { s: 'I', rule: 'Landing on a lone enemy piece strikes it. A struck piece that had passed 15 goes back to 15, or the nearest free square below; otherwise it goes off the board and enters again.', note: 'Captions: "I shall cause you to see it taken away" and "capturing (pieces) in senet". The Turin game text calls 15 the house of repeating life.' },
+      { s: 'I', rule: 'Landing on an enemy piece strikes it. A struck piece that had passed 15 goes back to 15, or the nearest free square below. A piece struck on 15 or before it goes off the board and enters again.', note: 'Captions: "I shall cause you to see it taken away" and "capturing (pieces) in senet". The Turin game text calls 15 the house of repeating life.' },
       { s: 'I', rule: 'Every piece must stop on 26, the good house, before going on.', note: '"I shall hold him back from the per-nefer" (Turin 1775).' },
       { s: 'I', rule: 'Landing on 27 (water) sends the piece back to 15, or the nearest free square below it.', note: 'The water mark and the drowning text.' },
-      { s: 'I', rule: 'A piece leaves from 26 on a 5, from 28 on a 3, from 29 on a 2 and from 30 on a 1, by the exact throw only.', note: 'Reads the "three" and "two" marks, and the Old Kingdom "one", as the throw still needed.' }
+      { s: 'I', rule: 'A piece leaves the board from 26 on a 5, from 28 on a 3, from 29 on a 2 and from 30 on a 1, by the exact throw only. A smaller throw moves it on within 26 to 30 as usual: from 26, a 1 lands on the water, and a 2, 3 or 4 lands on 28, 29 or 30.', note: 'Reads the "three" and "two" marks, and the Old Kingdom "one", as the throw still needed.' }
     ]).concat(evidence).concat([
       { s: 'X', rule: 'No backward moves. First to bear off all ' + rs.pieces + ' pieces wins.', note: 'The aim is evidenced ("passing is mine"); the exact win rule is modern.' }
     ]);
@@ -153,7 +154,7 @@
     { s: 'X', rule: 'Free choice of which piece to move. Two pieces side by side cannot be struck.', note: 'Modern protection rule. The calmer two-player game, close to Kendall in length and captures.' }
   ]);
   germain('germain_master', 'Germain Rules: Master', 'Germain: Master', {}, [
-    { s: 'X', rule: 'Free choice of which piece to move. A lone piece can always be struck.', note: 'The hardest version: most captures, most decisions, and the largest gain from looking ahead.' }
+    { s: 'X', rule: 'Free choice of which piece to move. Any piece can be struck wherever it stands; a neighbouring piece gives no protection.', note: 'The hardest version: most captures, most decisions, and the largest gain from looking ahead.' }
   ]);
 
   // Old Kingdom versions, from the depictions (depictions.md): 7 a side,
@@ -165,7 +166,7 @@
       { s: 'X', rule: 'Free choice of which piece to move. Two pieces side by side cannot be struck.', note: 'Modern protection rule.' }
     ]);
   germain('germain_ok_master', 'Germain Rules: Old Kingdom Master', 'Germain: Old Kingdom Master', OK, [
-    { s: 'X', rule: 'Free choice of which piece to move. A lone piece can always be struck.', note: 'Two players face each other in every Old Kingdom scene read.' }
+    { s: 'X', rule: 'Free choice of which piece to move. Any piece can be struck wherever it stands; a neighbouring piece gives no protection.', note: 'Two players face each other in every Old Kingdom scene read.' }
   ]);
 
   if (typeof module !== 'undefined' && module.exports) module.exports = S;

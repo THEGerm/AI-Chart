@@ -1,0 +1,223 @@
+{"event": "new", "set": "germain_master", "seat": 0, "ai": "hard", "seed": 206}
+{"n": 1, "player": 0, "human": true, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 2, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 3, "player": 0, "human": true, "throw": 1, "options": 1, "move": [0, 1, 1], "events": []}
+{"n": 4, "player": 1, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 5, "player": 0, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "develop a piece; being struck near the start costs little"}
+{"n": 6, "player": 1, "human": false, "throw": 3, "options": 2, "move": [4, 7, 1], "events": []}
+{"n": 7, "player": 0, "human": true, "throw": 5, "options": 3, "move": [2, 7, 1], "events": ["hit:0"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "strike their only board piece, sends it off"}
+{"n": 8, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 9, "player": 0, "human": true, "throw": 3, "options": 3, "move": [7, 10, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "move runner out of S's reach (needs 8); keep 1 behind S"}
+{"n": 10, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 11, "player": 0, "human": true, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike at 2; costs them little but develops me for free"}
+{"n": 12, "player": 1, "human": false, "throw": 4, "options": 2, "move": [1, 5, 1], "events": []}
+{"n": 13, "player": 0, "human": true, "throw": 2, "options": 2, "move": [2, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "4 is only hit by a rare entry-4; sits right behind S at 5"}
+{"n": 14, "player": 1, "human": false, "throw": 1, "options": 2, "move": [0, 1, 1], "events": []}
+{"n": 15, "player": 0, "human": true, "throw": 3, "options": 3, "move": [10, 13, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "runner out of reach; only cheap piece at 4 exposed"}
+{"n": 16, "player": 1, "human": false, "throw": 1, "options": 2, "move": [1, 2, 1], "events": []}
+{"n": 17, "player": 0, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike S at 2 and develop; removes the piece threatening my 4"}
+{"n": 18, "player": 1, "human": false, "throw": 5, "options": 1, "move": [5, 10, 1], "events": []}
+{"n": 19, "player": 0, "human": true, "throw": 2, "options": 2, "move": [13, 15, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "S at 10 hits 13 on a 3 (25%); at 15 only a 5 (6%)"}
+{"n": 20, "player": 1, "human": false, "throw": 3, "options": 2, "move": [10, 13, 1], "events": []}
+{"n": 21, "player": 0, "human": true, "throw": 2, "options": 2, "move": [15, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "escape the 2-throw from S13; past 15 a strike only sends back to 15"}
+{"n": 22, "player": 1, "human": false, "throw": 4, "options": 2, "move": [13, 17, 1], "events": ["hit:15"]}
+{"n": 23, "player": 0, "human": true, "throw": 3, "options": 4, "move": [4, 7, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "keep 15 safe behind S17 to hit it on a 2; move 4 out of entry range"}
+{"n": 24, "player": 1, "human": false, "throw": 3, "options": 2, "move": [17, 20, 1], "events": []}
+{"n": 25, "player": 0, "human": true, "throw": 1, "options": 4, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 3, "why": "a 1 is worth little elsewhere; get another piece on"}
+{"n": 26, "player": 1, "human": false, "throw": 3, "options": 2, "move": [20, 23, 1], "events": []}
+{"n": 27, "player": 0, "human": true, "throw": 2, "options": 4, "move": [15, 17, 1], "events": [], "decision": true, "choice": 4, "normal": 1, "hard": 3, "why": "no S behind it can reach 17; advance toward 26 and chase S23"}
+{"n": 28, "player": 1, "human": false, "throw": 3, "options": 2, "move": [23, 26, 1], "events": []}
+{"n": 29, "player": 0, "human": true, "throw": 1, "options": 3, "move": [17, 18, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 2, "why": "lead piece is unthreatened; close in on 26"}
+{"n": 30, "player": 1, "human": false, "throw": 5, "options": 2, "move": [26, 31, 1], "events": ["off"]}
+{"n": 31, "player": 0, "human": true, "throw": 1, "options": 3, "move": [2, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "same progress, but 3 is a less likely entry throw than 2"}
+{"n": 32, "player": 1, "human": false, "throw": 1, "options": 1, "move": [0, 1, 1], "events": ["hit:0"]}
+{"n": 33, "player": 0, "human": true, "throw": 1, "options": 4, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike back on entry; removes S threat to my 3"}
+{"n": 34, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 35, "player": 0, "human": true, "throw": 5, "options": 5, "move": [3, 8, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 4, "why": "get 3 away from S2's 1-throw and entry; lead is safe and can wait"}
+{"n": 36, "player": 1, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 37, "player": 0, "human": true, "throw": 3, "options": 5, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike S4, which threatened my 7 and 8"}
+{"n": 38, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 39, "player": 0, "human": true, "throw": 1, "options": 4, "move": [4, 5, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "S2 hits 4 on a 2 (37.5%); 5 needs a 3 (25%)"}
+{"n": 40, "player": 1, "human": false, "throw": 1, "options": 2, "move": [2, 3, 1], "events": []}
+{"n": 41, "player": 0, "human": true, "throw": 1, "options": 4, "move": [5, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 3, "why": "again step off the 2-throw distance from S3"}
+{"n": 42, "player": 1, "human": false, "throw": 2, "options": 2, "move": [3, 5, 1], "events": []}
+{"n": 43, "player": 0, "human": true, "throw": 1, "options": 3, "move": [8, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 1, "why": "takes 8 off S5's 3-throw; hit chance drops ~88% to ~69%"}
+{"n": 44, "player": 1, "human": false, "throw": 1, "options": 2, "move": [5, 6, 1], "events": ["hit:0"]}
+{"n": 45, "player": 0, "human": true, "throw": 2, "options": 3, "move": [9, 11, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "9 is a 3 away from S6; 11 needs a rare 5"}
+{"n": 46, "player": 1, "human": false, "throw": 1, "options": 2, "move": [6, 7, 1], "events": ["hit:0"]}
+{"n": 47, "player": 0, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 2, "hard": 2, "why": "11 only at 6% risk; need to get the 3 waiting pieces moving"}
+{"n": 48, "player": 1, "human": false, "throw": 4, "options": 2, "move": [7, 11, 1], "events": ["hit:0"]}
+{"n": 49, "player": 0, "human": true, "throw": 2, "options": 2, "move": [2, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "4 is a rare entry throw; lead at 18 is out of S11's reach"}
+{"n": 50, "player": 1, "human": false, "throw": 3, "options": 2, "move": [11, 14, 1], "events": []}
+{"n": 51, "player": 0, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 3, "hard": 2, "why": "18 only 6% exposed and would only drop to 15; develop reserves"}
+{"n": 52, "player": 1, "human": false, "throw": 3, "options": 2, "move": [14, 17, 1], "events": []}
+{"n": 53, "player": 0, "human": true, "throw": 5, "options": 4, "move": [18, 23, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 3, "why": "lead was a 1 away from S17; 23 is 6 away, unreachable"}
+{"n": 54, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 55, "player": 0, "human": true, "throw": 1, "options": 3, "move": [23, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 2, "why": "from 24 a 2 (most common throw) reaches 26 before S17 closes in"}
+{"n": 56, "player": 1, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": []}
+{"n": 57, "player": 0, "human": true, "throw": 2, "options": 3, "move": [24, 26, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "bank the lead on 26 before S17 gets in range; C4 is cheap to lose"}
+{"n": 58, "player": 1, "human": false, "throw": 2, "options": 3, "move": [2, 4, 1], "events": ["hit:0"]}
+{"n": 59, "player": 0, "human": true, "throw": 1, "options": 2, "move": [0, 1, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "obvious: strike on entry rather than drown the lead"}
+{"n": 60, "player": 1, "human": false, "throw": 3, "options": 3, "move": [4, 7, 1], "events": []}
+{"n": 61, "player": 0, "human": true, "throw": 2, "options": 3, "move": [26, 28, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "waiting on 26 for a 5 is 6%; from 28 a 3 bears off (25%)"}
+{"n": 62, "player": 1, "human": false, "throw": 3, "options": 3, "move": [7, 10, 1], "events": []}
+{"n": 63, "player": 0, "human": true, "throw": 5, "options": 2, "move": [1, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "same progress as entering, but 6 is beyond any entry and behind S10"}
+{"n": 64, "player": 1, "human": false, "throw": 3, "options": 3, "move": [10, 13, 1], "events": []}
+{"n": 65, "player": 0, "human": true, "throw": 2, "options": 3, "move": [6, 8, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe progress; puts S13 within a 5 of me; 28->30 gains nothing"}
+{"n": 66, "player": 1, "human": false, "throw": 2, "options": 3, "move": [13, 15, 1], "events": []}
+{"n": 67, "player": 0, "human": true, "throw": 4, "options": 2, "move": [8, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "12 is unexposed and threatens S15 (3) and S17 (5)"}
+{"n": 68, "player": 1, "human": false, "throw": 3, "options": 3, "move": [15, 18, 1], "events": []}
+{"n": 69, "player": 0, "human": true, "throw": 2, "options": 3, "move": [12, 14, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "close in: S17 on a 3, S18 on a 4; nothing behind can hit me"}
+{"n": 70, "player": 1, "human": false, "throw": 4, "options": 3, "move": [18, 22, 1], "events": []}
+{"n": 71, "player": 0, "human": true, "throw": 2, "options": 3, "move": [28, 30, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 3, "why": "same 25% bear-off odds, but once S reaches 26 it hits 30 only on a 4 not a 2"}
+{"n": 72, "player": 1, "human": false, "throw": 2, "options": 3, "move": [22, 24, 1], "events": []}
+{"n": 73, "player": 0, "human": true, "throw": 4, "options": 2, "move": [0, 4, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "jumping to 18 sits 1 in front of S17; enter instead and keep 14 aiming at S17"}
+{"n": 74, "player": 1, "human": false, "throw": 1, "options": 3, "move": [24, 25, 1], "events": []}
+{"n": 75, "player": 0, "human": true, "throw": 3, "options": 3, "move": [14, 17, 1], "events": ["hit:15"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "strike is only a 2-square setback for them, but costs me nothing extra and gains tempo"}
+{"n": 76, "player": 1, "human": false, "throw": 1, "options": 3, "move": [25, 26, 1], "events": []}
+{"n": 77, "player": 0, "human": true, "throw": 1, "options": 4, "move": [30, 31, 1], "events": ["off"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "bear off, and escape S26's 4-throw"}
+{"n": 78, "player": 1, "human": false, "throw": 3, "options": 3, "move": [26, 29, 1], "events": []}
+{"n": 79, "player": 0, "human": true, "throw": 2, "options": 3, "move": [17, 19, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "S15 hits 17 on a 2; 19 needs a 4"}
+{"n": 80, "player": 1, "human": false, "throw": 5, "options": 2, "move": [15, 20, 1], "events": []}
+{"n": 81, "player": 0, "human": true, "throw": 2, "options": 3, "move": [4, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "keep 19 safely behind S20 (hit it on a 1); move 4 beyond entry range"}
+{"n": 82, "player": 1, "human": false, "throw": 1, "options": 3, "move": [0, 1, 1], "events": []}
+{"n": 83, "player": 0, "human": true, "throw": 5, "options": 3, "move": [6, 11, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "fully safe 5 squares; keep 19 lurking behind S20"}
+{"n": 84, "player": 1, "human": false, "throw": 1, "options": 3, "move": [29, 30, 1], "events": []}
+{"n": 85, "player": 0, "human": true, "throw": 3, "options": 3, "move": [11, 14, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "only fully safe move; 22 would sit a 2 in front of S20"}
+{"n": 86, "player": 1, "human": false, "throw": 3, "options": 3, "move": [20, 23, 1], "events": []}
+{"n": 87, "player": 0, "human": true, "throw": 2, "options": 3, "move": [19, 21, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "safe, and now hits S23 on a 2 (37.5%)"}
+{"n": 88, "player": 1, "human": false, "throw": 3, "options": 3, "move": [23, 26, 1], "events": []}
+{"n": 89, "player": 0, "human": true, "throw": 4, "options": 3, "move": [21, 25, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "sit on 25: a 1 strikes S26 back to 15; nothing behind can reach me"}
+{"n": 90, "player": 1, "human": false, "throw": 2, "options": 3, "move": [26, 28, 1], "events": []}
+{"n": 91, "player": 0, "human": true, "throw": 2, "options": 2, "move": [14, 16, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe progress; entering at 2 would sit a 1 in front of S1"}
+{"n": 92, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 93, "player": 0, "human": true, "throw": 3, "options": 2, "move": [16, 19, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe progress; entering on 3 would be hit by S1/S2 ~60%"}
+{"n": 94, "player": 1, "human": false, "throw": 1, "options": 3, "move": [30, 31, 1], "events": ["off"]}
+{"n": 95, "player": 0, "human": true, "throw": 3, "options": 2, "move": [19, 22, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "safe progress vs entering into S1/S2's range"}
+{"n": 96, "player": 1, "human": false, "throw": 3, "options": 3, "move": [28, 31, 1], "events": ["off"]}
+{"n": 97, "player": 0, "human": true, "throw": 5, "options": 1, "move": [0, 5, 1], "events": []}
+{"n": 98, "player": 1, "human": false, "throw": 3, "options": 2, "move": [2, 5, 1], "events": ["hit:0"]}
+{"n": 99, "player": 0, "human": true, "throw": 5, "options": 1, "move": [0, 5, 1], "events": ["hit:0"]}
+{"n": 100, "player": 1, "human": false, "throw": 1, "options": 1, "move": [1, 2, 1], "events": []}
+{"n": 101, "player": 0, "human": true, "throw": 2, "options": 3, "move": [0, 2, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "behind 3-1 in bear-offs; must strike to hold their last pieces back"}
+{"n": 102, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": ["hit:0"]}
+{"n": 103, "player": 0, "human": true, "throw": 1, "options": 4, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 4, "hard": 4, "why": "front pieces are unthreatened; add a hunter behind S2 (hits on a 1)"}
+{"n": 104, "player": 1, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": []}
+{"n": 105, "player": 0, "human": true, "throw": 3, "options": 2, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike: both their remaining pieces off the board again"}
+{"n": 106, "player": 1, "human": false, "throw": 2, "options": 1, "move": [0, 2, 1], "events": []}
+{"n": 107, "player": 0, "human": true, "throw": 1, "options": 3, "move": [25, 26, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "25 can only move on an exact 1; use it now. Back pieces being hit is cheap"}
+{"n": 108, "player": 1, "human": false, "throw": 2, "options": 1, "move": [2, 4, 1], "events": ["hit:0"]}
+{"n": 109, "player": 0, "human": true, "throw": 2, "options": 4, "move": [0, 2, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "re-enter as a hunter behind S4; I'm behind and need strikes"}
+{"n": 110, "player": 1, "human": false, "throw": 1, "options": 2, "move": [4, 5, 1], "events": ["hit:0"]}
+{"n": 111, "player": 0, "human": true, "throw": 3, "options": 4, "move": [2, 5, 1], "events": ["hit:0"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike S5; both their pieces back off the board"}
+{"n": 112, "player": 1, "human": false, "throw": 3, "options": 1, "move": [0, 3, 1], "events": []}
+{"n": 113, "player": 0, "human": true, "throw": 1, "options": 4, "move": [0, 1, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "second hunter behind S3; keeps them under fire whichever way it runs"}
+{"n": 114, "player": 1, "human": false, "throw": 2, "options": 2, "move": [3, 5, 1], "events": ["hit:0"]}
+{"n": 115, "player": 0, "human": true, "throw": 3, "options": 4, "move": [0, 3, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "more hunters behind S5 (from 1 and 3); front pieces can wait safely"}
+{"n": 116, "player": 1, "human": false, "throw": 4, "options": 2, "move": [5, 9, 1], "events": []}
+{"n": 117, "player": 0, "human": true, "throw": 3, "options": 4, "move": [3, 6, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "6 threatens S9 on a 3 and leaves the entry zone"}
+{"n": 118, "player": 1, "human": false, "throw": 2, "options": 2, "move": [9, 11, 1], "events": []}
+{"n": 119, "player": 0, "human": true, "throw": 2, "options": 4, "move": [6, 8, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep chasing: from 8 a 3 strikes S11"}
+{"n": 120, "player": 1, "human": false, "throw": 3, "options": 2, "move": [11, 14, 1], "events": []}
+{"n": 121, "player": 0, "human": true, "throw": 1, "options": 4, "move": [8, 9, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "stay in striking range (a 5) of S14; other 1-moves achieve nothing"}
+{"n": 122, "player": 1, "human": false, "throw": 2, "options": 2, "move": [14, 16, 1], "events": []}
+{"n": 123, "player": 0, "human": true, "throw": 2, "options": 4, "move": [26, 28, 1], "events": [], "decision": true, "choice": 4, "normal": 2, "hard": 3, "why": "advance lead toward exit and free 26 for C22 before S16 arrives"}
+{"n": 124, "player": 1, "human": false, "throw": 5, "options": 2, "move": [16, 21, 1], "events": []}
+{"n": 125, "player": 0, "human": true, "throw": 2, "options": 4, "move": [22, 24, 1], "events": [], "decision": true, "choice": 3, "normal": 1, "hard": 4, "why": "risk from S21 is 25% either way; 24 is a 2 from 26"}
+{"n": 126, "player": 1, "human": false, "throw": 2, "options": 2, "move": [21, 23, 1], "events": []}
+{"n": 127, "player": 0, "human": true, "throw": 1, "options": 4, "move": [28, 29, 1], "events": [], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "29 exits on a 2 (most common), and is less exposed to a spool on 26"}
+{"n": 128, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 129, "player": 0, "human": true, "throw": 3, "options": 2, "move": [9, 12, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "keep C1 behind S2 as hunter; 12 is safe"}
+{"n": 130, "player": 1, "human": false, "throw": 2, "options": 2, "move": [2, 4, 1], "events": []}
+{"n": 131, "player": 0, "human": true, "throw": 3, "options": 2, "move": [1, 4, 1], "events": ["hit:0"], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "strike S4 off the board again"}
+{"n": 132, "player": 1, "human": false, "throw": 2, "options": 2, "move": [0, 2, 1], "events": []}
+{"n": 133, "player": 0, "human": true, "throw": 2, "options": 4, "move": [29, 31, 1], "events": ["off"], "decision": true, "choice": 4, "normal": 4, "hard": 4, "why": "bank a bear-off; the exact 2 may not come again soon"}
+{"n": 134, "player": 1, "human": false, "throw": 5, "options": 1, "move": [2, 7, 1], "events": []}
+{"n": 135, "player": 0, "human": true, "throw": 1, "options": 3, "move": [4, 5, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 2, "why": "from 5, a 2 (37.5%) strikes S7"}
+{"n": 136, "player": 1, "human": false, "throw": 2, "options": 2, "move": [7, 9, 1], "events": []}
+{"n": 137, "player": 0, "human": true, "throw": 5, "options": 2, "move": [12, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "12 was a 3 from S9; 17 is out of reach"}
+{"n": 138, "player": 1, "human": false, "throw": 3, "options": 2, "move": [9, 12, 1], "events": []}
+{"n": 139, "player": 0, "human": true, "throw": 1, "options": 3, "move": [17, 18, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "out of S12's 5 and now a 5 hits S23"}
+{"n": 140, "player": 1, "human": false, "throw": 4, "options": 1, "move": [12, 16, 1], "events": []}
+{"n": 141, "player": 0, "human": true, "throw": 3, "options": 2, "move": [18, 21, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "escape S16's 2; from 21 a 2 strikes S23"}
+{"n": 142, "player": 1, "human": false, "throw": 2, "options": 2, "move": [16, 18, 1], "events": []}
+{"n": 143, "player": 0, "human": true, "throw": 1, "options": 3, "move": [21, 22, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "S18 hits 21 on a 3 but 22 only on a 4; 22 strikes S23 on a 1"}
+{"n": 144, "player": 1, "human": false, "throw": 1, "options": 2, "move": [23, 24, 1], "events": ["hit:15"]}
+{"n": 145, "player": 0, "human": true, "throw": 2, "options": 3, "move": [22, 24, 1], "events": ["hit:14"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "strike back at once: sends S to 14 and my 24 is then out of S18's reach"}
+{"n": 146, "player": 1, "human": false, "throw": 2, "options": 2, "move": [18, 20, 1], "events": []}
+{"n": 147, "player": 0, "human": true, "throw": 2, "options": 3, "move": [15, 17, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "struck on 15 means off the board; past 15 only back to 15. Same 25% risk, far cheaper"}
+{"n": 148, "player": 1, "human": false, "throw": 2, "options": 2, "move": [20, 22, 1], "events": []}
+{"n": 149, "player": 0, "human": true, "throw": 4, "options": 2, "move": [17, 21, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "slips out of S14's range and sits a 1 behind S22"}
+{"n": 150, "player": 1, "human": false, "throw": 1, "options": 2, "move": [14, 15, 1], "events": []}
+{"n": 151, "player": 0, "human": true, "throw": 2, "options": 3, "move": [24, 26, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "24 was a 2 from S22; on 26 only a 4 hits, and I block their gate"}
+{"n": 152, "player": 1, "human": false, "throw": 2, "options": 2, "move": [15, 17, 1], "events": []}
+{"n": 153, "player": 0, "human": true, "throw": 1, "options": 3, "move": [21, 22, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "strike S22 back to 15; their closest piece to home"}
+{"n": 154, "player": 1, "human": false, "throw": 2, "options": 1, "move": [17, 19, 1], "events": []}
+{"n": 155, "player": 0, "human": true, "throw": 1, "options": 3, "move": [22, 23, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 1, "why": "S19 hits 22 on a 3, 23 only on a 4"}
+{"n": 156, "player": 1, "human": false, "throw": 4, "options": 1, "move": [19, 23, 1], "events": ["hit:14"]}
+{"n": 157, "player": 0, "human": true, "throw": 2, "options": 3, "move": [26, 28, 1], "events": [], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "26 is a 3 from S23; 28 can't be hit until a spool first lands on 26"}
+{"n": 158, "player": 1, "human": false, "throw": 2, "options": 2, "move": [15, 17, 1], "events": []}
+{"n": 159, "player": 0, "human": true, "throw": 4, "options": 2, "move": [5, 9, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "safe; keep 14 behind S17 to strike on a 3"}
+{"n": 160, "player": 1, "human": false, "throw": 3, "options": 2, "move": [23, 26, 1], "events": []}
+{"n": 161, "player": 0, "human": true, "throw": 3, "options": 3, "move": [28, 31, 1], "events": ["off"], "decision": true, "choice": 3, "normal": 3, "hard": 3, "why": "bear off and escape S26's 2-throw; the strike would only cost them 2 squares"}
+{"n": 162, "player": 1, "human": false, "throw": 2, "options": 2, "move": [26, 28, 1], "events": []}
+{"n": 163, "player": 0, "human": true, "throw": 3, "options": 2, "move": [14, 17, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "I'm behind in the race; every square I cost them counts, even just 2"}
+{"n": 164, "player": 1, "human": false, "throw": 3, "options": 2, "move": [28, 31, 1], "events": ["off"]}
+{"n": 165, "player": 0, "human": true, "throw": 2, "options": 2, "move": [17, 19, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 1, "why": "17 is a 2 from S15 (37.5%); 19 a 4 (6%). Hope S passes, then hunt it"}
+{"n": 166, "player": 1, "human": false, "throw": 3, "options": 1, "move": [15, 18, 1], "events": []}
+{"n": 167, "player": 0, "human": true, "throw": 1, "options": 2, "move": [9, 10, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "19->20 would turn S18's 1-shot into a 2-shot; nudge the back piece"}
+{"n": 168, "player": 1, "human": false, "throw": 2, "options": 1, "move": [18, 20, 1], "events": []}
+{"n": 169, "player": 0, "human": true, "throw": 2, "options": 2, "move": [10, 12, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "S passed me: keep 19 as hunter right behind S20"}
+{"n": 170, "player": 1, "human": false, "throw": 3, "options": 1, "move": [20, 23, 1], "events": []}
+{"n": 171, "player": 0, "human": true, "throw": 3, "options": 2, "move": [19, 22, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "tail S23 at distance 1; it can't hit backwards"}
+{"n": 172, "player": 1, "human": false, "throw": 1, "options": 1, "move": [23, 24, 1], "events": []}
+{"n": 173, "player": 0, "human": true, "throw": 2, "options": 2, "move": [22, 24, 1], "events": ["hit:15"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "the turning shot: sends their last piece from 24 back to 15"}
+{"n": 174, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 175, "player": 0, "human": true, "throw": 2, "options": 2, "move": [24, 26, 1], "events": [], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "get the lead through the gate while S17 is too far back to threaten it"}
+{"n": 176, "player": 1, "human": false, "throw": 1, "options": 1, "move": [17, 18, 1], "events": []}
+{"n": 177, "player": 0, "human": true, "throw": 1, "options": 2, "move": [12, 13, 1], "events": [], "decision": true, "choice": 1, "normal": 1, "hard": 1, "why": "obvious; 13 is a 5 behind S18"}
+{"n": 178, "player": 1, "human": false, "throw": 1, "options": 1, "move": [18, 19, 1], "events": []}
+{"n": 179, "player": 0, "human": true, "throw": 2, "options": 2, "move": [26, 28, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "S19 needs 2 turns to reach 26; get the lead to 28 to exit on a 3"}
+{"n": 180, "player": 1, "human": false, "throw": 1, "options": 1, "move": [19, 20, 1], "events": []}
+{"n": 181, "player": 0, "human": true, "throw": 2, "options": 2, "move": [28, 30, 1], "events": [], "decision": true, "choice": 2, "normal": 1, "hard": 2, "why": "same exit odds from 30, and much safer once S reaches 26"}
+{"n": 182, "player": 1, "human": false, "throw": 2, "options": 1, "move": [20, 22, 1], "events": []}
+{"n": 183, "player": 0, "human": true, "throw": 1, "options": 2, "move": [30, 31, 1], "events": ["off"], "decision": true, "choice": 2, "normal": 2, "hard": 2, "why": "bear off: 4-4"}
+{"n": 184, "player": 1, "human": false, "throw": 1, "options": 1, "move": [22, 23, 1], "events": []}
+{"n": 185, "player": 0, "human": true, "throw": 2, "options": 1, "move": [13, 15, 1], "events": []}
+{"n": 186, "player": 1, "human": false, "throw": 3, "options": 1, "move": [23, 26, 1], "events": []}
+{"n": 187, "player": 0, "human": true, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 188, "player": 1, "human": false, "throw": 2, "options": 1, "move": [26, 28, 1], "events": []}
+{"n": 189, "player": 0, "human": true, "throw": 1, "options": 1, "move": [17, 18, 1], "events": []}
+{"n": 190, "player": 1, "human": false, "throw": 2, "options": 1, "move": [28, 30, 1], "events": []}
+{"n": 191, "player": 0, "human": true, "throw": 3, "options": 1, "move": [18, 21, 1], "events": []}
+{"n": 192, "player": 1, "human": false, "throw": 3, "options": 0}
+{"n": 193, "player": 0, "human": true, "throw": 2, "options": 1, "move": [21, 23, 1], "events": []}
+{"n": 194, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 195, "player": 0, "human": true, "throw": 2, "options": 1, "move": [23, 25, 1], "events": []}
+{"n": 196, "player": 1, "human": false, "throw": 3, "options": 0}
+{"n": 197, "player": 0, "human": true, "throw": 5, "options": 0}
+{"n": 198, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 199, "player": 0, "human": true, "throw": 2, "options": 0}
+{"n": 200, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 201, "player": 0, "human": true, "throw": 1, "options": 1, "move": [25, 26, 1], "events": []}
+{"n": 202, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 203, "player": 0, "human": true, "throw": 2, "options": 1, "move": [26, 28, 1], "events": []}
+{"n": 204, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 205, "player": 0, "human": true, "throw": 5, "options": 0}
+{"n": 206, "player": 1, "human": false, "throw": 3, "options": 0}
+{"n": 207, "player": 0, "human": true, "throw": 2, "options": 1, "move": [28, 30, 1], "events": ["hit:15"]}
+{"n": 208, "player": 1, "human": false, "throw": 2, "options": 1, "move": [15, 17, 1], "events": []}
+{"n": 209, "player": 0, "human": true, "throw": 3, "options": 0}
+{"n": 210, "player": 1, "human": false, "throw": 1, "options": 1, "move": [17, 18, 1], "events": []}
+{"n": 211, "player": 0, "human": true, "throw": 2, "options": 0}
+{"n": 212, "player": 1, "human": false, "throw": 1, "options": 1, "move": [18, 19, 1], "events": []}
+{"n": 213, "player": 0, "human": true, "throw": 2, "options": 0}
+{"n": 214, "player": 1, "human": false, "throw": 3, "options": 1, "move": [19, 22, 1], "events": []}
+{"n": 215, "player": 0, "human": true, "throw": 3, "options": 0}
+{"n": 216, "player": 1, "human": false, "throw": 2, "options": 1, "move": [22, 24, 1], "events": []}
+{"n": 217, "player": 0, "human": true, "throw": 2, "options": 0}
+{"n": 218, "player": 1, "human": false, "throw": 1, "options": 1, "move": [24, 25, 1], "events": []}
+{"n": 219, "player": 0, "human": true, "throw": 2, "options": 0}
+{"n": 220, "player": 1, "human": false, "throw": 2, "options": 0}
+{"n": 221, "player": 0, "human": true, "throw": 1, "options": 1, "move": [30, 31, 1], "events": ["off", "win"]}
+{"event": "end", "winner": 0, "human_won": true, "throws": 221, "decisions": 88, "off": [5, 4]}

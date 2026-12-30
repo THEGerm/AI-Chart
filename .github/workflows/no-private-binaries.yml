@@ -1,5 +1,7 @@
 # This repo is public and shares the Projects/<ID>/ layout with a private repo.
 # Fail any change that adds a private-looking binary, so Pages cannot publish it.
+# A push to main that is the merge of a pull request is skipped: that pull request already
+# ran these checks (Germ, 2026-12-30: "No more repeat on all repos").
 name: no-private-binaries
 
 on:
@@ -12,6 +14,11 @@ permissions:
 
 jobs:
   check:
+    if: >-
+      github.event_name != 'push' ||
+      github.event.head_commit.committer.email != 'noreply@github.com' ||
+      !(startsWith(github.event.head_commit.message, 'Merge pull request #') ||
+        contains(github.event.head_commit.message, '(#'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0

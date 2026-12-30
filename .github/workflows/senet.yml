@@ -1,7 +1,11 @@
+# A push to main that is the merge of a pull request is skipped: that pull request already
+# ran these checks (Germ, 2026-12-30: "No more repeat on all repos").
+# A branch is tested by its pull request, so branch pushes do not run it a second time.
 name: Senet tests
 
 on:
   push:
+    branches: [main]
     paths:
       - 'Projects/GERM-DEV-0031/**'
       - '.github/workflows/senet.yml'
@@ -16,6 +20,11 @@ permissions:
 
 jobs:
   test:
+    if: >-
+      github.event_name != 'push' ||
+      github.event.head_commit.committer.email != 'noreply@github.com' ||
+      !(startsWith(github.event.head_commit.message, 'Merge pull request #') ||
+        contains(github.event.head_commit.message, '(#'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
